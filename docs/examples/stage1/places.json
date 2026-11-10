@@ -1,0 +1,38 @@
+[
+  {
+    "id": "A",
+    "name": "Bảo tàng A",
+    "tags": ["history", "culture"],
+    "open": "08:30",
+    "close": "10:00",
+    "visit_minutes": 45,
+    "ticket_vnd": 40000
+  },
+  {
+    "id": "B",
+    "name": "Phòng tranh B",
+    "tags": ["culture"],
+    "open": "09:00",
+    "close": "12:00",
+    "visit_minutes": 30,
+    "ticket_vnd": 30000
+  },
+  {
+    "id": "C",
+    "name": "Công viên C",
+    "tags": ["nature"],
+    "open": "08:00",
+    "close": "12:00",
+    "visit_minutes": 45,
+    "ticket_vnd": 0
+  },
+  {
+    "id": "D",
+    "name": "Di tích D",
+    "tags": ["history", "culture"],
+    "open": "08:00",
+    "close": "11:00",
+    "visit_minutes": 60,
+    "ticket_vnd": 60000
+  }
+]
