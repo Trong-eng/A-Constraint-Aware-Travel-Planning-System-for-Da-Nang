@@ -1,0 +1,702 @@
+{
+  "danang-00b2e584cdc95157a60b2cab8f9a74bd": {
+    "name": "Biển Tam Tiến",
+    "description": "Đến sớm, bạn có thể thấy thuyền về bờ và người mua bán cá ngay trên cát. Đi xa khu chợ một đoạn là bãi biển dài, yên tĩnh hơn.",
+    "url": "https://danangfantasticity.com/bien-tam-tien-cham-nhip-cho-ca-giua-mien-bien-nguyen-so",
+    "match": "Biển Tam Tiến",
+    "context": "chợ cá"
+  },
+  "danang-01a511b61b2a5a8b8d7fd140ae798746": {
+    "name": "Biển Non Nước",
+    "description": "Dải cát trắng uốn cong dưới chân Ngũ Hành Sơn. Bạn có thể đi dạo sát mép nước, ngắm núi và nghỉ chân ở đoạn bờ biển ít người qua lại.",
+    "url": "https://misstourismdanang.com/da-nang/bien/review-bai-bien-non-nuoc-da-nang/",
+    "match": "bãi biển Non Nước",
+    "context": "Ngũ Hành Sơn"
+  },
+  "danang-04d6cad7ebdb5ce3b46ca24ddf6ee1e9": {
+    "name": "Biển Mỹ An",
+    "description": "Từ khu phố An Thượng, bạn có thể đi bộ ra bãi cát trắng ven đường Võ Nguyên Giáp để đón nắng sớm và ngắm biển.",
+    "url": "https://www.furamadining.com/diem-den/tin/bai-bien-my-an-co-gi-hap-dan-du-khach-quanh-nam",
+    "match": "Bãi biển Mỹ An",
+    "context": "An Thượng"
+  },
+  "danang-0f04b90d5c2e57db9e7c8813b9228578": {
+    "name": "Chợ đêm Helio",
+    "description": "Khu chợ đêm trên đường 2 Tháng 9 nổi tiếng với món ăn đường phố và nhạc sống. Khu này đã đổi tên thành B.Fair. Bạn nên xem lịch hoạt động trước khi ghé.",
+    "url": "https://cungbeer.vn/cam-nang/an-gi-quanh-helio",
+    "match": "Chợ đêm Helio",
+    "context": "B.Fair"
+  },
+  "danang-0f27469eb9bf519f820e34ccbb1d98c1": {
+    "name": "Cầu Trần Thị Lý",
+    "description": "Từ bờ sông Hàn, bạn có thể nhìn rõ trụ tháp nghiêng và những dải dây văng xòe ra như một cánh buồm. Ngay bên cạnh là cầu Nguyễn Văn Trỗi.",
+    "url": "https://danangfantasticity.com/cau-tran-thi-ly",
+    "match": "Cầu Trần Thị Lý",
+    "context": "dây văng"
+  },
+  "danang-0f6dc62469e35066a59e7fcac3862aae": {
+    "name": "Danh thắng Ngũ Hành Sơn",
+    "description": "Theo các bậc đá trên ngọn Thủy Sơn, bạn sẽ gặp những ngôi chùa nép bên vách núi, hang động có ánh sáng tự nhiên và các điểm ngắm cảnh từ trên cao.",
+    "url": "https://danangfantasticity.com/danh-thang-ngu-hanh-son",
+    "match": "Danh thắng Ngũ Hành Sơn",
+    "context": "Thủy Sơn"
+  },
+  "danang-12d78f6ce23a574fbf105dc669ce506d": {
+    "name": "Công viên Đất nung Thanh Hà",
+    "description": "Giữa làng gốm Thanh Hà có cả kim tự tháp và tượng Nữ thần Tự do thu nhỏ bằng đất nung. Bạn có thể xem các mô hình này bên cạnh tác phẩm của thợ gốm địa phương.",
+    "url": "https://hoianworldheritage.org.vn/vi/news/Du-lich-Hoi-An/cong-vien-dat-nung-thanh-ha-diem-den-giau-gia-tri-sang-tao-2428.hwh",
+    "match": "Công viên Đất nung Thanh Hà",
+    "context": "đất nung"
+  },
+  "danang-15fd10cdabc755119b8dc4c94d2aa77a": {
+    "name": "Cầu Rồng",
+    "description": "Cây cầu bắc qua sông Hàn có dáng rồng thời Lý vươn ra biển. Vào một số buổi tối, bạn có thể đứng bên bờ sông xem rồng phun lửa và phun nước.",
+    "url": "https://danangfantasticity.com/cau-rong",
+    "match": "Cầu Rồng",
+    "context": "phun lửa"
+  },
+  "danang-1677c997f63d59cdbca397f655f1304e": {
+    "name": "Quần thể Tượng đài Mẹ Việt Nam Anh hùng",
+    "description": "Trên núi Cấm, bức tượng lớn lấy nguyên mẫu từ chân dung Mẹ Nguyễn Thị Thứ. Bạn có thể dạo quanh khu tưởng niệm để tìm hiểu câu chuyện của những bà mẹ thời chiến.",
+    "url": "https://danangfantasticity.com/quan-the-tuong-dai-me-viet-nam-anh-hung",
+    "match": "Tượng đài Mẹ Việt Nam Anh hùng",
+    "context": "Nguyễn Thị Thứ"
+  },
+  "danang-175362ba357f547da789b4ac0d5ff999": {
+    "name": "Địa đạo Kỳ Anh",
+    "description": "Dưới những bụi tre và giếng nước là mạng lưới đường hầm do người dân đào bằng tay. Lối hầm cho thấy cách làng quê Tam Thăng từng che chở người dân trong chiến tranh.",
+    "url": "https://khamphadanang.vn/ham-ky-anh/",
+    "match": "Địa đạo Kỳ Anh",
+    "context": "Tam Thăng"
+  },
+  "danang-180efdaa706b5db991c18838c52b790b": {
+    "name": "Hòn Kẽm Đá Dừng",
+    "description": "Ở khúc sông Thu Bồn này, hai vách đá dựng đứng ép dòng nước thu hẹp lại. Từ bến đò, bạn có thể ngắm cảnh sông núi từng đi vào ca dao xứ Quảng.",
+    "url": "https://xedanangdihoiangiatot.vn/cam-nang-xe-da-nang-hoi-an/hon-kem-da-dung-hiep-duc/",
+    "match": "Hòn Kẽm Đá Dừng",
+    "context": "Thu Bồn"
+  },
+  "danang-1874a829dc625434b1161702cc98e55a": {
+    "name": "Làng bích họa Tam Thanh",
+    "description": "Trong các con hẻm của làng chài Tam Thanh, tranh tường phủ lên những căn nhà ven biển. Đi bộ dọc làng, bạn có thể nhận ra cảnh sinh hoạt của người dân trong tranh.",
+    "url": "https://culaochamtour.com/thong-tin-du-lich-quang-nam/bo-tui-cam-nang-kham-pha-lang-bich-hoa-tam-thanh-quang-nam.html",
+    "match": "Làng Bích họa Tam Thanh",
+    "context": "tranh tường"
+  },
+  "danang-1941bf2dadc75d54b39957aff7c21bd8": {
+    "name": "SKY36",
+    "description": "Từ quán bar trên cao của khách sạn Novotel bên sông Hàn, bạn có thể ngắm thành phố lên đèn và nghe nhạc điện tử. Địa điểm dành cho khách từ 18 tuổi.",
+    "url": "https://danangfantasticity.com/sky36-da-nang",
+    "match": "SKY36",
+    "context": "Novotel"
+  },
+  "danang-1b038d8a97355353a7002b8abdaa93da": {
+    "name": "Da Nang Dolphinarium – show Vũ Điệu Đại Dương",
+    "description": "Tại khu Thiên Đường Cổ Cò, khán giả có thể xem cá heo bật cao khỏi mặt nước và hải cẩu biểu diễn cùng huấn luyện viên trong chương trình Vũ Điệu Đại Dương.",
+    "url": "https://danangfantasticity.com/xem-va-lam-gi/da-nang-dolphinarium-2",
+    "match": "Vũ Điệu Đại Dương",
+    "context": "Dolphinarium"
+  },
+  "danang-1f136f04c71750a6a7d95ea7064d8296": {
+    "name": "Chợ Hàn",
+    "description": "Bạn có thể ghé khu ẩm thực ăn mì Quảng, bánh xèo hoặc ốc hút, sau đó dạo qua các gian hàng bán đặc sản và quà lưu niệm ngay trong chợ.",
+    "url": "https://visitdanang.travel/vi/kham-pha-cho-han-da-nang-noi-giu-hon-am-thuc-va-van-hoa-da-thanh",
+    "match": "chợ Hàn Đà Nẵng",
+    "context": "mì Quảng"
+  },
+  "danang-24f2a0d1a1ed552eba456fa14ef4cbeb": {
+    "name": "Làng bánh tráng Túy Loan",
+    "description": "Ghé lò bánh trong làng, bạn có thể xem người thợ tráng bánh bằng tay và thử bánh tráng mè nướng giòn, thơm mùi gạo và mè rang.",
+    "url": "https://visitdanang.travel/vi/kham-pha-lang-banh-trang-tuy-loan-di-san-500-nam-tuoi-o-da-nang-6978",
+    "match": "làng bánh tráng Túy Loan",
+    "context": "nướng"
+  },
+  "danang-2a5f5b29d470510c82bf61e270f9e4ac": {
+    "name": "Chùa Quán Thế Âm",
+    "description": "Ngôi chùa nằm dưới chân núi Kim Sơn. Trong động bên chùa có khối thạch nhũ tự nhiên mang dáng Bồ Tát Quán Thế Âm.",
+    "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/chua-quan-the-am-ngu-hanh-son.html",
+    "match": "Chùa Quan Thế Âm Ngũ Hành Sơn",
+    "context": "Kim Sơn"
+  },
+  "danang-2cb9861c4bb75380a45818102627027a": {
+    "name": "Biển Tam Thanh",
+    "description": "Dọc bãi cát ở Tam Thanh, bạn có thể ngắm thuyền neo ven bờ và những phiên chợ nhỏ của làng chài. Từ bãi biển cũng có thể ghé làng bích họa gần đó.",
+    "url": "https://danangfantasticity.com/bien-tam-thanh-cham-nguyen-so-noi-vung-bien-day-sac-mau",
+    "match": "Biển Tam Thanh",
+    "context": "làng chài"
+  },
+  "danang-2cc6686f855b555b901daa87aa99ecd3": {
+    "name": "Hải Vân Quan",
+    "description": "Trên đỉnh đèo nối Đà Nẵng với Huế, bạn có thể đi quanh cửa ải và tường thành đã được trùng tu, rồi nhìn xuống những sườn núi đổ ra biển.",
+    "url": "https://cttdt.danangportal.gov.vn/vi/w/di-tich-quoc-gia-hai-van-quan",
+    "match": "Hải Vân Quan",
+    "context": "dãy núi Hải Vân"
+  },
+  "danang-30ca4959cd605c34847453df00d8cfb6": {
+    "name": "Biển An Bàng",
+    "description": "Cách phố cổ Hội An một quãng ngắn, An Bàng có bờ cát trắng rộng và nước biển trong. Bạn có thể tản bộ dọc bờ hoặc nghỉ chân ngắm sóng.",
+    "url": "https://danangfantasticity.com/bien-an-bang",
+    "match": "Biển An Bàng",
+    "context": "Hội An"
+  },
+  "danang-311a4f3c8ac150d4bc09deb1ce8eaf3f": {
+    "name": "Art in Paradise Danang – Phòng tranh 3D Đà Nẵng",
+    "description": "Hãy thử đứng vào khung cảnh trong tranh rồi nhờ bạn đồng hành chụp ảnh. Thay đổi góc máy và tư thế sẽ khiến bạn như bước hẳn vào thế giới ba chiều.",
+    "url": "https://danangfantasticity.com/cung-kham-pha-art-in-paradise-danang-phong-tranh-3d-da-nang",
+    "match": "Art in Paradise Danang",
+    "context": "3D"
+  },
+  "danang-352f827c75e05c66bda5a92f6d1a82bf": {
+    "name": "Bana Rita Farm",
+    "description": "Dưới chân núi Bà Nà, bạn có thể đi dạo trong vườn, hái lá chè pha nước hoặc thử câu cá bên suối Cao Sơn.",
+    "url": "https://danangfantasticity.com/bana-rita-glamping-farm-hoa-phu-hoa-vang-da-nang",
+    "match": "Bana Rita Farm",
+    "context": "Cao Sơn"
+  },
+  "danang-38b66483bf295300bbab94b69772c917": {
+    "name": "Biển đêm Mỹ An",
+    "description": "Ngay cạnh phố An Thượng, bạn có thể đi dạo trên cát sau khi trời tối, ghé xe bán đồ ăn và nước uống hoặc xem các hoạt động ngoài trời khi có sự kiện.",
+    "url": "https://tuoitre.vn/da-nang-co-them-san-pham-du-lich-kinh-te-dem-tren-bai-bien-my-an-20220430205813108.htm",
+    "match": "bãi biển đêm Mỹ An",
+    "context": "An Thượng"
+  },
+  "danang-399a4cc4fecb5005aa5d1f8520326d02": {
+    "name": "Đà Nẵng quyến rũ",
+    "description": "Chương trình kể chuyện văn hóa Việt Nam qua âm nhạc và múa. Trên sân khấu, hình ảnh áo dài, nón lá và hoa sen đan xen với các tiết mục lấy cảm hứng từ văn hóa Chăm.",
+    "url": "https://danangfantasticity.com/show-dien-da-nang-quyen-ru",
+    "match": "Đà Nẵng quyến rũ",
+    "context": "Champa"
+  },
+  "danang-3d6c619a9edb51369196bafbe8093045": {
+    "name": "Bảo tàng Văn hóa Phật giáo",
+    "description": "Trên tầng hai chánh điện chùa Quán Thế Âm, bạn có thể xem tượng Phật, mộc bản in kinh, nhạc khí và đồ thờ được sưu tầm qua nhiều năm.",
+    "url": "https://danangfantasticity.com/bao-tang-van-hoa-phat-giao",
+    "match": "Bảo tàng Văn hóa Phật giáo",
+    "context": "Quán Thế Âm"
+  },
+  "danang-41a7891d24a55fba8dc86413671d6ca2": {
+    "name": "Bãi Bụt Sơn Trà",
+    "description": "Bãi cát nhỏ nép dưới chân núi Sơn Trà, nơi màu xanh của rừng trải xuống sát mặt biển. Bạn có thể men theo bờ để ngắm vịnh và chụp ảnh.",
+    "url": "https://danangbest.com/hoat-dong-giai-tri-tai-bai-but-da-nang-co-gi-hap-dan.html",
+    "match": "Bãi Bụt Sơn Trà",
+    "context": "Sơn Trà"
+  },
+  "danang-459af97a7b0e5eeaac0cc8d4bf46bf34": {
+    "name": "Thác Grăng",
+    "description": "Giữa rừng Tà Bhing, dòng nước trắng xóa đổ qua ba tầng đá. Tên thác gắn với câu chuyện người Cơ Tu kể về loài cá Grăng vượt thác.",
+    "url": "https://www.traveloka.com/vi-vn/explore/destination/thac-grang/447534",
+    "match": "Thác Grăng",
+    "context": "Cơ Tu"
+  },
+  "danang-465959a2b65d574a99c8ecb366aba837": {
+    "name": "Bảo tàng Y khoa Trường Đại học Phan Châu Trinh",
+    "description": "Các hiện vật và hình ảnh kỹ thuật số kể lại lịch sử y học Việt Nam và thế giới. Bạn còn có thể tìm hiểu cách bác sĩ ứng dụng trí tuệ nhân tạo trong y tế.",
+    "url": "https://danangfantasticity.com/bao-tang-y-khoa-truong-dai-hoc-phan-chau-trinh",
+    "match": "Bảo tàng Y khoa Trường Đại học Phan Châu Trinh",
+    "context": "y học"
+  },
+  "danang-47f32b71ac925569948411eb7d3dd084": {
+    "name": "Hội Thánh Truyền Giáo Cao Đài Đà Nẵng",
+    "description": "Tại Trung Hưng Bửu Tòa trên đường Hải Phòng, bạn có thể quan sát ba lối vào thánh thất và bức tranh trên bàn thờ thể hiện sự gặp gỡ của nhiều tôn giáo.",
+    "url": "https://danangfantasticity.com/hoi-thanh-truyen-giao-cao-dai-da-nang-trung-hung-buu-toa",
+    "match": "Trung Hưng Bửu Tòa",
+    "context": "Hải Phòng"
+  },
+  "danang-4d308c79cd605776abd03219b98a89bc": {
+    "name": "Khu du lịch Hòa Phú Thành",
+    "description": "Ở khu du lịch giữa rừng, bạn có thể chọn trượt thác bằng xuồng hơi nếu thích cảm giác mạnh, hoặc dành thời gian tắm suối và nghỉ ngơi bên dòng nước.",
+    "url": "https://visitdanang.travel/vi/khu-du-lich-sinh-thai-hoa-phu-thanh-thien-duong-mao-hiem-da-nang-8961",
+    "match": "Khu du lịch sinh thái Hòa Phú Thành",
+    "context": "trượt thác"
+  },
+  "danang-5627ce24c027507c8762f378d67adbbd": {
+    "name": "Chùa Ông Hội An",
+    "description": "Ngôi miếu trên đường Trần Phú thờ Quan Vân Trường. Khi đi qua các gian thờ, bạn có thể tìm hiểu vì sao cộng đồng người Hoa ở Hội An coi trọng chữ tín.",
+    "url": "https://vinwonders.com/vi/wonderpedia/news/tham-quan-chua-ong-hoi-an/",
+    "match": "chùa Ông Hội An",
+    "context": "Quan Vân Trường"
+  },
+  "danang-57055de6bddc505685b2f7accf612349": {
+    "name": "Bảo tàng Hồ Chí Minh – CNQK 5 và Bảo tàng Khu 5",
+    "description": "Trong cùng khuôn viên, bạn có thể xem mô hình nhà sàn và ao cá của Bác Hồ, sau đó ghé khu trưng bày tư liệu về lịch sử Khu 5.",
+    "url": "https://danangfantasticity.com/bao-tang-ho-chi-minh-chi-nhanh-quan-khu-5",
+    "match": "Bảo tàng Khu 5",
+    "context": "nhà sàn"
+  },
+  "danang-5e876d0cfed75f1b8860a4a4be0e167b": {
+    "name": "Rừng dừa Bảy mẫu",
+    "description": "Ngồi trên thuyền thúng, bạn có thể luồn qua những lạch nước hẹp dưới tán dừa ở Cẩm Thanh và xem người chèo thúng biểu diễn trên mặt nước.",
+    "url": "https://danangfantasticity.com/rung-dua-bay-mau",
+    "match": "Rừng dừa Bảy Mẫu",
+    "context": "thuyền thúng"
+  },
+  "danang-5f59d654c3425328a858444260e5c63b": {
+    "name": "Địa điểm Chiến thắng Núi Thành",
+    "description": "Tượng đài trên đồi ở Tam Nghĩa đánh dấu nơi diễn ra trận Núi Thành năm 1965. Bạn có thể dừng chân dâng hương và tìm hiểu lịch sử vùng đất gần Chu Lai.",
+    "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/di-tich-chien-thang-nui-thanh-25-5-1965-i",
+    "match": "Tượng đài chiến thắng Núi Thành",
+    "context": "Tam Nghĩa"
+  },
+  "danang-6232dea9ccf65eefa17c5ee8465dc6fe": {
+    "name": "Làng lụa Hội An",
+    "description": "Từ những chiếc kén tằm đến tấm lụa trên khung cửi, bạn có thể theo dõi từng công đoạn làm lụa và xem bộ sưu tập áo dài của làng.",
+    "url": "https://danangbest.com/lang-lua-hoi-an-di-san-truyen-thong-300-nam-tuoi.html",
+    "match": "Làng Lụa Hội An",
+    "context": "áo dài"
+  },
+  "danang-67f75f698182587582e83ebc783c20c9": {
+    "name": "Phố đi bộ Bạch Đằng",
+    "description": "Dạo từ Cầu Rồng về phía cầu Trần Thị Lý lúc lên đèn, bạn có thể ngắm mặt sông Hàn đổi màu và ghé xem các tiết mục đường phố khi có chương trình.",
+    "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/pho-di-bo-bach-dang-diem-hen-ben-song-han-khi-dem-xuong",
+    "match": "Phố đi bộ Bạch Đằng",
+    "context": "sông Hàn"
+  },
+  "danang-6889be04abb453f9901c4209f05706ca": {
+    "name": "The Heritage Show",
+    "description": "Một đêm diễn nối ba câu chuyện miền Trung qua điệu múa chén cung đình Huế, vũ điệu Apsara của người Chăm và tiếng bài chòi phố Hội.",
+    "url": "https://danangfantasticity.com/the-heritage-show",
+    "match": "The Heritage Show",
+    "context": "Apsara"
+  },
+  "danang-6c7ea536859850ba882500f9322c0149": {
+    "name": "Hội quán Quảng Đông",
+    "description": "Trong hội quán do cộng đồng người Hoa Quảng Đông dựng nên, hãy để ý các họa tiết trên gỗ và đá, những bức hoành phi lớn và lư trầm bằng đồng.",
+    "url": "https://hoianworldheritage.org.vn/vi/news/Diem-di-tich/Hoi-quan-Quang-Dong-17.hwh",
+    "match": "Hội quán Quảng Đông",
+    "context": "lư trầm"
+  },
+  "danang-6d116051476c5abe86cfb397892caac0": {
+    "name": "Nhà Trưng bày Hoàng Sa",
+    "description": "Năm chủ đề trưng bày đưa bạn từ địa lý quần đảo Hoàng Sa đến lịch sử hoạt động trên biển qua bản đồ, ảnh tư liệu và hiện vật.",
+    "url": "https://danangfantasticity.com/nha-trung-bay-hoang-sa",
+    "match": "Nhà Trưng bày Hoàng Sa",
+    "context": "bản đồ"
+  },
+  "danang-6e5f29997c7b5b0a913828aa151f1f33": {
+    "name": "Áo Dài Show Đà Nẵng",
+    "description": "Từ lễ phục cung đình triều Nguyễn đến tà áo trắng nữ sinh, chương trình kể chuyện trang phục Việt qua những hoạt cảnh như đám cưới truyền thống.",
+    "url": "https://danangfantasticity.com/ao-dai-show-da-nang-noi-ton-vinh-van-hoa-truyen-thong-viet-nam",
+    "match": "Áo Dài Show Đà Nẵng",
+    "context": "đám cưới"
+  },
+  "danang-6efc0414d58e538aa0f151dea9782a70": {
+    "name": "Đảo Ký Ức Hội An",
+    "description": "Bạn có thể dạo công viên chủ đề Ấn Tượng Hội An trên đảo. Điểm nhấn buổi tối là vở diễn ngoài trời tái hiện bốn thế kỷ lịch sử phố Hội.",
+    "url": "https://danangfantasticity.com/dao-ky-uc-hoi-an",
+    "match": "Đảo Ký Ức Hội An",
+    "context": "Ấn Tượng Hội An"
+  },
+  "danang-70ad9f639845536399cd79c6796b87be": {
+    "name": "Biển Phạm Văn Đồng",
+    "description": "Cuối trục đường từ cầu Sông Hàn ra biển là bãi cát trắng sát Công viên Biển Đông. Bạn có thể đi dạo ven sóng rồi ghé quảng trường bên cạnh.",
+    "url": "https://visitdanang.travel/vi/bai-bien-pham-van-dong-co-gi-hap-dan-trai-nghiem-ngay-trung-tam-11489",
+    "match": "Bãi biển Phạm Văn Đồng",
+    "context": "Công viên Biển Đông"
+  },
+  "danang-7349de6c36565ab88ff0472022ae4729": {
+    "name": "Biển Mỹ Khê",
+    "description": "Bờ cát trắng trải dài sát phố, thuận tiện cho một buổi đi chân trần đón bình minh, tắm biển hoặc thử các môn thể thao dưới nước.",
+    "url": "https://danangfantasticity.com/bien-my-khe",
+    "match": "Biển Mỹ Khê",
+    "context": "cát trắng"
+  },
+  "danang-76000844d8d4547cbd3156c32ee396ae": {
+    "name": "Khu đền Tháp Mỹ Sơn",
+    "description": "Giữa thung lũng là những cụm tháp gạch của người Chăm qua nhiều thế kỷ. Khi đi quanh chân tháp, bạn có thể ngắm kỹ các chi tiết điêu khắc và trang trí.",
+    "url": "https://danangfantasticity.com/khu-den-thap-my-son",
+    "match": "Khu đền tháp Mỹ Sơn",
+    "context": "Chăm"
+  },
+  "danang-78bb035fcba4571e82e8db91c5be95f7": {
+    "name": "Bãi Rạng Sơn Trà",
+    "description": "Dưới chân bán đảo Sơn Trà, những tảng đá lớn xen giữa các khoảng cát nhỏ. Từ bờ biển, hôm trời quang bạn có thể nhìn ra Cù Lao Chàm.",
+    "url": "https://tripmap.vn/news-bai_rang_son_tra_bai_da_hoang_so_ben_bo_bien_trong_xanh-c074f44a.html",
+    "match": "Bãi Rạng Sơn Trà",
+    "context": "Cù Lao Chàm"
+  },
+  "danang-7cbe28203c6b52aaac7e6f5bd8ae8e8a": {
+    "name": "Bãi biển Xuân Thiều – Biển Đỏ",
+    "description": "Bãi cát yên tĩnh phía tây bắc Đà Nẵng còn có tên là Biển Đỏ. Lúc bình minh, ánh nắng có thể nhuộm đỏ cả một khoảng mặt nước.",
+    "url": "https://visitdanang.travel/vi/bai-bien-xuan-thieu-da-nang-ve-dep-yen-binh-giua-long-pho-bien-6972",
+    "match": "Bãi biển Xuân Thiều",
+    "context": "Biển Đỏ"
+  },
+  "danang-8676d99eb07f566aa4ec2860a18f54b3": {
+    "name": "Làng chiếu Cẩm Nê",
+    "description": "Điều đặc biệt ở chiếu hoa Cẩm Nê nằm ở từng sợi lát. Người thợ nhuộm màu, phơi khô rồi đan các sợi thành hoa văn ngay trên khung dệt.",
+    "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/lang-chieu-cam-ne",
+    "match": "Làng chiếu Cẩm Nê",
+    "context": "nhuộm"
+  },
+  "danang-86efb23558d45ac3a9286004081e02d6": {
+    "name": "Cầu quay Sông Hàn",
+    "description": "Nhịp giữa của cầu có thể xoay để tàu đi qua. Phía đường Bạch Đằng có tấm bảng đồng ghi tên những người đã góp tiền xây cầu.",
+    "url": "https://danangfantasticity.com/cau-quay-song-han",
+    "match": "Cầu quay Sông Hàn",
+    "context": "Lê Duẩn"
+  },
+  "danang-8ab9197830b05eefb6110320d41ec99a": {
+    "name": "Sun World Ba Na Hills",
+    "description": "Từ cabin cáp treo, bạn có thể nhìn xuống rừng trên sườn núi Chúa. Lên cao hơn là Cầu Vàng với đôi bàn tay khổng lồ và những quảng trường của Làng Pháp.",
+    "url": "https://danangfantasticity.com/sun-world-ba-na-hills-2",
+    "match": "Sun World Ba Na Hills",
+    "context": "Cầu Vàng"
+  },
+  "danang-93da185bbbc451e6988f6bf091487314": {
+    "name": "Cham Spa & Massage",
+    "description": "Không gian nghỉ ngơi bên sông mang nét kiến trúc Chăm. Bạn có thể chọn ngâm nước lá của người Dao đỏ, xông hơi hoặc massage chân sau một ngày đi bộ.",
+    "url": "https://danangfantasticity.com/cham-spa-massage-vn",
+    "match": "Cham Spa & Massage",
+    "context": "Dao đỏ"
+  },
+  "danang-9805803ce2b95d9e958b419f998232c9": {
+    "name": "Đô thị cổ Hội An",
+    "description": "Đi bộ từ những con phố mái ngói ra bờ sông Hoài, bạn sẽ bắt gặp nhà cổ, hội quán và dấu tích của một thương cảng từng đón tàu buôn nhiều nước.",
+    "url": "https://danangfantasticity.com/do-thi-co-hoi-an",
+    "match": "Đô thị cổ Hội An",
+    "context": "thương cảng"
+  },
+  "danang-9af42024e3f55c24b375cddc68a320f8": {
+    "name": "Làng Mê",
+    "description": "Ở thôn Nam Yên, bãi cỏ và những chiếc lều nhìn ra sông Cu Đê, phía xa là núi. Đây là nơi để dã ngoại và thử nước ổi ép của vùng Hòa Bắc.",
+    "url": "https://danangfantasticity.com/lang-me-hoa-bac-hoa-vang-da-nang",
+    "match": "Làng Mê",
+    "context": "Cu Đê"
+  },
+  "danang-a141640a1ba955d996d3e3f536933786": {
+    "name": "Cầu chữ T trước Bảo tàng Đà Nẵng",
+    "description": "Lối đi hình chữ T nhô ra sông Hàn. Từ đầu cầu, bạn có thể ngắm đường chân trời bờ đông hoặc quay lại chụp mặt tiền Bảo tàng Đà Nẵng.",
+    "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#cau-chu-t-bao-tang-da-nang",
+    "match": "Cầu chữ T trước Bảo tàng Đà Nẵng",
+    "context": "Bạch Đằng"
+  },
+  "danang-a2c2e525901d5fa59e60f2ec3fb94228": {
+    "name": "Khu du lịch sinh thái Suối Hoa",
+    "description": "Ở vùng núi Phú Túc, những lối đi giữa vườn hoa dẫn bạn ra dòng suối. Có nhiều khoảng xanh để nghỉ chân, chụp ảnh và dã ngoại cùng gia đình.",
+    "url": "https://visitdanang.travel/vi/check-in-suoi-hoa-da-nang-voi-canh-sac-dep-quen-loi-ve-11515",
+    "match": "Suối Hoa Đà Nẵng",
+    "context": "Phú Túc"
+  },
+  "danang-a2ed3bb54569543799cd1f5bb7aa9019": {
+    "name": "Nghệ thuật Bài chòi Trung Bộ Việt Nam",
+    "description": "Bên sông Hoài, người chơi cầm thẻ gỗ, lắng nghe anh hiệu hát rồi dò tên quân bài trên thẻ. Bạn cũng có thể đứng xem và thưởng thức những câu hô dí dỏm.",
+    "url": "https://www.hoianworldheritage.org.vn/vi/news/Van-hoa-nghe-thuat/suc-song-di-san-bai-choi-noi-pho-hoi-2641.hwh",
+    "match": "Bài chòi ở Hội An",
+    "context": "sông Hoài"
+  },
+  "danang-a32c04e06742561b993fac9c3228683f": {
+    "name": "Khu phố du lịch An Thượng",
+    "description": "Từ bãi biển Mỹ Khê, bạn có thể tản bộ qua những con phố lát đá, ghé các quán ăn hoặc thử món đường phố tại chợ đêm trên đường Trần Bạch Đằng.",
+    "url": "https://thanhphodanang.com/pho-an-thuong-da-nang-di-dau-an-gi/",
+    "match": "Phố An Thượng Đà Nẵng",
+    "context": "Trần Bạch Đằng"
+  },
+  "danang-a5320b12eff5554fbe6cebb83ecf6b21": {
+    "name": "Trung tâm biểu diễn nghệ thuật Lune Hội An",
+    "description": "Dưới mái vòm tre bên ngã ba sông, vở xiếc tre Teh Dar đưa văn hóa Tây Nguyên lên sân khấu tròn qua các màn nhào lộn và tiếng cồng chiêng.",
+    "url": "https://danangfantasticity.com/trung-tam-bieu-dien-lune-hoi-an",
+    "match": "Trung tâm biểu diễn nghệ thuật Lune Hội An",
+    "context": "Teh Dar"
+  },
+  "danang-ad5106382c8954fcb89c27627ea1fd74": {
+    "name": "Bãi Đá Obama – Bãi Đa",
+    "description": "Những tảng đá đen xếp sát mép nước tạo nên nhiều góc chụp trên bán đảo Sơn Trà. Khi biển lặng, bạn có thể thấy san hô dưới làn nước trong gần bờ.",
+    "url": "https://daivietourist.vn/bai-da-obama-da-nang/",
+    "match": "Bãi đá Obama",
+    "context": "Sơn Trà"
+  },
+  "danang-af8c83da0bde5fadbb3e18139dc892a9": {
+    "name": "Nghề mộc Kim Bồng",
+    "description": "Ghé làng Kim Bồng bên sông Thu Bồn để tìm hiểu cách người thợ chạm trổ đồ gỗ, đóng thuyền và dựng nên những nếp nhà ở phố cổ Hội An.",
+    "url": "https://danangfantasticity.com/nghe-moc-kim-bong-hoi-an",
+    "match": "Nghề mộc Kim Bồng",
+    "context": "đóng thuyền"
+  },
+  "danang-ba321f05c14a54fda852fe8307d10c93": {
+    "name": "Chùa Tam Thai",
+    "description": "Sau khi vãn cảnh chùa trên ngọn Thủy Sơn của Ngũ Hành Sơn, bạn có thể ghé Vọng Giang Đài bên cạnh để ngắm sông, đồng ruộng và làng xóm phía dưới.",
+    "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/chua-tam-thai-i",
+    "match": "Chùa Tam Thai",
+    "context": "Thủy Sơn"
+  },
+  "danang-bae9236dad235afc9414a22f9670a005": {
+    "name": "Chợ đêm Sơn Trà",
+    "description": "Gần Cầu Rồng, những quầy hải sản và món ăn đường phố nằm cạnh các gian hàng thủ công. Bạn có thể ghé xem nghệ nhân viết thư pháp hoặc vẽ chân dung.",
+    "url": "https://visitdanang.travel/vi/kham-pha-cho-dem-son-tra-diem-vui-choi-nhon-nhip-giua-long-da-nang-11481",
+    "match": "chợ đêm Sơn Trà",
+    "context": "Cầu Rồng"
+  },
+  "danang-bb148328f24958938e2859e3e9bd2aa5": {
+    "name": "Nghề gốm Thanh Hà",
+    "description": "Ở Nam Diêu, người thợ phối hợp nhịp nhàng, một người đẩy bàn xoay, một người chuốt đất. Từ khối đất mềm, dáng chiếc bình dần hiện ra dưới tay thợ.",
+    "url": "https://danangfantasticity.com/nghe-gom-thanh-ha-hoi-an",
+    "match": "Làng gốm Thanh Hà",
+    "context": "Nam Diêu"
+  },
+  "danang-bb1c5fd8b31d5825a6214190b55ccf4b": {
+    "name": "Nhà lưu niệm Huỳnh Thúc Kháng",
+    "description": "Ngôi nhà ba gian hai chái nằm giữa vườn chè và cây ăn trái. Bên trong còn khung gỗ mít, họa tiết chạm khắc và đôi câu liễn học trò tặng cụ Huỳnh.",
+    "url": "https://cttdt.danangportal.gov.vn/vi/w/nha-luu-niem-huynh-thuc-khang-i",
+    "match": "Nhà lưu niệm Huỳnh Thúc Kháng",
+    "context": "gỗ mít"
+  },
+  "danang-be2c51e146045c288fa011ebb4651d14": {
+    "name": "Rạn Nam Ô",
+    "description": "Khi thủy triều xuống, những bãi đá hiện ra trước làng chài Nam Ô. Vào mùa xuân, lớp rêu xanh trên đá tạo thành những mảng màu nổi bật bên mép sóng.",
+    "url": "https://visitdanang.travel/vi/ran-nam-o",
+    "match": "Rạn Nam Ô",
+    "context": "rêu"
+  },
+  "danang-be9968b7d4f75d5aaf2f05a0f1330feb": {
+    "name": "Nami Beach Club",
+    "description": "Thuộc khu nghỉ dưỡng Mikazuki, câu lạc bộ ven vịnh Đà Nẵng có hồ bơi ngoài trời, ghế tắm nắng và quầy bar để bạn vừa nghe nhạc vừa ngắm biển.",
+    "url": "https://danangfantasticity.com/nami-beach-club-tai-da-nang-mikazuki-japanese-resorts-spa",
+    "match": "Nami Beach Club",
+    "context": "Mikazuki"
+  },
+  "danang-bfed764ccfec5c298328d80f18667c7a": {
+    "name": "Công viên APEC",
+    "description": "Mái vòm thép uốn cong như cánh diều bên bờ tây sông Hàn. Dọc lối đi trong công viên là những tác phẩm điêu khắc do các nền kinh tế APEC gửi tặng.",
+    "url": "https://www.ttsnc-haichau.vn/cong-vien-apec/gioi-thieu-ve-cong-vien-apec-da-nang.html",
+    "match": "Công viên APEC Đà Nẵng",
+    "context": "cánh diều"
+  },
+  "danang-bff59cdeea11528e986d85a99cf430bb": {
+    "name": "Vườn nho thung lũng Nam Yên",
+    "description": "Dưới những giàn nho ở thung lũng Nam Yên, bạn có thể chụp ảnh, thử si rô nho và tự hái quả khi vườn vào mùa thu hoạch.",
+    "url": "https://danangfantasticity.com/vuon-nho-thung-lung-nam-yen-yen-valley-hoa-bac-hoa-vang-da-nang",
+    "match": "Vườn nho thung lũng Nam Yên",
+    "context": "hái nho"
+  },
+  "danang-c030c203a9f752a28bc41771190b5f91": {
+    "name": "Nhà thờ giáo xứ Chính tòa Đà Nẵng",
+    "url": "https://danangfantasticity.com/nha-tho-giao-xu-chanh-toa-da-nang-vn",
+    "description": "Nhìn lên đỉnh tháp nhà thờ màu hồng, bạn sẽ thấy chú gà kim loại gắn với tên gọi Nhà thờ Con Gà. Phía sau nhà thờ còn có hang đá Đức Mẹ.",
+    "match": "Nhà thờ giáo xứ Chính tòa Đà Nẵng",
+    "context": "Con Gà"
+  },
+  "danang-c04a3dfa4e60552cb505b7210cf9012d": {
+    "name": "Động Âm Phủ",
+    "url": "https://visitdanang.travel/vi/ghe-tham-dong-am-phu-da-nang-chon-huyen-ao-tai-ngu-hanh-son",
+    "description": "Dưới chân núi Thủy Sơn, lối đi trong hang dẫn qua những cụm tượng mô tả cõi âm. Các cảnh này kể chuyện về thiện, ác và luật nhân quả.",
+    "match": "Động Âm Phủ",
+    "context": "Thủy Sơn"
+  },
+  "danang-c271b4cf46f35071a10d4a583fa2fedd": {
+    "name": "Chùa Linh Ứng Non Nước",
+    "url": "https://sovaba.travel/blog/bai-viet-chua-linh-ung-ngu-hanh-son-linh-thieng-giua-nui-da",
+    "description": "Theo những bậc đá lên núi Thủy Sơn, bạn sẽ gặp ngôi chùa cổ còn gọi là chùa Non Nước. Từ sân chùa, bạn có thể ngắm cảnh núi đá Ngũ Hành Sơn.",
+    "match": "Chùa Linh Ứng Ngũ Hành Sơn",
+    "context": "Non Nước"
+  },
+  "danang-c3d104bed5c05514835af378efec3b7c": {
+    "name": "Nghề làm nước mắm Nam Ô",
+    "url": "https://danangfantasticity.com/nghe-lam-nuoc-mam-nam-o",
+    "description": "Ở làng biển Nam Ô, cá cơm than và muối là hai nguyên liệu chính làm nên nước mắm. Bạn có thể tìm hiểu cách người dân chọn cá và ủ mắm theo kinh nghiệm gia đình.",
+    "match": "nước mắm Nam Ô",
+    "context": "cá cơm"
+  },
+  "danang-c56b427992bc53bcbe573b1a4f17393e": {
+    "name": "Phật viện Đồng Dương",
+    "url": "https://danangfantasticity.com/di-tich-khao-co-va-kien-truc-nghe-thuat-phat-vien-dong-duong",
+    "description": "Tháp Sáng và các nền móng còn lại giúp bạn hình dung quy mô của một trung tâm Phật giáo Champa hình thành từ thế kỷ IX.",
+    "match": "Phật viện Đồng Dương",
+    "context": "Tháp Sáng"
+  },
+  "danang-c779a76d50c15e7495e8e2d1dcfda700": {
+    "name": "Bãi biển Hà My",
+    "url": "https://baodanang.vn/bai-bien-ha-my-kinh-nghiem-du-lich-quang-nam-tu-a-z-3153809.html",
+    "description": "Giữa Đà Nẵng và Hội An, bãi Hà My có dải cát trắng và những hàng dừa ven bờ. Bạn có thể dạo biển từ sớm, đón nắng và nghe sóng vỗ.",
+    "match": "Bãi biển Hà My",
+    "context": "Hội An"
+  },
+  "danang-cbb8c99bdd0a5474bd1895c72859aa98": {
+    "name": "Danh thắng Hồ Phú Ninh",
+    "url": "https://danangfantasticity.com/danh-thang-ho-phu-ninh",
+    "description": "Từ bờ hồ, bạn có thể ngắm các đảo phủ cây xanh nối tiếp nhau giữa mặt nước. Đảo Rùa và đảo Khỉ nằm trong số hơn 30 đảo lớn nhỏ ở đây.",
+    "match": "Hồ Phú Ninh",
+    "context": "đảo Rùa"
+  },
+  "danang-ce99f14c239059bf80a05200dd910d70": {
+    "name": "VinWonders Nam Hội An",
+    "url": "https://danangfantasticity.com/vinwonders-nam-hoi-an",
+    "description": "Bạn có thể đi thuyền ngắm động vật ở River Safari, tìm hiểu nghề truyền thống trên Đảo Văn hóa Dân gian hoặc thử các trò chơi cảm giác mạnh.",
+    "match": "VinWonders Nam Hội An",
+    "context": "River Safari"
+  },
+  "danang-cff3cef65bf351d08285467545676833": {
+    "name": "Yên Retreat",
+    "url": "https://danangfantasticity.com/yen-retreat-hoa-bac-hoa-vang-da-nang",
+    "description": "Ở Hòa Bắc, Yên có bãi cắm trại bên sông nhìn ra núi. Nếu chỉ ghé trong ngày, bạn có thể uống cà phê hoặc dùng bữa ngoài trời.",
+    "match": "Yên Retreat",
+    "context": "Hòa Bắc"
+  },
+  "danang-d231aab50cd15927bc449d562373050c": {
+    "name": "Mikazuki Water Park 365",
+    "url": "https://mikazuki.com.vn/vn/indoor-water-park.html",
+    "description": "Khu vui chơi có mái che và nước ấm nên bạn vẫn có thể ghé vào ngày mưa. Thử đường trượt Rồng, chơi ở hồ tạo sóng hoặc thả mình trên sông lười.",
+    "match": "Công viên nước Mikazuki 365",
+    "context": "sông lười"
+  },
+  "danang-d26db5deaa8a5ea5aaaa6b16c79cc007": {
+    "name": "Biển Cửa Đại",
+    "url": "https://danangfantasticity.com/bien-cua-dai",
+    "description": "Cách phố cổ Hội An khoảng 5 km, Cửa Đại là nơi sông Thu Bồn đổ ra biển. Dọc bờ, bạn có thể nhìn thuyền ra khơi về phía Cù Lao Chàm.",
+    "match": "Biển Cửa Đại",
+    "context": "Thu Bồn"
+  },
+  "danang-d7149416616f516a8b11529d40c20d77": {
+    "name": "Cầu Thuận Phước",
+    "url": "https://danangfantasticity.com/cau-thuan-phuoc",
+    "description": "Cây cầu treo bắc qua cửa sông Hàn, ngay nơi sông đổ ra vịnh Đà Nẵng. Từ bờ sông, bạn có thể ngắm hai trụ tháp và những đường cong của dây cáp.",
+    "match": "Cầu Thuận Phước",
+    "context": "sông Hàn"
+  },
+  "danang-d7c89db820745d6cab170f4bbae77957": {
+    "name": "Bảo tàng Đà Nẵng",
+    "url": "https://danangfantasticity.com/bao-tang-da-nang-42-44-bach-dang-31-tran-phu",
+    "description": "Trong cụm nhà bên đường Bạch Đằng, những bức ảnh, hiện vật và phim trình chiếu 3D kể lại quá trình hình thành đô thị Đà Nẵng. Lối vào ở 31 Trần Phú.",
+    "match": "Bảo tàng Đà Nẵng",
+    "context": "Trần Phú"
+  },
+  "danang-d994fa0c289f5b28aa55796e2639622d": {
+    "name": "Động Huyền Không",
+    "url": "https://visitdanang.travel/vi/kham-pha-dong-huyen-khong-da-nang-bi-an-linh-thieng-ngu-hanh-son",
+    "description": "Trong lòng núi Thủy Sơn, ánh nắng lọt qua các khe trên vòm hang cao, chiếu xuống những pho tượng Phật và các vách đá tự nhiên.",
+    "match": "động Huyền Không",
+    "context": "Thủy Sơn"
+  },
+  "danang-da71a919bd70563faefe0485d0a7b1f1": {
+    "name": "Bảo tàng Đồng Đình",
+    "url": "https://danangfantasticity.com/bao-tang-dong-dinh",
+    "description": "Giữa rừng Sơn Trà, bạn có thể ghé những ngôi nhà rường cổ và xem bộ sưu tập gốm của các nền văn hóa Sa Huỳnh, Champa và Đại Việt.",
+    "match": "Bảo tàng Đồng Đình",
+    "context": "Sơn Trà"
+  },
+  "danang-da73f621b24d5d36afd4a4272e518a40": {
+    "name": "Nghề trồng rau Trà Quế",
+    "url": "https://danangfantasticity.com/nghe-trong-rau-tra-que-hoi-an",
+    "description": "Dạo giữa những luống húng, ngò và rau é, bạn có thể tìm hiểu cách người làng dùng rong từ đầm Trà Quế và sông Để Võng để bón rau.",
+    "match": "rau Trà Quế",
+    "context": "Để Võng"
+  },
+  "danang-dc128b5a7cef5a86a87bf1158d1da826": {
+    "name": "Địa điểm Chiến thắng Cấm Dơi",
+    "url": "https://cttdt.danangportal.gov.vn/vi/w/chien-thang-cam-doi-8-1972-i",
+    "description": "Trên đỉnh đồi Cấm Dơi ở Quế Sơn, tượng đài khắc họa hai người cùng nâng một em bé lên cao. Công trình tưởng niệm chiến thắng tháng 8 năm 1972.",
+    "match": "Chiến thắng Cấm Dơi",
+    "context": "Quế Sơn"
+  },
+  "danang-e0aac8aefaa1565d8e8cb24e00aabf1f": {
+    "name": "Leaf Village & Farm",
+    "url": "https://danangfantasticity.com/leaf-village-farm-lang-la-da-nang",
+    "description": "Tại Làng Lá ở Hòa Bắc, bạn có thể tự tay trồng cây, chăm vườn và thưởng thức các món làm từ nông sản của trang trại giữa núi rừng.",
+    "match": "Leaf Village & Farm",
+    "context": "Hòa Bắc"
+  },
+  "danang-e1b7963506f95d35ab8a9f4bdb9a9b0f": {
+    "name": "Bảo tàng Ký ức điêu khắc đá mỹ nghệ Non Nước",
+    "url": "https://danangfantasticity.com/bao-tang-ky-uc-dieu-khac-da-my-nghe-non-nuoc-ngu-hanh-son",
+    "description": "Dưới chân núi Thủy Sơn, bảo tàng lưu giữ dụng cụ chế tác thủ công và các sản phẩm đá qua nhiều thời kỳ, kể lại câu chuyện của những người thợ Non Nước.",
+    "match": "Bảo tàng Ký ức điêu khắc đá mỹ nghệ Non Nước",
+    "context": "Thủy Sơn"
+  },
+  "danang-e3edcbcdc0245ab5894f1d56de328032": {
+    "name": "Bảo tàng Điêu khắc Chăm Đà Nẵng",
+    "url": "https://danangfantasticity.com/bao-tang-dieu-khac-cham-da-nang",
+    "description": "Các phòng trưng bày mang tên Mỹ Sơn, Trà Kiệu và Đồng Dương giúp bạn so sánh hình tượng các vị thần và hoa văn trên tác phẩm điêu khắc Champa.",
+    "match": "Bảo tàng Điêu khắc Chăm Đà Nẵng",
+    "context": "Trà Kiệu"
+  },
+  "danang-e54374a9ce3e5f3b83cc260d91bd8c9a": {
+    "name": "Biển Bình Minh",
+    "url": "https://danangfantasticity.com/bien-binh-minh-cham-nguyen-so-noi-ngay-moi-bat-dau",
+    "description": "Ghé bãi biển ở Thăng An vào sáng sớm, bạn có thể đón mặt trời lên và nhìn những chiếc thuyền nhỏ trở về sau một đêm đánh cá.",
+    "match": "Biển Bình Minh",
+    "context": "Thăng An"
+  },
+  "danang-e5a724d34ce357d1a89d45a7c78d9b96": {
+    "name": "Bảo tàng văn hoá Sa Huỳnh",
+    "url": "https://danangfantasticity.com/bao-tang-van-hoa-sa-huynh-hoi-an",
+    "description": "Giữa phố cổ Hội An, những mộ chum, đồ trang sức và hiện vật khảo cổ cho thấy cách cư dân Sa Huỳnh sinh sống, chế tác và buôn bán cách đây khoảng 2.000 năm.",
+    "match": "văn hoá Sa Huỳnh",
+    "context": "mộ chum"
+  },
+  "danang-e5c83922eca0595fb4a42c7ac4293260": {
+    "name": "Khu du lịch sinh thái Cổng Trời Đông Giang",
+    "url": "https://danangfantasticity.com/khu-du-lich-sinh-thai-cong-troi-dong-giang",
+    "description": "Bạn có thể ngắm thác Tiên và thác Trứng Rồng giữa núi rừng phía tây Đà Nẵng, rồi ghé khu giới thiệu văn hóa của người Cơ Tu.",
+    "match": "Cổng Trời Đông Giang",
+    "context": "Cơ Tu"
+  },
+  "danang-e5ed2543610f5145b09bcd3219afcf20": {
+    "name": "Khu du lịch Suối Lương",
+    "url": "https://danangfantasticity.com/khu-sinh-thai-suoi-luong-hai-van-park",
+    "description": "Dưới chân đèo Hải Vân, con suối chảy giữa rừng cây. Dọc lối tham quan có cổng hình chim Lạc, phù điêu Mẹ Âu Cơ và nhiều kiểu nhà truyền thống.",
+    "match": "Suối Lương",
+    "context": "Hải Vân"
+  },
+  "danang-e60b2c815f975bb78f09ea8387883ab2": {
+    "name": "Hồ Hòa Trung",
+    "url": "https://crystalbay.com/62-ho-hoa-trung--diem-cam-trai-check-in-hut-gioi-tre-tai-da-nang-n63954.html",
+    "description": "Khi nước rút vào mùa khô, những bãi cỏ rộng hiện ra ven hồ. Đây là lúc bạn dễ tìm được góc chụp có cả đồng cỏ, mặt nước và dãy núi phía xa.",
+    "match": "Hồ Hòa Trung",
+    "context": "mùa khô"
+  },
+  "danang-e908e2fdc099515fa5506aeff779dce9": {
+    "name": "Chợ Cồn",
+    "url": "https://danangfantasticity.com/mua-sam/cho-con-da-nang-2",
+    "description": "Theo các dãy hàng ăn trong và ngoài chợ, bạn có thể thử mì Quảng, bánh bột lọc, ram cuốn cải rồi ghé quầy chè hoặc chọn đặc sản khô mang về.",
+    "match": "Chợ Cồn Đà Nẵng",
+    "context": "mì Quảng"
+  },
+  "danang-ec1036fe609b5f00b843e241a957f24d": {
+    "name": "Nghề điêu khắc đá mỹ nghệ Non Nước",
+    "url": "https://danangfantasticity.com/nghe-dieu-khac-da-my-nghe-non-nuoc",
+    "description": "Tại làng nghề dưới chân Ngũ Hành Sơn, bạn có thể tìm hiểu cách thợ đá tạo dáng, chạm từng chi tiết và đánh bóng bề mặt tượng.",
+    "match": "Nghề điêu khắc đá mỹ nghệ Non Nước",
+    "context": "Ngũ Hành Sơn"
+  },
+  "danang-ed4fd744a1f95ca398cf65630612489c": {
+    "name": "Cầu Tình Yêu và tượng Cá chép hóa rồng",
+    "url": "https://sgotrip.com/vi/post/diem-du-lich/cau-tinh-yeu-ca-chep-hoa-rong-67",
+    "description": "Từ tượng Cá chép hóa rồng bên bờ đông sông Hàn, đi vài bước là tới cầu tàu với những đèn lồng hình trái tim. Buổi tối, từ đây nhìn rõ Cầu Rồng lên đèn.",
+    "match": "Cầu Tình Yêu và tượng Cá chép hoá rồng",
+    "context": "sông Hàn"
+  },
+  "danang-eea1636947d055469723ee17c3378fbd": {
+    "name": "Hội quán Phước Kiến",
+    "url": "https://qta.org.vn/hoi-quan-phuc-kien-hoi-an/",
+    "description": "Hội quán còn có tên là Phúc Kiến, ở số 46 Trần Phú, Hội An. Qua cổng tam quan, bạn sẽ thấy những vòng nhang lớn và điện thờ Thiên Hậu Thánh Mẫu.",
+    "match": "Hội quán Phúc Kiến",
+    "context": "Trần Phú"
+  },
+  "danang-f1d8b8ef3eff5f95881729e83da6830a": {
+    "name": "Công viên suối khoáng nóng Núi Thần Tài – Hot Spring Park",
+    "url": "https://danangfantasticity.com/cong-vien-suoi-khoang-nong-nui-than-tai",
+    "description": "Giữa vùng núi Bà Nà – Núi Chúa, bạn có thể ngâm mình trong nước khoáng nóng, thử tắm bùn hoặc đưa trẻ đến khu vui chơi dưới nước.",
+    "match": "suối khoáng nóng Núi Thần Tài",
+    "context": "tắm bùn"
+  },
+  "danang-f6ae497bb0b857c78c7299b1ac40621f": {
+    "name": "Bảo tàng Mỹ thuật Đà Nẵng",
+    "url": "https://danangfantasticity.com/bao-tang-my-thuat-da-nang",
+    "description": "Sau khi xem tranh sơn mài, tranh lụa và điêu khắc hiện đại, bạn có thể lên tầng ba ngắm bộ mặt nạ tuồng cùng các tác phẩm mỹ thuật dân gian.",
+    "match": "Bảo tàng Mỹ thuật Đà Nẵng",
+    "context": "mặt nạ"
+  },
+  "danang-fccda0bd055e566985f544f1c4ce5f80": {
+    "name": "Chùa Linh Ứng Bãi Bụt – tượng Phật Bà Quan Âm",
+    "url": "https://cttdt.danangportal.gov.vn/vi/w/chua-linh-ung-son-tra-i",
+    "description": "Trên bán đảo Sơn Trà, tượng Quan Thế Âm cao 67 m đứng tựa núi và hướng ra biển. Trong sân chùa, bạn còn có thể ngắm các pho tượng La Hán.",
+    "match": "Chùa Linh Ứng Bãi Bụt",
+    "context": "Sơn Trà"
+  },
+  "danang-fe746df0b68a53858917bded1b79ae86": {
+    "name": "Bảo tàng Đà Nẵng cơ sở 2",
+    "url": "https://danangfantasticity.com/bao-tang-da-nang-co-so-2",
+    "description": "Cơ sở ở Bàn Thạch từng là Bảo tàng Quảng Nam. Bạn có thể dạo vườn tượng danh nhân và xem hiện vật về đời sống của người Cơ Tu, Xơ Đăng ở xứ Quảng.",
+    "match": "Bảo tàng Đà Nẵng cơ sở 2",
+    "context": "Quảng Nam"
+  }
+}

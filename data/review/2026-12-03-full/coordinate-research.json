@@ -1,0 +1,117 @@
+{
+  "danang-24f2a0d1a1ed552eba456fa14ef4cbeb": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://visitdanang.travel/vi/kham-pha-lang-banh-trang-tuy-loan-di-san-500-nam-tuoi-o-da-nang-6978",
+      "https://www.google.com/maps?cid=3557395082355472324"
+    ],
+    "kind": "public_pickup",
+    "latitude": 15.9929374,
+    "longitude": 108.141318,
+    "reason": "Cổng du lịch chỉ dẫn có thể gửi xe tại nhà văn hóa thôn Túy Loan. Chọn nhà văn hóa Túy Loan Đông 1 làm điểm hẹn công cộng được ghi rõ trên bản đồ. Địa chỉ hộ làm bánh, giờ đón và dịch vụ vẫn cần xác nhận riêng.",
+    "status": "source_pin"
+  },
+  "danang-40755099fad45889bdddfe6c4924ed36": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://hoianheritage.danang.gov.vn/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/cac-di-tich-lien-quan-den-tuc-tho-cung-ca-ong-o-hoi-an-1118.html",
+      "https://danangfantasticity.com/ja/di-tich-lich-su/di-tich-quoc-gia-tai-da-nang",
+      "https://www.google.com/maps?cid=15933715355105626306"
+    ],
+    "kind": "feature",
+    "latitude": 15.9575044,
+    "longitude": 108.5069847,
+    "reason": "Tên di tích cấp quốc gia chỉ lăng thờ cá Ông tại Bãi Làng, Tân Hiệp. Ghim gốc trỏ Lăng Ông An Bàng cấp tỉnh. Ghim Lăng Ông (Whale Temple) tại Bãi Làng khớp mô tả của Trung tâm Di sản Hội An.",
+    "resolved_area": "Bãi Làng, Tân Hiệp, Cù Lao Chàm",
+    "road_access": "no_car",
+    "status": "source_pin"
+  },
+  "danang-4280313575af53f4bce4a56b037b334f": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://machausilk.com/",
+      "https://nhandan.vn/duyen-to-tam-lang-lua-ma-chau-post754268.html",
+      "https://www.google.com/maps?cid=12235348039410053242"
+    ],
+    "kind": "representative_workshop",
+    "latitude": 15.8258113,
+    "longitude": 108.2571485,
+    "reason": "Dùng cơ sở Lụa Mã Châu, 211 Trương Chí Cương, làm điểm đến đại diện cho làng nghề Nam Phước. Website công ty và ghim cơ sở trùng tên, số nhà. Nguồn độc lập xác nhận hoạt động đón khách theo đề án của cơ sở.",
+    "resolved_address": "211 Trương Chí Cương, Nam Phước, Đà Nẵng",
+    "status": "source_pin"
+  },
+  "danang-786cd822ef3c539aa8d8d749a8044508": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://vietnamtourism.vn/index.php/tourism/items/1048/3",
+      "https://www.halotravel.vn/khe-lim/",
+      "https://suntraveldanang.com/travel-guide/khe-lim-stream-dai-loc-guide/",
+      "https://www.google.com/maps?cid=6998298194069717866"
+    ],
+    "kind": "visitor_approach",
+    "latitude": 15.8214061,
+    "longitude": 107.9571533,
+    "reason": "Ghim có tên Khu Du Lịch Sinh thái Khe Lim từ liên kết bản đồ của bài hướng dẫn. Khớp mã vị trí RXC4+HV6, địa bàn Hà Nha và hướng tiếp cận theo quốc lộ 14B được Cục Du lịch và tài liệu địa phương mô tả. Tọa độ dùng đại diện điểm tiếp cận, không đặt tại tầng thác.",
+    "resolved_area": "Hà Nha, Đà Nẵng",
+    "status": "source_pin"
+  },
+  "danang-78bb035fcba4571e82e8db91c5be95f7": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://cttdt.danangportal.gov.vn/images/danang/file/2016-VB%20ban%20hanh/DS%20nha%20hang%20dat%20chuan%20phuc%20vu-%20cap%20nhat%2024-05-2016_.PDF#page=11",
+      "https://dongdinhmuseum.vn/ban-do-son-tra-2026352293522935229",
+      "https://www.google.com/maps?cid=946935602289527686",
+      "https://sunworld.vn/vi/tin-tuc-du-lich/tong-hop-thong-tin-du-lich-son-tra-da-nang-moi-nhat-6107"
+    ],
+    "kind": "representative_landmark",
+    "latitude": 16.105964,
+    "longitude": 108.2932741,
+    "reason": "Ghim khu Suối Rạng làm mốc khu vực Bãi Rạng trên bán đảo. Danh sách của thành phố ghi Suối Rạng ở Bãi Rạng, Thọ Quang. Bản đồ của Bảo tàng Đồng Đình xác nhận đây là một điểm dừng trên bán đảo. Tọa độ biểu thị mốc định vị, còn giờ tiếp cận bãi cần xác nhận riêng.",
+    "status": "source_pin"
+  },
+  "danang-b3a7b949606c590d870bb23a426279f2": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://banhkhome.com/lien-he",
+      "https://thuongmaibiengioimiennui.gov.vn/data/files/Web%20SP%20%C4%91%E1%BA%B7c%20tr%C6%B0ng%20%C4%90%C3%A0%20N%E1%BA%B5ng%20%28dx%29%281%29.pdf#page=36",
+      "https://www.google.com/maps?cid=15185686020714091881"
+    ],
+    "kind": "representative_workshop",
+    "latitude": 16.0108313,
+    "longitude": 108.2055976,
+    "reason": "Dùng ghim địa chỉ 200/1 Ông Ích Đường của cơ sở bánh khô mè Bà Liễu Mẹ, được đơn vị sản xuất và tài liệu OCOP công bố. Đây là mốc địa chỉ của cơ sở đại diện. Giờ đón đoàn và phí trải nghiệm vẫn cần xác minh.",
+    "resolved_address": "200/1 Ông Ích Đường, Cẩm Lệ, Đà Nẵng",
+    "status": "source_pin"
+  },
+  "danang-bb356b6d73855260aed4e5dccf9f9ece": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://danang.gov.vn/vi/web/dng/w/thac-o-o-thanh-am-giua-trung-du-xu-tien",
+      "https://cttdt.danangportal.gov.vn/en/web/dng/w/du-an-khu-du-lich-thac-o-o-tien-chau",
+      "https://www.google.com/maps?cid=2164237765675019385"
+    ],
+    "kind": "feature",
+    "latitude": 15.505058,
+    "longitude": 108.2678742,
+    "reason": "Ghim Thác Ồ Ồ tại Sơn Cẩm Hà khớp khu thác nhiều tầng của làng Thanh Khê, Tiên Châu cũ trong hồ sơ thành phố. Tọa độ là địa danh thác. Đường bộ cuối tuyến qua ghềnh đá và chưa có điểm đón ô tô được xác nhận.",
+    "resolved_area": "Tiên Châu cũ, Sơn Cẩm Hà",
+    "road_access": "no_car",
+    "status": "source_pin"
+  },
+  "danang-df4657aaa2ab5c558f2b6abc9cea59d7": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://hoianheritage.net/uploads/download/dinh-tien-hien-bai-lang.pdf#page=1",
+      "https://danangfantasticity.com/ja/di-tich-lich-su/di-tich-quoc-gia-tai-da-nang",
+      "https://thangbinh.danang.gov.vn/chi-tiet-tin/group/122/nid/14881/vai-net-ve-di-tich-lich-su-cap-tinh-mo-tien-hien-lang-tien-chau",
+      "https://www.google.com/maps?cid=12372696328966127734"
+    ],
+    "kind": "feature",
+    "latitude": 15.95724,
+    "longitude": 108.5077162,
+    "reason": "Tên di tích cấp quốc gia Lăng Tiền Hiền xác định là Đình Tiền Hiền, xóm Giữa, Bãi Làng. Tọa độ ghim Đình Tiền Hiền Cù Lao Chàm khớp hồ sơ. Mộ Tiền hiền làng Tiên Châu tại Thăng Trường là di tích cấp tỉnh khác.",
+    "resolved_area": "Bãi Làng, Tân Hiệp, Cù Lao Chàm",
+    "road_access": "no_car",
+    "status": "source_pin"
+  }
+}

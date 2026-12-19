@@ -1,0 +1,13 @@
+\chapter*{Abstract}
+\phantomsection\addcontentsline{toc}{chapter}{Abstract}
+\shorthead{Abstract}
+A constraint-aware travel planning model can generate feasible and personalized itineraries under real-world constraints. Incorporating a greedy solution hint substantially improves the ability of CP-SAT to find feasible itineraries within a limited computational budget.
+
+This project studies single-day round trips in and around Đà Nẵng, Vietnam. The planner selects attractions and orders visits subject to opening periods, fixed performances, shared admission tickets, a spending limit and a return deadline. It first maximizes the reward assigned to visits and matching interests. Among equally rewarding itineraries, it minimizes driving time. A web application also filters visiting hours using local precipitation forecasts.
+
+The evaluation uses 300 generated requests drawn from 100 attractions with directed road travel times. Every request has an independently checked one-stop itinerary. Two configurations of the same model receive identical inputs and a ten-second search limit. Baseline CP-SAT returned 240 valid, nonempty itineraries. With a greedy hint, it returned 300. The largest group accounted for 49 of the 60 additional itineraries. The number of proven optima changed from 177 to 178, while the 95th percentile of total processing time rose from 10.09 to 10.16 seconds.
+
+The main benefit was more reliable delivery of an itinerary under the search limit. The experiment measures the specified scoring rule on a fixed benchmark. User satisfaction and performance under changing weather remain separate evaluation questions.
+
+\bigskip
+\noindent\textbf{Keywords}\quad Constraint programming, CP-SAT, itinerary optimization, greedy insertion, time windows, computational benchmarking.

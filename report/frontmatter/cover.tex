@@ -1,0 +1,43 @@
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\fill[Ink] (current page.north west) rectangle ([yshift=-7mm]current page.north east);
+\fill[Teal] ([xshift=139mm]current page.north west) rectangle ([yshift=-7mm]current page.north east);
+\end{tikzpicture}
+{\sffamily\bfseries\large\color{Teal}\MakeUppercase{\CourseName}\hfill
+\textcolor{Muted}{\normalsize TECHNICAL REPORT}}\par
+\ifx\InstitutionName\empty\else{\sffamily\InstitutionName\par}\fi
+\vspace{23mm}
+{\sffamily\bfseries\fontsize{33}{38}\selectfont\color{Ink}
+Constraint-Aware and\\Travel Planning Agent\\for Da Nang\par}
+\vspace{6mm}
+{\large\color{Muted}Single-day itinerary optimization with OR-Tools CP-SAT\par}
+\vspace{16mm}
+\begin{tikzpicture}[x=1.0525cm,y=1cm,font=\sffamily]
+\path[use as bounding box] (0,0) rectangle (15.96,7.0);
+\fill[Fog] (0,0) rectangle (15.96,7);
+\begin{scope}
+\clip (0,0) rectangle (15.96,7);
+\foreach \x in {0.6,1.25,...,16.4}{
+  \foreach \y in {0.55,1.2,...,7.0}{\fill[Teal!20] (\x,\y) circle(.013);}
+}
+\draw[Teal,line width=2.2pt,rounded corners=8pt] (1.25,2.65)--(4.25,2.65)--(6.3,4.70)--(9.5,4.70)--(11.55,2.65)--(14.6,2.65);
+\draw[Muted!65,dashed,line width=1pt,rounded corners=12pt] (14.6,2.65)--(14.6,.7)--(1.25,.7)--(1.25,2.65);
+\draw[Muted!70,line width=1pt,-{Stealth[length=2.7mm]}] (8.4,.7)--(7.5,.7);
+\foreach \a/\b in {1.25/2.65,14.6/2.65}{\fill[Ink] (\a,\b) circle(.185);\fill[white] (\a,\b) circle(.074);}
+\foreach \a/\b/\num in {4.25/2.65/1,8.0/4.70/2,11.55/2.65/3}{
+\fill[white] (\a,\b) circle(.33);\fill[Teal] (\a,\b) circle(.271);
+\node[text=white,font=\sffamily\small\bfseries] at (\a,\b) {\num};}
+\node[align=left,anchor=west,font=\sffamily\small\bfseries,text=Ink] at (.57,3.48) {Station\\14:00};
+\node[align=right,anchor=east,font=\sffamily\small\bfseries,text=Ink] at (15.34,3.48) {Station\\17:56};
+\node[align=center,font=\sffamily\small,text=Ink] at (4.25,1.67) {\textbf{Đà Nẵng Museum}\\14:04--15:04};
+\node[align=center,font=\sffamily\small,text=Ink] at (8.0,5.77) {\textbf{Quán Thế Âm Pagoda}\\15:18--16:18};
+\node[align=center,font=\sffamily\small,text=Ink] at (11.55,1.67) {\textbf{Non Nước Beach}\\16:38--17:38};
+\end{scope}
+\end{tikzpicture}\par
+{\sffamily\footnotesize\color{Muted}Visit sequence from the archived baseline run \texttt{B5-small-052}. Distances are schematic.\par}
+\vfill
+{\sffamily\bfseries\Large\color{Ink}\ReportAuthor
+\ifx\StudentID\empty\else\ifx\ReportAuthor\empty\else\unskip\space-\space\fi\StudentID\fi\par}
+\ifx\SupervisorName\empty\else{\sffamily Supervisor\enspace\SupervisorName\par}\fi
+\vspace{6mm}
+{\sffamily\bfseries\color{Ink}ĐÀ NẴNG \enspace\textcolor{Teal}{/}\enspace VIETNAM\hfill\ReportDate\par}

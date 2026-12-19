@@ -1,0 +1,1662 @@
+{
+  "case": {
+    "nationality": "VN",
+    "resident_danang": false,
+    "ticket_type": "adult_standard",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "visit_date": "2026-12-05"
+  },
+  "places": {
+    "danang-47b77c6c6c965626840a7721228669d5": {
+      "hours": {
+        "condition": "Chưa xác nhận lịch suất diễn ngày 05/12 tại số 66 Bạch Đằng, sau đợt sửa chữa địa điểm.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ giới thiệu các suất bắt đầu lúc 10:15, 15:15 và 16:15, chưa xác nhận khung kết thúc hiện hành ở địa chỉ này.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/nha-bieu-dien-nghe-thuat-co-truyen-hoi-an/"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trung tâm Bảo tồn công bố tạm đóng từ 09/03/2026 trong hai tháng để cải tạo và chuyển địa điểm biểu diễn.",
+            "source_type": "authority",
+            "url": "https://hoianheritage.danang.gov.vn/vi/news/Tin-tuc-su-kien/ban-giao-mat-bang-thi-cong-cong-trinh-sua-chua-cai-tao-nha-66-bach-dang-1724.html"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được giá hiện hành của suất diễn tại nhà biểu diễn sau khi cơ cấu vé phố cổ thay đổi.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn mô tả suất diễn gắn với ô vé tham quan phố cổ trước khi đổi mức thu.",
+            "source_type": "authority",
+            "url": "https://hoiancreativecity.com/vi/nha-bieu-dien-nghe-thuat-co-truyen-hoi-an"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Thành phố công bố cơ cấu phí tham quan công trình văn hóa có hiệu lực từ 10/08/2026.",
+            "source_type": "authority",
+            "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/tu-10-8-ap-dung-muc-phi-tham-quan-20000-40000-dong-tai-cac-cong-trinh-van-hoa-tren-dia-ban-da-nang"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-47f32b71ac925569948411eb7d3dd084": {
+      "hours": {
+        "condition": "Cần khung giờ đón khách tham quan của cơ sở tôn giáo.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Giới thiệu giáo sở, chưa công bố lịch khách tham quan thứ Bảy.",
+            "source_type": "operator",
+            "url": "https://hoithanhtruyengiaocaodai.com/cac-thanh-so/trung-hung-buu-toa-trung-tong-thanh-tinh/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận việc thu phí khách tham quan tại Trung Hưng Bửu Tòa.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hội Thánh giới thiệu cơ sở và địa chỉ, chưa nêu giá vé.",
+            "source_type": "operator",
+            "url": "https://hoithanhtruyengiaocaodai.com/cac-thanh-so/trung-hung-buu-toa-trung-tong-thanh-tinh/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-48885d646dab5362809992a069f05594": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-496ff7f2e8205e4db6432565a74bdc41": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-4ce22f401edd5baab5276a8f9319c090": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/dinh-nai-nam-phuong-hoa-cuong/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/dinh-nai-nam-phuong-hoa-cuong/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-4d308c79cd605776abd03219b98a89bc": {
+      "hours": {
+        "condition": "Khung mở cửa chung theo đơn vị vận hành. Giờ từng trò chơi có thể khác.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bài cập nhật của khu du lịch năm 2026 ghi khung mở cửa chung 08:00–16:00.",
+            "source_type": "operator",
+            "url": "https://www.hoaphuthanh.com.vn/tin-tuc/bang-gia-ve-hoa-phu-thanh-2024-va-mua-o-dau-bao-nhieu-tien--166.html"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch nêu giờ kết thúc 16:30, trùng thời điểm kết thúc một số dịch vụ trên bảng vé.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 150000,
+        "condition": "Vé vào cổng phổ thông một người lớn. Trượt thác bán riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bảng vé của khu du lịch niêm yết vé vào cổng 150.000 đồng và gói trượt thác kèm vé cổng 450.000 đồng.",
+            "source_type": "operator",
+            "url": "https://www.hoaphuthanh.com.vn/ve.html"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-4faa5b7e320851929a71c9bf54112a53": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-517550504dde530f88e0d232c41f5d78": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5627ce24c027507c8762f378d67adbbd": {
+      "hours": {
+        "condition": "Chưa xác nhận giờ đón khách riêng của công trình vào thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ nhận diện di tích, chưa xác nhận giờ mở cửa riêng ngày đi.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Khung mùa đông 09:00–21:00 áp dụng cho tuyến đi bộ, không xác định giờ mở cửa từng di tích.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Phí luật định 20.000 đồng mỗi công trình. Nguồn vé vẫn dẫn gói phố cổ và chưa xác nhận khách mua lẻ vào miếu với mức này ngày đi.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nghị quyết 98 áp dụng 20.000 đồng một người một công trình từ 10/08/2026.",
+            "source_type": "authority",
+            "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/tu-10-8-ap-dung-muc-phi-tham-quan-20000-40000-dong-tai-cac-cong-trinh-van-hoa-tren-dia-ban-da-nang"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trung tâm Bảo tồn xác nhận Miếu Quan Công thuộc danh mục công trình trong vé phố cổ.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/kham-pha/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bài địa phương tháng 11/2026 vẫn mô tả vé gói và lựa chọn giữa miếu với Chùa Cầu.",
+            "source_type": "publisher",
+            "url": "https://hoianit.com/chua-ong-hoi-an/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-56368bef0bb556dda6a5ab0575a5d2aa": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-mi-quang-phu-chiem"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Làng nghề gồm nhiều hộ sản xuất và kinh doanh. Chưa xác định điểm trải nghiệm có vé phổ thông.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Phường ghi nhận chi hội nghề gồm các hộ sản xuất và kinh doanh.",
+            "source_type": "authority",
+            "url": "https://dienban.danang.gov.vn/chi-tiet-tin/group/113/nid/5852/le-ra-mat-chi-hoi-nong-dan-nghe-nghiep-san-xuat-kinh-doanh-my-va-banh-trang-phu-chiem"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-57055de6bddc505685b2f7accf612349": {
+      "hours": {
+        "condition": "Nguồn công bố mâu thuẫn về việc đón khách thứ Bảy và nghỉ trưa. Chưa chọn khung giờ.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ trực tiếp ghi 08:00–16:30 tất cả các ngày trong tuần.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/bao-tang-ho-chi-minh-chi-nhanh-quan-khu-5"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hộ chiếu di sản ghi 08:00–12:00 và 14:00–16:30, nghỉ thứ Hai.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/wp-content/uploads/2026/01/Ho-Chieu-Di-san-Da-Nang.pdf#page=6"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hướng dẫn tháng 5/2026 chỉ ghi thứ Hai đến thứ Sáu.",
+            "source_type": "publisher",
+            "url": "https://visitdanang.travel/vi/kinh-nghiem-kham-pha-bao-tang-quan-khu-5-da-nang-chi-tiet-8807"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí vé tham quan cho khách Việt Nam theo hướng dẫn địa phương.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hướng dẫn năm 2026 ghi khách Việt Nam được miễn phí vé tham quan.",
+            "source_type": "publisher",
+            "url": "https://visitdanang.travel/vi/kinh-nghiem-kham-pha-bao-tang-quan-khu-5-da-nang-chi-tiet-8807"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch chỉ niêm yết vé đối với khách nước ngoài.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/bao-tang-ho-chi-minh-chi-nhanh-quan-khu-5"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-575931fe30265f16b439cfa1b31588dc": {
+      "hours": {
+        "condition": "Chưa xác nhận giờ đón khách riêng của công trình vào thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ nhận diện di tích, chưa xác nhận giờ mở cửa riêng ngày đi.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Khung mùa đông 09:00–21:00 áp dụng cho tuyến đi bộ, không xác định giờ mở cửa từng di tích.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Phí luật định 20.000 đồng mỗi công trình. Chưa xác nhận cách mua vé lẻ ở Chùa Cầu khi các hướng dẫn vẫn nêu gói tham quan.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nghị quyết 98 áp dụng 20.000 đồng một người một công trình từ 10/08/2026.",
+            "source_type": "authority",
+            "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/tu-10-8-ap-dung-muc-phi-tham-quan-20000-40000-dong-tai-cac-cong-trinh-van-hoa-tren-dia-ban-da-nang"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trung tâm Bảo tồn liệt kê Chùa Cầu là một trong hai điểm chọn đầu tiên của gói tham quan cũ.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/kham-pha/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bài tháng 11 ghi mức theo quy định và chưa công bố biểu giá bán tại chỗ theo cách mua.",
+            "source_type": "publisher",
+            "url": "https://thanhphodanang.com/chua-cau-hoi-an-ve-gio-chup-anh/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5999e1f0c23b596e885f5afee9e7c538": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5a7be6a116c45332a4c99d88eeca0391": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-tien-sa"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn tháng 11/2026 chưa xác nhận bãi đón khách ngoài theo khung giờ nào.",
+            "source_type": "publisher",
+            "url": "https://www.tourdao.vn/diem-tham-quan/bai-bien-tien-sa-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Bãi có khu vực hoạt động dịch vụ. Chưa xác minh vé cổng người lớn của đơn vị quản lý cho ngày đi.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn mô tả các phần bãi biển do đơn vị quản lý và các dịch vụ tận dụng theo khu vực.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-tien-sa"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn tháng 11/2026 lưu ý mức giá từ 2024 chưa được đơn vị quản lý xác nhận còn áp dụng.",
+            "source_type": "publisher",
+            "url": "https://www.tourdao.vn/diem-tham-quan/bai-bien-tien-sa-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5acb6c89303b52fe9b3e8679c6592afc": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/thanh-dien-hai/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/thanh-dien-hai/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5c43b9ae36c45e7ea8d526b7f79db591": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5ca239cb2e315aa29513e127322aa017": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5e876d0cfed75f1b8860a4a4be0e167b": {
+      "hours": {
+        "condition": "Giờ tham quan theo bảng hướng dẫn điểm đến năm 2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Khung mở cửa 08:00–18:00 cho khu Rừng dừa Bảy Mẫu Cẩm Thanh.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 30000,
+        "condition": "Vé tham quan khu Rừng dừa Bảy Mẫu Cẩm Thanh cho một người. Thuyền thúng và dịch vụ tính riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch công bố mức vé tham quan 30.000 đồng.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-5f59d654c3425328a858444260e5c63b": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-5fe6d88fe205592fa46514dc82103cfa": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/nha-tho-giao-xu-hoi-yen-hoa-bac-hoa-vang-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/nha-tho-giao-xu-hoi-yen-hoa-bac-hoa-vang-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-6111930f514a56fc85a4f03595aec608": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#cau-nguyen-van-troi"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí đi bộ tham quan cầu. Dịch vụ quanh cầu có thể tính riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn địa phương ghi chi phí tham quan cầu miễn phí.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#cau-nguyen-van-troi"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-6232dea9ccf65eefa17c5ee8465dc6fe": {
+      "hours": {
+        "condition": "Khung cho địa điểm tham quan làng lụa tại 28 Nguyễn Tất Thành.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hộ chiếu di sản ghi 08:30–16:30 cho Làng lụa Hội An.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/wp-content/uploads/2026/01/Ho-Chieu-Di-san-Da-Nang.pdf#page=9"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-629a5adb482f5cc38ec32e74435c7237": {
+      "hours": {
+        "condition": "Chưa có giờ tham quan công trình của khách công chúng thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn mô tả công trình hành chính, chưa xác nhận giờ tham quan khách du lịch.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/trung-tam-hanh-chinh-thanh-pho-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Hồ sơ giới thiệu công trình hành chính. Chưa xác nhận chương trình tham quan có vé.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Giới thiệu kiến trúc và chức năng hành chính, chưa công bố vé khách tham quan.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/trung-tam-hanh-chinh-thanh-pho-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-67f75f698182587582e83ebc783c20c9": {
+      "hours": {
+        "condition": "Khung hoạt động phố đi bộ bờ tây sông Hàn thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch 2026 ghi hoạt động hằng ngày 15:00–24:00, dành tuyến riêng người đi bộ tối cuối tuần.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "15:00",
+            "24:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí sử dụng không gian đi bộ công cộng, dịch vụ và ăn uống tính riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn địa phương ghi không thu vé đi bộ trên không gian công cộng.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-du-lich-da-nang-hoi-an-lich-trinh-an-gi-choi-dau-va-kinh-nghiem-tu-nguoi-ban-dia"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-6889be04abb453f9901c4209f05706ca": {
+      "hours": {
+        "access_mode": "fixed_start",
+        "condition": "Khung suất diễn công bố cho thứ Bảy 05/12. Giá vé và khung này cùng sản phẩm.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trang mua vé theo ngày hiển thị một suất 17:00–18:00 cho ngày 05/12/2026.",
+            "source_type": "operator",
+            "url": "https://booking.theheritageshow.com.vn/services?date=2026-12-05"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "17:00",
+            "18:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 400000,
+        "condition": "Vé phổ thông một người lớn Việt Nam cho suất thứ Bảy 05/12 trên cổng của đơn vị vận hành.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trang chọn dịch vụ đúng ngày ghi 400.000 đồng cho người lớn Việt Nam.",
+            "source_type": "operator",
+            "url": "https://booking.theheritageshow.com.vn/services?date=2026-12-05"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-69dae5a5b33154209aaefcf516d337bf": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-6c7ea536859850ba882500f9322c0149": {
+      "hours": {
+        "condition": "Chưa xác nhận giờ đón khách riêng của công trình vào thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ nhận diện di tích, chưa xác nhận giờ mở cửa riêng ngày đi.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Khung mùa đông 09:00–21:00 áp dụng cho tuyến đi bộ, không xác định giờ mở cửa từng di tích.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Mức phí theo công trình là 20.000 đồng. Chưa có xác nhận của điểm bán về vé lẻ hiện hành cho hội quán.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Thành phố quy định mức theo lượt tại các công trình văn hóa phố cổ.",
+            "source_type": "authority",
+            "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/tu-10-8-ap-dung-muc-phi-tham-quan-20000-40000-dong-tai-cac-cong-trinh-van-hoa-tren-dia-ban-da-nang"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện Hội quán Quảng Đông ở 176 Trần Phú và lưu ý xác nhận công trình áp dụng.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trang di sản nhận diện đúng hội quán, chưa công bố giá vé lẻ.",
+            "source_type": "authority",
+            "url": "https://hoianworldheritage.org.vn/vi/news/Diem-di-tich/Hoi-quan-Quang-Dong-17.hwh"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-6d116051476c5abe86cfb397892caac0": {
+      "hours": {
+        "condition": "Đón khách hai ca từ thứ Ba đến Chủ nhật, gồm thứ Bảy 05/12.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Văn bản 65/UBND-VP tháng 6/2026 công bố hai ca và lịch thứ Ba đến Chủ nhật.",
+            "source_type": "authority",
+            "url": "https://hoavang.danang.gov.vn/documents/165204/4128807/65+CV.+thong+tin+hoat+dong+cua+Nha+Trung+bay+Hoang+Sa.pdf/9feb2568-0975-30a2-3960-e8574f127a3e?t=1781518942449"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "08:00",
+            "11:30"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí vé tham quan nhà trưng bày cho khách phổ thông.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch ghi miễn phí vé tham quan Nhà Trưng bày Hoàng Sa.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/bao-tang-lich-su/nha-trung-bay-hoang-sa"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-6dbb16a89f55513ea106ab002a9ab1f6": {
+      "hours": {
+        "condition": "Lễ hội được tổ chức ngày 10–11 tháng Giêng âm lịch, ngoài ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch xác nhận lễ rước diễn ra ngày 10 và 11 tháng Giêng âm lịch.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/le-ruoc-co-ba-cho-duoc"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trung tâm Văn hóa xác nhận kỳ lễ hội năm 2026 đã tổ chức vào đầu xuân.",
+            "source_type": "authority",
+            "url": "https://ttvhda.danang.gov.vn/hoat-dong-dich-vu/khai-mac-le-hoi-ba-cho-duoc-nam-2026.html"
+          }
+        ],
+        "status": "closed",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Lễ hội diễn ra theo lịch tháng Giêng âm lịch. Chưa xác định giá vé cho lễ hội từ thông báo chính thức.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Thông tin nhận diện lễ hội theo lịch hằng năm.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/le-ruoc-co-ba-cho-duoc"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-6e10679aae8e555ab90b316c018a64be": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-6e5f29997c7b5b0a913828aa151f1f33": {
+      "hours": {
+        "access_mode": "fixed_start",
+        "condition": "Hai suất thường lệ mỗi ngày. Khung kết thúc tính theo thời lượng 60 phút của chương trình.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng đặt vé của cơ sở 1A Trần Văn Đán ghi hai giờ bắt đầu 17:00 và 19:45.",
+            "source_type": "operator",
+            "url": "https://aodaishow.com/dat-ve/"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bản tổng hợp năm 2026 ghi hai suất này hằng ngày.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/cn/cac-hoat-dong-giai-tri-hap-dan/tong-hop-nhung-show-dien-nghe-thuat-dac-sac-tai-da-nang"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ chương trình xác nhận thời lượng 60 phút.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/ao-dai-show-da-nang-noi-ton-vinh-van-hoa-truyen-thong-viet-nam"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "17:00",
+            "18:00"
+          ],
+          [
+            "19:45",
+            "20:45"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 400000,
+        "condition": "Vé phổ thông một người lớn Việt Nam. Cần chọn suất khi đặt.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Biểu mẫu vé của đơn vị vận hành niêm yết 400.000 đồng cho khách Việt Nam.",
+            "source_type": "operator",
+            "url": "https://aodaishow.com/dat-ve/"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-6efc0414d58e538aa0f151dea9782a70": {
+      "hours": {
+        "condition": "Khung công viên thứ Bảy. Lễ hội đèn lồng có hoạt động riêng tối 05/12 tại đảo.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch công bố 16:00–21:00, nghỉ thứ Ba.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Lễ hội 03–06/12 công bố chương trình Thương cảng Faifo tại Đảo Ký Ức ngày 05/12.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/le-hoi-den-long-quoc-te-hoi-an/le-hoi-den-long-quoc-te-hoi-an-2026-nhung-diem-hen-van-hoa-va-nghe-thuat-khong-the-bo-lo"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 100000,
+        "condition": "Vé người lớn vào cổng Công viên Ấn tượng tại Đảo Ký Ức. Vé xem show lớn bán riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch phân biệt vé vào công viên 100.000 đồng và vé show theo hạng.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Thông tin sản phẩm 2026 cũng nêu giá vé vào cổng công viên.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/diem-danh-cac-san-pham-du-lich-moi-tai-da-nang-2026"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-70ad9f639845536399cd79c6796b87be": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://vrmap.danangfantasticity.com/viewer/index.php?code=903ce9225fca3e988c2af215d4e544d3&lang=vi"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí tham quan phần bãi biển công cộng và Công viên Biển Đông.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn ghi miễn phí tham quan Biển Phạm Văn Đồng và Công viên Biển Đông.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#cong-vien-bien-dong-pham-van-dong"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-7100ffa8b82655a5a889c850bc5b138c": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/dinh-man-quang-hoa-quy-ngu-hanh-son-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/dinh-man-quang-hoa-quy-ngu-hanh-son-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-733e4dada4b9513d99b91b89ef660940": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7349de6c36565ab88ff0472022ae4729": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/bien-my-khe/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí vào bãi biển công cộng. Dịch vụ gửi xe, ghế và tắm nước ngọt tính riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn địa phương phân biệt vào bãi biển công cộng miễn phí với dịch vụ.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-du-lich-da-nang-hoi-an-lich-trinh-an-gi-choi-dau-va-kinh-nghiem-tu-nguoi-ban-dia"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-7558a58fccf157038704d29807f1bf7d": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-75b4e291194c507fa2bfe7b2b7fc45cb": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/danh-thang-ban-than-hon-mang-hon-dua/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/danh-thang-ban-than-hon-mang-hon-dua/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-75f33bc3dcec5fb9bf6525054579e860": {
+      "hours": {
+        "condition": "Khung 07:00–16:00 là giờ bán vé. Chưa xác nhận giờ đón khách thực tế của điểm trên đảo.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn ghi giờ mở cửa bán vé thay vì giờ tham quan, chuyến tàu có lịch riêng.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": 90000,
+        "condition": "Vé tham quan 70.000 đồng cộng phí vệ sinh 20.000 đồng mỗi người. Tàu ra đảo và dịch vụ riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cổng du lịch 2026 niêm yết 70.000 đồng vé tham quan và 20.000 đồng phí vệ sinh trên đảo.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-76000844d8d4547cbd3156c32ee396ae": {
+      "hours": {
+        "condition": "Giờ tham quan di sản. Quầy vé đóng lúc 17:00 theo Ban quản lý.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Ban quản lý phân biệt khung tham quan 06:00–18:00 và khung bán vé 06:00–17:00.",
+            "source_type": "operator",
+            "url": "https://mysonsanctuary.com.vn/tin-tuc/thong-tin-huong-dan-tham-quan-my-son.html"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bảng giờ 2026 cũng ghi 06:00–18:00 cho khu di sản.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+          }
+        ],
+        "last_admission": "17:00",
+        "status": "known",
+        "windows": [
+          [
+            "06:00",
+            "18:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": 100000,
+        "condition": "Vé phổ thông bán tại điểm cho một người lớn Việt Nam, gồm các dịch vụ trong vé chính thức. Giá mua trực tuyến có thể khác.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Ban quản lý niêm yết giá bán đầy đủ 100.000 đồng khách Việt Nam, đã gồm VAT.",
+            "source_type": "operator",
+            "url": "https://mysonticketonline.vn/information"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hướng dẫn chính thức công bố giá người Việt và các dịch vụ nằm trong vé vào cổng.",
+            "source_type": "operator",
+            "url": "https://mysonsanctuary.com.vn/tin-tuc/thong-tin-huong-dan-tham-quan-my-son.html"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nghị quyết ghi phần phí tham quan 40.000 đồng mỗi lượt.",
+            "source_type": "authority",
+            "url": "https://static3.luatvietnam.vn/uploaded/vietlawfile/2026/08/17/98_2026_nq_hdnd_110917.pdf"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-7764a0d7605e5f79bf04169ac380b46a": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7806e219d3f75ca7b7aa893c67553244": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-786cd822ef3c539aa8d8d749a8044508": {
+      "hours": {
+        "condition": "Chưa xác nhận giờ đón khách tại Khe Lim vào thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cục Du lịch mô tả địa danh và đường đến, chưa nêu khung tiếp nhận.",
+            "source_type": "authority",
+            "url": "https://vietnamtourism.vn/index.php/tourism/items/1048/5"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác định mức vé phổ thông áp dụng cho điểm thắng cảnh Khe Lim.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Cục Du lịch mô tả điểm thắng cảnh, chưa công bố mức vé.",
+            "source_type": "authority",
+            "url": "https://vietnamtourism.vn/index.php/tourism/items/1048/5"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-78bb035fcba4571e82e8db91c5be95f7": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-rang-son-tra"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": 0,
+        "condition": "Miễn phí vào phần bãi công cộng của Bãi Rạng Sơn Trà. Chòi, gửi xe và phần dịch vụ thu riêng nếu dùng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Bài đi điểm đến tháng 11/2026 ghi phần bãi vào cửa miễn phí.",
+            "source_type": "publisher",
+            "url": "https://tripmap.vn/news-bai_rang_son_tra_bai_da_hoang_so_ben_bo_bien_trong_xanh-c074f44a.html"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn địa phương nhận diện Bãi Rạng Sơn Trà và các dịch vụ nghỉ chòi.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-rang-son-tra"
+          }
+        ],
+        "status": "known"
+      }
+    },
+    "danang-78d4c1a3e4ab517fa1c5d9051b7dd712": {
+      "hours": {
+        "condition": "Mỗi cơ sở có lịch vận hành riêng. Chưa xác nhận một khung ghé tham quan chung.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn mô tả các thành phần khác loại trong quần thể.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/quan-the-du-lich-quoc-te-furama-ariyana-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Quần thể gồm khu lưu trú, nhà hàng và trung tâm hội nghị. Chưa có một vé tham quan chung.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Hồ sơ giới thiệu các cơ sở và dịch vụ trong quần thể.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/quan-the-du-lich-quoc-te-furama-ariyana-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7a77e393079a57d9ba5ccbbfb6347d43": {
+      "hours": {
+        "condition": "Khung mở cửa toàn điểm F29. Dịch vụ trà chiều và ăn tối áp dụng theo giờ riêng.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Trang chuyên biệt F29 nêu mở cửa hằng ngày 14:00–24:00.",
+            "source_type": "operator",
+            "url": "https://dananggoldenbay.com/vi/dining/f29-golden-beef-sky-bar/"
+          }
+        ],
+        "status": "known",
+        "windows": [
+          [
+            "14:00",
+            "24:00"
+          ]
+        ]
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "F29 là nhà hàng và quầy bar. Chưa có giá vé tham quan hoặc mức chi tối thiểu chung công bố.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Khách sạn giới thiệu dịch vụ ăn uống và đặt bàn, chưa nêu một mức vé tham quan.",
+            "source_type": "operator",
+            "url": "https://dananggoldenbay.com/vi/dining/f29-golden-beef-sky-bar/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7c3b62b1ee1256b28525ee8448d2f5a6": {
+      "hours": {
+        "condition": "Lối tham quan tự phát khu Hục Lỡ, còn gọi Ghềnh Bàng, không được mở để tham quan tự do.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Thông báo của Ban Quản lý Sơn Trà liệt kê Hục Lỡ trong nhóm tuyến trekking tự phát bị cấm.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/ban-dao-son-tra-don-hang-nghin-luot-khach-sau-khi-mo-lai-3-tuyen-tham-quan"
+          },
+          {
+            "checked_on": "2026-12-01",
+            "note": "Báo ghi Hục Lỡ là tên khác của Ghềnh Bàng.",
+            "source_type": "publisher",
+            "url": "https://tuoitre.vn/ngoai-mui-nghe-con-tuyen-trekking-song-du-tren-ban-dao-son-tra-can-tranh-100260810113551925.htm"
+          }
+        ],
+        "status": "closed",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa có vé tham quan thường lệ áp dụng cho tuyến tự phát bị hạn chế.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Ban quản lý điểm danh Hục Lỡ trong các tuyến trekking tự phát bị cấm.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/en/ban-dao-son-tra-don-hang-nghin-luot-khach-sau-khi-mo-lai-3-tuyen-tham-quan"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7c93381a60395055b64e25aadfa504e1": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/cau-treo-day-vang-xa-hoa-bac/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/cau-treo-day-vang-xa-hoa-bac/"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7cbe28203c6b52aaac7e6f5bd8ae8e8a": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-bien-xuan-thieu"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "publisher",
+            "url": "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-bien-xuan-thieu"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-7cda2312b7cc586097114a69be819921": {
+      "hours": {
+        "condition": "Lịch làm vườn và trải nghiệm cần đặt trước. Chưa có khung đón khách lẻ thứ Bảy.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Đơn vị giới thiệu trải nghiệm theo tour, chưa công bố khung ghé khách lẻ.",
+            "source_type": "operator",
+            "url": "https://thanhdongorganicfarm.com/farming-and-cooking-class-tour"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Đơn vị công bố các gói trải nghiệm theo yêu cầu. Chưa xác nhận vé vào vườn phổ thông một người.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Đơn vị cho chọn gói trải nghiệm như làm vườn và nấu ăn.",
+            "source_type": "operator",
+            "url": "https://thanhdongorganicfarm.com/service"
+          }
+        ],
+        "status": "unknown"
+      }
+    },
+    "danang-81c6f26047355aaab68c3f3b48c07634": {
+      "hours": {
+        "condition": "Chưa xác nhận được giờ đón khách thứ Bảy 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận khung giờ đón khách thứ Bảy.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown",
+        "windows": []
+      },
+      "ticket": {
+        "amount_vnd": null,
+        "condition": "Chưa xác nhận được vé phổ thông người lớn cho ngày 05/12/2026.",
+        "evidence": [
+          {
+            "checked_on": "2026-12-01",
+            "note": "Nguồn nhận diện địa điểm, chưa xác nhận giá vé phổ thông người lớn.",
+            "source_type": "tourism_portal",
+            "url": "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+          }
+        ],
+        "status": "unknown"
+      }
+    }
+  }
+}

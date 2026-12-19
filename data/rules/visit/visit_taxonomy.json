@@ -1,0 +1,624 @@
+{
+  "category_tags": {
+    "Bar & Pub": [
+      "food",
+      "nightlife"
+    ],
+    "Biển Đà Nẵng": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "Bảo tàng & Viện nghệ thuật": [
+      "art",
+      "culture"
+    ],
+    "Bảo tàng Lịch sử & Văn hoá": [
+      "culture",
+      "history"
+    ],
+    "Các cây cầu": [
+      "architecture",
+      "outdoors"
+    ],
+    "Công trình hiện đại": [
+      "architecture"
+    ],
+    "Công trình tưởng niệm": [
+      "culture",
+      "history"
+    ],
+    "Cơ sở tôn giáo": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "Di sản & cảnh quan": [
+      "nature",
+      "outdoors"
+    ],
+    "Di sản UNESCO": [],
+    "Di sản phi vật thể nhân loại": [
+      "art",
+      "culture",
+      "history"
+    ],
+    "Di tích khảo cổ học": [
+      "culture",
+      "history"
+    ],
+    "Di tích kiến trúc – nghệ thuật": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "Di tích lịch sử cấp quốc gia": [
+      "culture",
+      "history"
+    ],
+    "Di tích quốc gia đặc biệt": [
+      "culture",
+      "history"
+    ],
+    "Lễ hội Tận hưởng Đà Nẵng – Enjoy Danang Festival": [
+      "art",
+      "culture",
+      "entertainment"
+    ],
+    "Lễ hội pháo hoa Quốc tế Đà Nẵng": [
+      "entertainment",
+      "nightlife"
+    ],
+    "Lễ hội truyền thống": [
+      "culture",
+      "spirituality"
+    ],
+    "Nghề thủ công truyền thống": [
+      "culture"
+    ],
+    "Nhà ga quốc tế T2 Đà Nẵng": [
+      "architecture"
+    ],
+    "Phường Hải Vân": [],
+    "Phường Ngũ Hành Sơn": [],
+    "Spa & Massage": [
+      "wellness"
+    ],
+    "Tổ hợp nổi bật": [],
+    "Xã Hòa Vang": [],
+    "agricultural-village": [
+      "culture",
+      "nature",
+      "outdoors"
+    ],
+    "architectural-landmark": [
+      "architecture"
+    ],
+    "bay-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "beaches-islands": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "bridge": [
+      "architecture",
+      "outdoors"
+    ],
+    "bridge-landmark": [
+      "architecture",
+      "outdoors"
+    ],
+    "buddhist-pilgrimage-site": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "buddhist-temple": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "buddhist-temple-landmark": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "catholic-cathedral": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "catholic-pilgrimage-site": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "ceramic-museum-park": [
+      "art",
+      "culture",
+      "family"
+    ],
+    "cham-sculpture-museum": [
+      "culture",
+      "history"
+    ],
+    "city-history-museum": [
+      "culture",
+      "history"
+    ],
+    "community-ecotourism": [
+      "culture",
+      "nature",
+      "outdoors"
+    ],
+    "community-mural-village": [
+      "art",
+      "culture",
+      "outdoors"
+    ],
+    "craft-village": [
+      "culture"
+    ],
+    "culinary-village": [
+      "culture",
+      "food"
+    ],
+    "cultural-cave": [
+      "culture",
+      "nature"
+    ],
+    "cultural-performance": [
+      "art",
+      "culture"
+    ],
+    "cultural-theme-park-live-show": [
+      "art",
+      "culture",
+      "entertainment",
+      "family"
+    ],
+    "ecotourism-park": [
+      "family",
+      "nature",
+      "outdoors"
+    ],
+    "entertainment-complex": [
+      "entertainment",
+      "family"
+    ],
+    "entertainment-resorts": [
+      "entertainment"
+    ],
+    "estuary-tourism-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "fine-arts-museum": [
+      "art",
+      "culture"
+    ],
+    "flower-village": [
+      "culture",
+      "nature",
+      "outdoors"
+    ],
+    "geological-rocky-coast": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "heritage-spirituality": [
+      "culture",
+      "history"
+    ],
+    "historic-bridge": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "historic-buddhist-temple": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "historic-covered-bridge": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "historic-gate": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "hot-spring-water-park": [
+      "entertainment",
+      "family",
+      "wellness"
+    ],
+    "indoor-outdoor-water-park": [
+      "entertainment",
+      "family"
+    ],
+    "interactive-art-museum": [
+      "art",
+      "culture"
+    ],
+    "island-biosphere-reserve": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "lake-ecotourism": [
+      "family",
+      "nature",
+      "outdoors"
+    ],
+    "lighthouse": [
+      "architecture",
+      "beach",
+      "outdoors"
+    ],
+    "managed-tourism-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "managed-urban-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "managed-urban-beach-park": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "marine-animal-show": [
+      "entertainment",
+      "family"
+    ],
+    "markets-nightlife": [
+      "food",
+      "shopping"
+    ],
+    "mountain-eco-cultural-resort": [
+      "culture",
+      "entertainment",
+      "nature"
+    ],
+    "mountain-theme-park": [
+      "entertainment",
+      "family",
+      "nature"
+    ],
+    "mountain-viewpoint": [
+      "nature",
+      "outdoors"
+    ],
+    "mountain-waterfall": [
+      "nature",
+      "outdoors"
+    ],
+    "national-memorial": [
+      "culture",
+      "history"
+    ],
+    "national-scenic-site": [
+      "nature",
+      "outdoors"
+    ],
+    "nature-ecotourism": [
+      "nature",
+      "outdoors"
+    ],
+    "nature-reserve-peninsula": [
+      "nature",
+      "outdoors"
+    ],
+    "night-market": [
+      "food",
+      "nightlife",
+      "shopping"
+    ],
+    "organic-farm-village": [
+      "culture",
+      "nature",
+      "outdoors"
+    ],
+    "outdoor-adventure-park": [
+      "entertainment",
+      "nature",
+      "outdoors"
+    ],
+    "pedestrian-landmark": [
+      "architecture",
+      "outdoors"
+    ],
+    "pedestrian-riverfront": [
+      "outdoors"
+    ],
+    "peninsula-bay": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "peninsula-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "quiet-resort-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "remote-headland": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "reservoir-landscape": [
+      "nature",
+      "outdoors"
+    ],
+    "river-mountain-landscape": [
+      "nature",
+      "outdoors"
+    ],
+    "rocky-coast": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "rocky-peninsula-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "rocky-reef-fishing-village": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "sacred-cave": [
+      "culture",
+      "nature",
+      "spirituality"
+    ],
+    "scenic-resort-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "shopping-mall-entertainment": [
+      "entertainment",
+      "shopping"
+    ],
+    "special-national-monument": [
+      "culture",
+      "history"
+    ],
+    "suspension-bridge": [
+      "architecture",
+      "outdoors"
+    ],
+    "theme-water-wildlife-park": [
+      "entertainment",
+      "family"
+    ],
+    "tourist-quarter": [
+      "food",
+      "nightlife"
+    ],
+    "traditional-food-market": [
+      "food",
+      "shopping"
+    ],
+    "traditional-food-village": [
+      "culture",
+      "food"
+    ],
+    "traditional-market": [
+      "food",
+      "shopping"
+    ],
+    "urban-landmarks": [
+      "architecture"
+    ],
+    "urban-resort-beach": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "urban-theme-park": [
+      "entertainment",
+      "family"
+    ],
+    "villages-local-culture": [
+      "culture"
+    ],
+    "war-history-site": [
+      "culture",
+      "history"
+    ],
+    "waterfall-stream": [
+      "nature",
+      "outdoors"
+    ],
+    "waterfront-promenade": [
+      "outdoors"
+    ],
+    "wild-rocky-coast": [
+      "beach",
+      "nature",
+      "outdoors"
+    ],
+    "world-heritage-ancient-town": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "world-heritage-cham-sanctuary": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "Địa điểm biễu diễn & Triển lãm": [
+      "art",
+      "culture"
+    ]
+  },
+  "source_tags": {
+    "fantasticity:11": [
+      "beach",
+      "wellness"
+    ],
+    "fantasticity:12": [
+      "art",
+      "culture",
+      "entertainment",
+      "family"
+    ],
+    "fantasticity:125": [
+      "architecture",
+      "outdoors"
+    ],
+    "fantasticity:126": [
+      "architecture",
+      "spirituality"
+    ],
+    "fantasticity:127": [
+      "family",
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:128": [
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:129": [
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:13": [
+      "beach",
+      "outdoors",
+      "wellness"
+    ],
+    "fantasticity:130": [
+      "food",
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:131": [
+      "nature",
+      "outdoors",
+      "wellness"
+    ],
+    "fantasticity:132": [
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:133": [
+      "architecture",
+      "culture"
+    ],
+    "fantasticity:134": [
+      "culture",
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:135": [
+      "architecture",
+      "culture",
+      "history",
+      "spirituality"
+    ],
+    "fantasticity:136": [
+      "culture",
+      "food",
+      "outdoors"
+    ],
+    "fantasticity:137": [
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:138": [
+      "family",
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:139": [
+      "architecture",
+      "culture",
+      "spirituality"
+    ],
+    "fantasticity:14": [
+      "entertainment",
+      "family",
+      "nature"
+    ],
+    "fantasticity:15": [
+      "culture",
+      "entertainment",
+      "family"
+    ],
+    "fantasticity:155": [
+      "food",
+      "nightlife"
+    ],
+    "fantasticity:16": [
+      "beach",
+      "family",
+      "wellness"
+    ],
+    "fantasticity:167": [
+      "culture",
+      "family",
+      "nature",
+      "outdoors"
+    ],
+    "fantasticity:17": [
+      "entertainment",
+      "family",
+      "wellness"
+    ],
+    "fantasticity:3": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "fantasticity:4": [
+      "architecture",
+      "culture",
+      "history"
+    ],
+    "fantasticity:5": [
+      "beach",
+      "nature",
+      "outdoors"
+    ]
+  },
+  "tags": {
+    "architecture": "Kiến trúc và công trình",
+    "art": "Mỹ thuật và biểu diễn",
+    "beach": "Biển và đảo",
+    "culture": "Văn hóa và làng nghề",
+    "entertainment": "Vui chơi và giải trí",
+    "family": "Hoạt động gia đình",
+    "food": "Ẩm thực",
+    "history": "Lịch sử và di sản",
+    "nature": "Thiên nhiên",
+    "nightlife": "Hoạt động buổi tối",
+    "outdoors": "Hoạt động ngoài trời",
+    "shopping": "Chợ và mua sắm",
+    "spirituality": "Kiến trúc tín ngưỡng và tâm linh",
+    "wellness": "Nghỉ dưỡng và chăm sóc sức khỏe"
+  }
+}

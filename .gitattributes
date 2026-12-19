@@ -1,0 +1,7 @@
+# Preserve the exact bytes used by the data and benchmark checksums.
+/data/** -text
+/evaluation/fixtures/** -text
+*.sh text eol=lf
+
+# CSV snapshots use CRLF as part of the frozen data.
+/data/**/*.csv whitespace=cr-at-eol

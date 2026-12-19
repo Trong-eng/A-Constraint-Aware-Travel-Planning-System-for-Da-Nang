@@ -1,0 +1,66 @@
+\usepackage[width=168mm,height=248mm,top=24mm,headheight=16pt,headsep=6mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.91]
+\setmonofont{lmmono10-regular.otf}[Scale=0.90,BoldFont=lmmono10-regular.otf]
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage{tikz,caption,float,fancyvrb,algpseudocode,titlesec,fancyhdr,enumitem}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+\floatstyle{ruled}
+\newfloat{algorithm}{htbp}{loa}[chapter]
+\floatname{algorithm}{Algorithm}
+\usepackage{xurl}
+\definecolor{Ink}{HTML}{142F44}
+\definecolor{Teal}{HTML}{006C69}
+\definecolor{Rust}{HTML}{AC4B28}
+\definecolor{Muted}{HTML}{465E70}
+\definecolor{Fog}{HTML}{EAF4F3}
+\definecolor{Sand}{HTML}{F9EBDD}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,allcolors=Teal,citecolor=Teal,linkcolor=Ink,
+  pdftitle={\ReportTitle},pdfauthor={\ReportAuthor},pdfsubject={Single-day itinerary optimization in Da Nang},bookmarksnumbered=true}
+\urlstyle{same}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt plus 0.6pt minus 0.5pt}
+\linespread{1.085}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{5pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{1.8em}
+\setlist{leftmargin=1.6em,itemsep=3pt,topsep=4pt,parsep=0pt}
+\setlist[enumerate]{label=\textcolor{Teal}{\sffamily\bfseries\arabic*.}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\lead}[1]{\par\smallskip{\sffamily\bfseries\color{Ink}#1}\par\nobreak\vspace{-2pt}}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\fontsize{10}{12}\selectfont\color{Teal}\MakeUppercase{#1}}}
+\titleformat{\chapter}[display]{\sffamily\bfseries\color{Ink}}{\kicker{Chapter \thechapter}}{5pt}{\fontsize{23}{26}\selectfont\raggedright}
+\titleformat{name=\chapter,numberless}[block]{\sffamily\bfseries\color{Ink}\fontsize{23}{26}\selectfont}{}{0pt}{\raggedright}
+\titlespacing*{\chapter}{0pt}{-12pt}{14pt}
+\titleformat{\section}{\sffamily\bfseries\color{Ink}\fontsize{16}{19}\selectfont\raggedright}{\textcolor{Teal}{\thesection}}{.6em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{Ink}\fontsize{13}{15.5}\selectfont\raggedright}{\textcolor{Teal}{\thesubsection}}{.65em}{}
+\titlespacing*{\section}{0pt}{11pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\captionsetup{font={small,sf},labelfont={bf,color=Teal},labelsep=period,justification=raggedright,singlelinecheck=false,skip=6pt}
+\captionsetup[table]{position=above}
+\captionsetup[figure]{position=below}
+\raggedbottom
+\pagestyle{fancy}
+\newcommand{\pagefurniture}{%
+  \fancyhf{}
+  \fancyhead[L]{\footnotesize\sffamily\color{Muted}DA NANG\enspace\textcolor{Teal}{/}\enspace TRAVEL PLANNING}
+  \fancyhead[R]{\footnotesize\sffamily\color{Muted}\nouppercase{\leftmark}}
+  \fancyfoot[L]{\footnotesize\sffamily\color{Muted}\CourseName\enspace\textcolor{Teal}{/}\enspace \ReportDate}
+  \fancyfoot[R]{\sffamily\bfseries\color{Ink}\thepage}
+  \renewcommand{\headrulewidth}{.35pt}
+  \renewcommand{\footrulewidth}{0pt}}
+\pagefurniture
+\fancypagestyle{plain}{\pagefurniture\fancyhead[R]{}}
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter}{}}
+\renewcommand{\sectionmark}[1]{}
+\renewcommand{\contentsname}{Table of Contents}
+\newcommand{\shorthead}[1]{\markboth{#1}{}}
+\AtBeginDocument{\color{Ink}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}}

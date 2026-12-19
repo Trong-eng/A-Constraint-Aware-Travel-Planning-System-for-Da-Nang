@@ -1,0 +1,2616 @@
+{
+  "danang-00b2e584cdc95157a60b2cab8f9a74bd": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/pGNcAFmrEfb6kDdp9",
+      "https://danangfantasticity.com/bien-tam-tien-cham-nhip-cho-ca-giua-mien-bien-nguyen-so/"
+    ],
+    "kind": "access",
+    "latitude": 15.547665,
+    "longitude": 108.5884113,
+    "map_comparison": {
+      "linked_marker_latitude": 15.547665,
+      "linked_marker_longitude": 108.5884113,
+      "linked_marker_name": "Làng Chài Tam Tiến",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "146"
+    },
+    "reason": "Mốc làng chài sát bờ biển Tam Tiến, đúng khu vực Tam Xuân. Đây là điểm tham chiếu cho bãi biển trải dài.",
+    "status": "source_pin"
+  },
+  "danang-01a511b61b2a5a8b8d7fd140ae798746": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/LLmwzoyy3LWVMG9k7",
+      "https://vrmap.danangfantasticity.com/globe/article-api.php?post_id=9511"
+    ],
+    "kind": "feature",
+    "latitude": 15.9955335,
+    "longitude": 108.2738648,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9955335,
+      "linked_marker_longitude": 108.2738648,
+      "linked_marker_name": "Bãi biển Non Nước",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "151"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-038d5684ed8853549e1a4136b101b2ce": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/53vZwLwgi2sFd6zs5",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0721134,
+    "longitude": 108.1851123,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0721134,
+      "linked_marker_longitude": 108.1851123,
+      "linked_marker_name": "Nhà Lưu niệm Chiến Công Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
+      "marker_offset_from_saved_pin_m": 520.5,
+      "source_id": "88"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-04d6cad7ebdb5ce3b46ca24ddf6ee1e9": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/NUTci8KWy4YB922w7",
+      "https://vrmap.danangfantasticity.com/viewer/index.php?code=a8baa56554f96369ab93e4f3bb068c22&lang=vi"
+    ],
+    "kind": "feature",
+    "latitude": 16.0520581,
+    "longitude": 108.2488109,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0520581,
+      "linked_marker_longitude": 108.2488109,
+      "linked_marker_name": "Biển Mỹ An",
+      "marker_offset_from_saved_pin_m": 23.8,
+      "source_id": "142"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-0677e8d100115dc4afdabc4d4bb2c865": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/HE4fRU6dG3QzrA8a6",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8245146,
+    "longitude": 108.19137,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8245146,
+      "linked_marker_longitude": 108.19137,
+      "linked_marker_name": "Lăng Bà Đòan Quý Phi",
+      "marker_offset_from_saved_pin_m": 493.5,
+      "source_id": "60"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-07c0b6ca0bf450c6942dd879ff9a5307": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Ye3cCZsKe7A1vFa78",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9481458,
+    "longitude": 108.260994,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9481458,
+      "linked_marker_longitude": 108.260994,
+      "linked_marker_name": "Giếng Nhà Nhì",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "53"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-0f6dc62469e35066a59e7fcac3862aae": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/nSXrsCwi2prVBcBz8",
+      "https://danangfantasticity.com/danh-thang-ngu-hanh-son/",
+      "https://www.openstreetmap.org/way/627383456"
+    ],
+    "kind": "access",
+    "latitude": 16.0029876,
+    "longitude": 108.2637297,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0037104,
+      "linked_marker_longitude": 108.2631605,
+      "linked_marker_name": "Ngũ Hành Sơn",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "7"
+    },
+    "reason": "Tâm bãi đỗ được đặt tên Marble Mountains trên OpenStreetMap, cạnh lối tham quan Ngũ Hành Sơn.",
+    "status": "verified"
+  },
+  "danang-10e2e694c5495f97a444cb2a30ad22a0": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/5DzSd2XQ5CSYtkca6",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.733297,
+    "longitude": 108.1542595,
+    "map_comparison": {
+      "linked_marker_latitude": 15.733297,
+      "linked_marker_longitude": 108.1542595,
+      "linked_marker_name": "Di Tích Hòn Tàu",
+      "marker_offset_from_saved_pin_m": 275.6,
+      "source_id": "61"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-1677c997f63d59cdbca397f655f1304e": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/7gj9cNWBKzN9h5Po7",
+      "https://danangfantasticity.com/quan-the-tuong-dai-me-viet-nam-anh-hung/"
+    ],
+    "kind": "feature",
+    "latitude": 15.5839012,
+    "longitude": 108.5108223,
+    "map_comparison": {
+      "linked_marker_latitude": 15.5839012,
+      "linked_marker_longitude": 108.5108223,
+      "linked_marker_name": "TƯỢNG ĐÀI MẸ THỨ",
+      "marker_offset_from_saved_pin_m": 54.5,
+      "source_id": "154"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-175362ba357f547da789b4ac0d5ff999": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/nk33gZ5ta79QWPSt9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.6203231,
+    "longitude": 108.4547859,
+    "map_comparison": {
+      "linked_marker_latitude": 15.6203231,
+      "linked_marker_longitude": 108.4547859,
+      "linked_marker_name": "Đình Thạch Tân địa đạo Kỳ Anh, Quảng Nam",
+      "marker_offset_from_saved_pin_m": 201.1,
+      "source_id": "44"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-1874a829dc625434b1161702cc98e55a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/gpcL82e9NmcX8JGD9",
+      "https://danangfantasticity.com/bien-tam-thanh-cham-nguyen-so-noi-vung-bien-day-sac-mau/",
+      "https://www.openstreetmap.org/node/4349370489",
+      "https://danangfantasticity.com/10-toa-do-must-go-khi-vi-vu-le-hoi-da-nang-food-tour-2026-tai-tam-thanh"
+    ],
+    "kind": "feature",
+    "latitude": 15.5924837,
+    "longitude": 108.5504663,
+    "map_comparison": {
+      "linked_marker_latitude": 15.58764,
+      "linked_marker_longitude": 108.5545131,
+      "linked_marker_name": "Quảng Trường Biển Tam Thanh",
+      "marker_offset_from_saved_pin_m": 13.7,
+      "source_id": "149"
+    },
+    "reason": "Dùng mốc OpenStreetMap mang nhãn làng bích họa ở khu vực Tam Thanh. Ghim nguồn trùng quảng trường Biển Tam Thanh.",
+    "status": "source_pin"
+  },
+  "danang-1941bf2dadc75d54b39957aff7c21bd8": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/nCbv1ceEoyPrCFyn6",
+      "https://danangfantasticity.com/sky36-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0771856,
+    "longitude": 108.2238351,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0771856,
+      "linked_marker_longitude": 108.2238351,
+      "linked_marker_name": "Sky36",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "161"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-1a3118ed6e255be7a360b7d775dc0b33": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/FhKDxJ98MfAkrrzv5",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8406195,
+    "longitude": 107.9302644,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8406195,
+      "linked_marker_longitude": 107.9302644,
+      "linked_marker_name": "Tượng đài Chiến Thắng Thượng Đức",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "63"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-1c24227db3205691ba7d48c6846f4eb7": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/EVy2gjNRESS8YQjf6",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.4860667,
+    "longitude": 108.3633127,
+    "map_comparison": {
+      "linked_marker_latitude": 15.4860667,
+      "linked_marker_longitude": 108.3633127,
+      "linked_marker_name": "Di tích Lịch sử Cây Cốc",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "75"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-200234f14c4d54dfb2906c92ad4fa855": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/gusqoVWDgKA7ERbY8",
+      "https://danangfantasticity.com/homestay-a-lang-nhu-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1209367,
+    "longitude": 107.9872792,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1209367,
+      "linked_marker_longitude": 107.9872792,
+      "linked_marker_name": "Homestay Alang Nhu",
+      "marker_offset_from_saved_pin_m": 1971.3,
+      "source_id": "134"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-205f43d334e059ed95c289c76fdea15d": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/t3XAYnUXatc5WC3M7",
+      "https://danangfantasticity.com/homestay-nam-yen-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1339763,
+    "longitude": 108.0520829,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1339763,
+      "linked_marker_longitude": 108.0520829,
+      "linked_marker_name": "Nam Yên Homestay",
+      "marker_offset_from_saved_pin_m": 907.8,
+      "source_id": "129"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-20b37f3a4f71537f9d96fef84a8e79ba": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Xfk7xRHPqEpZuSU56",
+      "https://danangfantasticity.com/hop-tac-xa-san-xuat-rau-an-toan-tuy-loan-hoa-phong-hoa-vang-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.997742,
+    "longitude": 108.14046,
+    "map_comparison": {
+      "linked_marker_latitude": 15.997742,
+      "linked_marker_longitude": 108.14046,
+      "linked_marker_name": "15°59'51.9\"N 108°08'25.7\"E",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "136"
+    },
+    "reason": "Liên kết FantastiCity trỏ thẳng đến một điểm tọa độ. Dùng làm mốc hồ sơ, chưa xác định được lối vào riêng.",
+    "status": "source_pin"
+  },
+  "danang-223bae7257a45d1484ce8e36352a585e": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Hw7wmJUoG59FL22v9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.5419034,
+    "longitude": 108.4042458,
+    "map_comparison": {
+      "linked_marker_latitude": 15.5419034,
+      "linked_marker_longitude": 108.4042458,
+      "linked_marker_name": "Di tích lịch sử quốc gia Khu kháng chiến hạ lào và phòng biên chính miền Nam Trung Bộ",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "72"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-22b77d4c8cde507bbf8af9f8216d6842": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/T6kBRbMfh4EUR95x8",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0677019,
+    "longitude": 108.2192454,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0677019,
+      "linked_marker_longitude": 108.2192454,
+      "linked_marker_name": "Đình làng Hải Châu",
+      "marker_offset_from_saved_pin_m": 136.5,
+      "source_id": "85"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-2392f60d038d5abc80cafe0f51c988a8": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/pJ7pE7SHrvyFKBf17",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.3602222,
+    "longitude": 108.1653611,
+    "map_comparison": {
+      "linked_marker_latitude": 15.3602222,
+      "linked_marker_longitude": 108.1653611,
+      "linked_marker_name": "15°21'36.8\"N 108°09'55.3\"E",
+      "marker_offset_from_saved_pin_m": 8.3,
+      "source_id": "77"
+    },
+    "reason": "Liên kết FantastiCity trỏ thẳng đến một điểm tọa độ. Dùng làm mốc hồ sơ, chưa xác định được lối vào riêng.",
+    "status": "source_pin"
+  },
+  "danang-27bf2536cf5f5952a240396a6d7d4e21": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Sr4aEAdkmr8WcW8c9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8859313,
+    "longitude": 108.2088464,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8859313,
+      "linked_marker_longitude": 108.2088464,
+      "linked_marker_name": "Mộ Trần Quý Cáp",
+      "marker_offset_from_saved_pin_m": 84.2,
+      "source_id": "55"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-2c52e51fd11452bea2cb4b7a8a273067": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/ePPzwvMTZvhJwG5m9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.7597387,
+    "longitude": 108.3955224,
+    "map_comparison": {
+      "linked_marker_latitude": 15.7597387,
+      "linked_marker_longitude": 108.3955224,
+      "linked_marker_name": "Chợ Được, QL613, Bình Triều, Thăng An, Đà Nẵng, Việt Nam",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "67"
+    },
+    "reason": "Dùng mốc Chợ Được ở đúng khu vực Thăng An. Ghim nguồn chỉ khu vực cuộc đấu tranh, không xác định cổng di tích riêng.",
+    "status": "source_pin"
+  },
+  "danang-2cb9861c4bb75380a45818102627027a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/rMLWxD8TSxxnAosh7",
+      "https://danangfantasticity.com/bien-tam-thanh-cham-nguyen-so-noi-vung-bien-day-sac-mau/",
+      "https://danangfantasticity.com/10-toa-do-must-go-khi-vi-vu-le-hoi-da-nang-food-tour-2026-tai-tam-thanh"
+    ],
+    "kind": "access",
+    "latitude": 15.58764,
+    "longitude": 108.5545131,
+    "map_comparison": {
+      "linked_marker_latitude": 15.58764,
+      "linked_marker_longitude": 108.5545131,
+      "linked_marker_name": "Quảng Trường Biển Tam Thanh",
+      "marker_offset_from_saved_pin_m": 13.7,
+      "source_id": "174"
+    },
+    "reason": "Dùng Quảng trường Biển Tam Thanh làm điểm tiếp cận bãi biển theo bài giới thiệu chính thức.",
+    "status": "source_pin"
+  },
+  "danang-2fa00a11f8495b9684551877f4d68d2c": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/VZHdgPMJQgzwsDaA9",
+      "https://danangfantasticity.com/ban-dao-son-tra/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1159837,
+    "longitude": 108.273341,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1159837,
+      "linked_marker_longitude": 108.273341,
+      "linked_marker_name": "Bán đảo Sơn Trà",
+      "marker_offset_from_saved_pin_m": 4318.3,
+      "source_id": "6"
+    },
+    "reason": "Mốc chỉ khu vực Bán đảo Sơn Trà theo liên kết của cổng du lịch. Lối tiếp cận cụ thể phụ thuộc điểm tham quan trên bán đảo.",
+    "status": "source_pin"
+  },
+  "danang-30ca4959cd605c34847453df00d8cfb6": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/gTwoaZ4GsXceggLJ8",
+      "https://danangfantasticity.com/bien-an-bang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9136072,
+    "longitude": 108.3406489,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9136072,
+      "linked_marker_longitude": 108.3406489,
+      "linked_marker_name": "Bãi Biển An Bàng",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "148"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-311a4f3c8ac150d4bc09deb1ce8eaf3f": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/DjApUszXJWQA5rDQA",
+      "https://danangfantasticity.com/cung-kham-pha-art-in-paradise-danang-phong-tranh-3d-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0954282,
+    "longitude": 108.2431088,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0954282,
+      "linked_marker_longitude": 108.2431088,
+      "linked_marker_name": "Bảo tàng 3D Art In Paradise",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "108"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-352f827c75e05c66bda5a92f6d1a82bf": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/bwyF84L3fokPwdst7",
+      "https://danangfantasticity.com/bana-rita-glamping-farm-hoa-phu-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.017716,
+    "longitude": 108.0696199,
+    "map_comparison": {
+      "linked_marker_latitude": 16.017716,
+      "linked_marker_longitude": 108.0696199,
+      "linked_marker_name": "BANA RITA GLAMPING FARM",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "138"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-3577414b47d1512894d52da5e13095a2": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/wroz3kqsF9AneqRN7",
+      "https://danangfantasticity.com/dinh-lang-tuy-loan-hoa-phong-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9975638,
+    "longitude": 108.1365983,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9975638,
+      "linked_marker_longitude": 108.1365983,
+      "linked_marker_name": "Đình làng Túy Loan",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "135"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-38b66483bf295300bbab94b69772c917": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/fTUKjnimns6XEDvH8",
+      "https://vrmap.danangfantasticity.com/viewer/index.php?code=0f28b5d49b3020afeecd95b4009adf4c&lang=vi",
+      "https://danangfantasticity.com/en/khai-truong-mua-du-lich-bien-da-nang-2024"
+    ],
+    "kind": "published_pin",
+    "latitude": 16.0481498,
+    "longitude": 108.2491445,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0478481,
+      "linked_marker_longitude": 108.2495921,
+      "linked_marker_name": "Muối Biển Seafood Restaurant - Nhà hàng hải sản Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 58.4,
+      "source_id": "141"
+    },
+    "reason": "Giữ ghim của đoạn biển đêm. Nhà hàng trong liên kết chỉ là mốc lân cận trên tuyến biển, cách khoảng 58 m.",
+    "status": "source_pin"
+  },
+  "danang-399a4cc4fecb5005aa5d1f8520326d02": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Cp1VuudFBsijgKEJ9",
+      "https://danangfantasticity.com/show-dien-da-nang-quyen-ru/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0267188,
+    "longitude": 108.220952,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0267188,
+      "linked_marker_longitude": 108.220952,
+      "linked_marker_name": "Charming Danang Show",
+      "marker_offset_from_saved_pin_m": 751.0,
+      "source_id": "101"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-3d6c619a9edb51369196bafbe8093045": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/RFRr3RaXqyggNTG36",
+      "https://danangfantasticity.com/bao-tang-van-hoa-phat-giao/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9989293,
+    "longitude": 108.2547934,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9989293,
+      "linked_marker_longitude": 108.2547934,
+      "linked_marker_name": "Bảo Tàng Văn Hóa Phật Giáo",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "110"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-40755099fad45889bdddfe6c4924ed36": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/9FMUm31WLii4b6wA8",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://hoianheritage.danang.gov.vn/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/cac-di-tich-lien-quan-den-tuc-tho-cung-ca-ong-o-hoi-an-1118.html"
+    ],
+    "kind": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "map_comparison": {
+      "linked_marker_latitude": 15.913857,
+      "linked_marker_longitude": 108.336181,
+      "linked_marker_name": "Thiết Chế Văn Hóa Khối An Bàng",
+      "marker_offset_from_saved_pin_m": 17.3,
+      "source_id": "52"
+    },
+    "reason": "Liên kết bản đồ chỉ thiết chế văn hóa An Bàng. Hồ sơ chuyên ngành phân biệt Lăng Ông An Bàng và Lăng Ông Ngư ở Cù Lao Chàm, cần xác định cơ sở mà mục nguồn đề cập.",
+    "status": "needs_review"
+  },
+  "danang-420a7904c19d5899bea8f4b1f1af0d83": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/upW21Mk7hknQ6LLR9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8831787,
+    "longitude": 108.0987746,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8831787,
+      "linked_marker_longitude": 108.0987746,
+      "linked_marker_name": "Đình làng Phiếm Ái",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "64"
+    },
+    "reason": "Ghim Đình làng Phiếm Ái là mốc gắn với địa điểm phong trào chống thuế trong hồ sơ bản đồ.",
+    "status": "source_pin"
+  },
+  "danang-465959a2b65d574a99c8ecb366aba837": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/3tFGWb8wiEoBs3jg7",
+      "https://danangfantasticity.com/bao-tang-y-khoa-truong-dai-hoc-phan-chau-trinh/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9625286,
+    "longitude": 108.2582977,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9625286,
+      "linked_marker_longitude": 108.2582977,
+      "linked_marker_name": "Bảo tàng Y khoa Apollo - Apollo Medical Museum",
+      "marker_offset_from_saved_pin_m": 197.7,
+      "source_id": "105"
+    },
+    "reason": "Ghim Bảo tàng Y khoa Apollo trong liên kết cùng bảo tàng y khoa của Trường Đại học Phan Châu Trinh.",
+    "status": "source_pin"
+  },
+  "danang-4771f46e5ce155e7ab17c6a9a5b6bf93": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/PFpHyXL2Z8NBsEsL9",
+      "https://danangfantasticity.com/ciela-skybar-and-dining-tai-voco-ma-belle-danang-an-ihg-hotel-trai-nghiem-chat-la-tinh-quyen-ru/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0743199,
+    "longitude": 108.244704,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0743199,
+      "linked_marker_longitude": 108.244704,
+      "linked_marker_name": "Ciela Skybar and Dining",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "159"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-47b77c6c6c965626840a7721228669d5": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/7AJTGbLJanGowe988",
+      "https://danangfantasticity.com/nha-bieu-dien-nghe-thuat-co-truyen-hoi-an/",
+      "https://www.openstreetmap.org/way/565284245",
+      "https://hoianworldheritage.org.vn/vi/news/print/Du-lich-Hoi-An/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-hanh-trinh-cham-ve-nguyen-ban-giua-long-di-san-3033.hwh"
+    ],
+    "kind": "access",
+    "latitude": 15.8767786,
+    "longitude": 108.322788,
+    "map_comparison": {
+      "linked_marker_latitude": 15.877734,
+      "linked_marker_longitude": 108.3232679,
+      "linked_marker_name": "The Center for Culture and Sports of Hoi An city",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "99"
+    },
+    "reason": "Điểm đỗ cạnh Quảng trường Sông Hoài. Ban tổ chức chuyển chương trình về hội trường tầng 2 của quảng trường từ 07/03/2026.",
+    "status": "verified"
+  },
+  "danang-47f32b71ac925569948411eb7d3dd084": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/3XNUFvc3W43V1nr66",
+      "https://danangfantasticity.com/hoi-thanh-truyen-giao-cao-dai-da-nang-trung-hung-buu-toa/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0721088,
+    "longitude": 108.2170577,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0721088,
+      "linked_marker_longitude": 108.2170577,
+      "linked_marker_name": "Hội Thánh Truyền Giáo Cao Đài",
+      "marker_offset_from_saved_pin_m": 731.6,
+      "source_id": "165"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-48885d646dab5362809992a069f05594": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/7N6SLwrRbW7km4rDA",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.327496,
+    "longitude": 108.1791957,
+    "map_comparison": {
+      "linked_marker_latitude": 15.3273495,
+      "linked_marker_longitude": 108.1795577,
+      "linked_marker_name": "Khu di tích An ninh khu V",
+      "marker_offset_from_saved_pin_m": 42.1,
+      "source_id": "80"
+    },
+    "reason": "Giữ ghim gốc trong khu di tích tại Trà Tân. Liên kết giới thiệu khu An ninh Khu V dùng chung cho nhiều điểm trong cụm.",
+    "status": "source_pin"
+  },
+  "danang-496ff7f2e8205e4db6432565a74bdc41": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/sa8zrHGaBwZ1ZXnR9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://dienbanbac.danang.gov.vn/chi-tiet-tin/group/157/nid/4420/bo-bo--ban-hung-ca-bat-tu-tren-vung-dat-quang-nam"
+    ],
+    "kind": "feature",
+    "latitude": 15.9186608,
+    "longitude": 108.1656361,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9186608,
+      "linked_marker_longitude": 108.1656361,
+      "linked_marker_name": "đồi Bồ Bồ",
+      "marker_offset_from_saved_pin_m": 2743.2,
+      "source_id": "57"
+    },
+    "reason": "Đồi Bồ Bồ trong liên kết khớp địa danh di tích ở Điện Tiến cũ, nay thuộc Điện Bàn Bắc. Dùng làm mốc của đồi.",
+    "status": "source_pin"
+  },
+  "danang-4ce22f401edd5baab5276a8f9319c090": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/r91x7ydX4qno1q3w8",
+      "https://danangfantasticity.com/dinh-nai-nam-phuong-hoa-cuong/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0370977,
+    "longitude": 108.2274566,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0370977,
+      "linked_marker_longitude": 108.2274566,
+      "linked_marker_name": "Đình làng Nại Nam",
+      "marker_offset_from_saved_pin_m": 12.5,
+      "source_id": "181"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-4faa5b7e320851929a71c9bf54112a53": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/cPquDfQq4tBJMUfb6",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0067126,
+    "longitude": 108.1886084,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0067126,
+      "linked_marker_longitude": 108.1886084,
+      "linked_marker_name": "Mộ Ông Ích Khiêm",
+      "marker_offset_from_saved_pin_m": 104.5,
+      "source_id": "90"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-57055de6bddc505685b2f7accf612349": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/YeVVGjbhHSEnNWJ48",
+      "https://danangfantasticity.com/bao-tang-ho-chi-minh-chi-nhanh-quan-khu-5/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0486814,
+    "longitude": 108.217581,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0486814,
+      "linked_marker_longitude": 108.217581,
+      "linked_marker_name": "Bảo tàng Hồ Chí Minh",
+      "marker_offset_from_saved_pin_m": 559.2,
+      "source_id": "43"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5999e1f0c23b596e885f5afee9e7c538": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/1oWjea3Xx4x35gU76",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9319532,
+    "longitude": 108.2233453,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9319532,
+      "linked_marker_longitude": 108.2233453,
+      "linked_marker_name": "TRƯƠNG CÔNG HY",
+      "marker_offset_from_saved_pin_m": 43.7,
+      "source_id": "56"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5acb6c89303b52fe9b3e8679c6592afc": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/gdVE7WeW3FMWPxKF8",
+      "https://danangfantasticity.com/thanh-dien-hai/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0761821,
+    "longitude": 108.2216302,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0761821,
+      "linked_marker_longitude": 108.2216302,
+      "linked_marker_name": "Di tích Thành Điện Hải",
+      "marker_offset_from_saved_pin_m": 31.5,
+      "source_id": "18"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5c43b9ae36c45e7ea8d526b7f79db591": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/8Pt29ZJdpcCcAbxCA",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.5452499,
+    "longitude": 108.5115335,
+    "map_comparison": {
+      "linked_marker_latitude": 15.5452499,
+      "linked_marker_longitude": 108.5115335,
+      "linked_marker_name": "Nhà Lưu niệm Cố Chủ tịch nước Võ Chí Công",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "70"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5ca239cb2e315aa29513e127322aa017": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Ntb3KTHttSt131Wu9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9321983,
+    "longitude": 108.5276658,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9321983,
+      "linked_marker_longitude": 108.5276658,
+      "linked_marker_name": "Miếu Tổ Nghề Yến",
+      "marker_offset_from_saved_pin_m": 36.5,
+      "source_id": "51"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5e876d0cfed75f1b8860a4a4be0e167b": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/U1qj5Yar5XHNvqGn7",
+      "https://danangfantasticity.com/rung-dua-bay-mau/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8727055,
+    "longitude": 108.3738888,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8727055,
+      "linked_marker_longitude": 108.3738888,
+      "linked_marker_name": "Khu Di tích Lịch sử Văn hóa Rừng Dừa Bảy mẫu Cẩm Thanh",
+      "marker_offset_from_saved_pin_m": 14.3,
+      "source_id": "166"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5f59d654c3425328a858444260e5c63b": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/gsonyjzwdRdws8K8A",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.4063608,
+    "longitude": 108.6804298,
+    "map_comparison": {
+      "linked_marker_latitude": 15.4063608,
+      "linked_marker_longitude": 108.6804298,
+      "linked_marker_name": "Tượng Đài Chiến Thắng Núi Thành",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "69"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-5fe6d88fe205592fa46514dc82103cfa": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/dcuXDz5LzHNCoe3N9",
+      "https://danangfantasticity.com/nha-tho-giao-xu-hoi-yen-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1385206,
+    "longitude": 108.0548656,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1385206,
+      "linked_marker_longitude": 108.0548656,
+      "linked_marker_name": "Nhà thờ Giáo xứ Hội Yên",
+      "marker_offset_from_saved_pin_m": 275.0,
+      "source_id": "126"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-629a5adb482f5cc38ec32e74435c7237": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/w4G2NxSkisjNGYdq6",
+      "https://danangfantasticity.com/trung-tam-hanh-chinh-thanh-pho-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0774173,
+    "longitude": 108.2227249,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0774173,
+      "linked_marker_longitude": 108.2227249,
+      "linked_marker_name": "Trung tâm Hành chính Thành phố Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "116"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-6889be04abb453f9901c4209f05706ca": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/YCpcCRPTEwudj2F38",
+      "https://danangfantasticity.com/the-heritage-show/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0566795,
+    "longitude": 108.2335023,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0566795,
+      "linked_marker_longitude": 108.2335023,
+      "linked_marker_name": "The Heritage Show",
+      "marker_offset_from_saved_pin_m": 396.8,
+      "source_id": "97"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-69dae5a5b33154209aaefcf516d337bf": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/yjX8RKP4q7hVrHv59",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.5290833,
+    "longitude": 108.0384927,
+    "map_comparison": {
+      "linked_marker_latitude": 15.5290833,
+      "linked_marker_longitude": 108.0384927,
+      "linked_marker_name": "Khu di tích lịch sử Quân khu V",
+      "marker_offset_from_saved_pin_m": 78.9,
+      "source_id": "68"
+    },
+    "reason": "Dùng mốc địa điểm trong khu di tích lịch sử ở Phước Trà. Tên khu trong liên kết bản đồ dùng theo cụm.",
+    "status": "source_pin"
+  },
+  "danang-6d116051476c5abe86cfb397892caac0": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/7jXcWjwawcQYQziD8",
+      "https://danangfantasticity.com/nha-trung-bay-hoang-sa/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0934606,
+    "longitude": 108.2512793,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0934606,
+      "linked_marker_longitude": 108.2512793,
+      "linked_marker_name": "Nhà Trưng bày Hoàng Sa",
+      "marker_offset_from_saved_pin_m": 647.1,
+      "source_id": "41"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-6dbb16a89f55513ea106ab002a9ab1f6": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/M5Zg8XVbTgAk1zfD7",
+      "https://danangfantasticity.com/le-ruoc-co-ba-cho-duoc/"
+    ],
+    "kind": "feature",
+    "latitude": 15.759602,
+    "longitude": 108.39526,
+    "map_comparison": {
+      "linked_marker_latitude": 15.759602,
+      "linked_marker_longitude": 108.39526,
+      "linked_marker_name": "LĂNG BÀ CHỢ ĐƯỢC",
+      "marker_offset_from_saved_pin_m": 7.2,
+      "source_id": "35"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-6e10679aae8e555ab90b316c018a64be": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/vL1pgPKvjrgG4AcP7",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8916774,
+    "longitude": 108.3302935,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8916774,
+      "linked_marker_longitude": 108.3302935,
+      "linked_marker_name": "Mộ ông Banjiro",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "45"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-6e5f29997c7b5b0a913828aa151f1f33": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/ErEj9mRiKk7GA5xh9",
+      "https://danangfantasticity.com/ao-dai-show-da-nang-noi-ton-vinh-van-hoa-truyen-thong-viet-nam/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0176654,
+    "longitude": 108.2506648,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0176654,
+      "linked_marker_longitude": 108.2506648,
+      "linked_marker_name": "AO DAI SHOW DA NANG",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "102"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-6efc0414d58e538aa0f151dea9782a70": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/dUFW6k5Kpy9fHyVu9",
+      "https://danangfantasticity.com/dao-ky-uc-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8749898,
+    "longitude": 108.3387285,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8749898,
+      "linked_marker_longitude": 108.3387285,
+      "linked_marker_name": "Đảo Ký ức Hội An",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "12"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-70ad9f639845536399cd79c6796b87be": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/PTtpPNTxHtzTt9WJ8",
+      "https://vrmap.danangfantasticity.com/viewer/index.php?code=903ce9225fca3e988c2af215d4e544d3&lang=vi",
+      "https://danangfantasticity.com/en/khai-truong-mua-du-lich-bien-da-nang-2024"
+    ],
+    "kind": "access",
+    "latitude": 16.0703173,
+    "longitude": 108.2458368,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0703173,
+      "linked_marker_longitude": 108.2458368,
+      "linked_marker_name": "Công viên Biển Đông",
+      "marker_offset_from_saved_pin_m": 95.5,
+      "source_id": "143"
+    },
+    "reason": "Dùng Công viên Biển Đông làm mốc tiếp cận Bãi tắm Phạm Văn Đồng phía trước công viên.",
+    "status": "source_pin"
+  },
+  "danang-7100ffa8b82655a5a889c850bc5b138c": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/fcqs5w8kiyQapHFh7",
+      "https://danangfantasticity.com/dinh-man-quang-hoa-quy-ngu-hanh-son-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9751445,
+    "longitude": 108.2234283,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9751445,
+      "linked_marker_longitude": 108.2234283,
+      "linked_marker_name": "Đình làng Mân Quang",
+      "marker_offset_from_saved_pin_m": 275.3,
+      "source_id": "139"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-733e4dada4b9513d99b91b89ef660940": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/N18b5ZvGwHhKFNTg8",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8944431,
+    "longitude": 108.3356019,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8944431,
+      "linked_marker_longitude": 108.3356019,
+      "linked_marker_name": "Mộ ông Tani Yajirobei",
+      "marker_offset_from_saved_pin_m": 275.4,
+      "source_id": "46"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-7349de6c36565ab88ff0472022ae4729": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/dKgb46MBSaag6d3V9",
+      "https://danangfantasticity.com/bien-my-khe/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0616944,
+    "longitude": 108.2469346,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0616944,
+      "linked_marker_longitude": 108.2469346,
+      "linked_marker_name": "Bãi biển Mỹ Khê",
+      "marker_offset_from_saved_pin_m": 37.6,
+      "source_id": "152"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-7558a58fccf157038704d29807f1bf7d": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/dSiVXAuUUzXFhmhBA",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8266198,
+    "longitude": 108.0702461,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8266198,
+      "linked_marker_longitude": 108.0702461,
+      "linked_marker_name": "Địa Đạo Phú An Phú Xuân",
+      "marker_offset_from_saved_pin_m": 275.5,
+      "source_id": "62"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-75b4e291194c507fa2bfe7b2b7fc45cb": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/3F9SHjqxJ3wNPQWZ6",
+      "https://danangfantasticity.com/danh-thang-ban-than-hon-mang-hon-dua/"
+    ],
+    "kind": "feature",
+    "latitude": 15.5062495,
+    "longitude": 108.6819294,
+    "map_comparison": {
+      "linked_marker_latitude": 15.5062495,
+      "linked_marker_longitude": 108.6819294,
+      "linked_marker_name": "Gành Đá Bàn Than",
+      "marker_offset_from_saved_pin_m": 184.6,
+      "source_id": "9"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-75f33bc3dcec5fb9bf6525054579e860": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Mbwe8w8PkKgJPd4k6",
+      "https://danangfantasticity.com/khu-du-tru-sinh-quyen-the-gioi-cu-lao-cham-hoi-an/",
+      "https://www.openstreetmap.org/node/7057143273",
+      "https://danangfantasticity.com/en/di-san-canh-quan/khu-du-tru-sinh-quyen-the-gioi-cu-lao-cham-hoi-an"
+    ],
+    "kind": "access",
+    "latitude": 15.9572697,
+    "longitude": 108.5051939,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9589711,
+      "linked_marker_longitude": 108.5072994,
+      "linked_marker_name": "Cù Lao Chàm",
+      "marker_offset_from_saved_pin_m": 3763.5,
+      "source_id": "5"
+    },
+    "reason": "Dùng bến khách ở Bãi Làng trên đảo làm mốc tiếp cận Cù Lao Chàm. Đoạn từ đất liền đến đảo là đường thủy.",
+    "status": "verified"
+  },
+  "danang-76000844d8d4547cbd3156c32ee396ae": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/wB8gnPBFMp5ZuLc38",
+      "https://danangfantasticity.com/khu-den-thap-my-son/",
+      "https://cityguide.vn/vn/da-nang/dia-diem/thanh-dia-my-son",
+      "https://cdn.quangnam.gov.vn/attachments/2024/08/08/ph-ng-an-xe-buyt.pdf#page=22"
+    ],
+    "kind": "access",
+    "latitude": 15.77364,
+    "longitude": 108.10923,
+    "map_comparison": {
+      "linked_marker_latitude": 15.764433,
+      "linked_marker_longitude": 108.1236481,
+      "linked_marker_name": "Cham Folk Art Performance Centre",
+      "marker_offset_from_saved_pin_m": 92.0,
+      "source_id": "3"
+    },
+    "reason": "Dùng mốc quầy vé và khu dừng ô tô cạnh cầu Khe Thẻ. Từ đây tiếp tục bằng xe điện hoặc đi bộ trong khu di tích.",
+    "status": "verified"
+  },
+  "danang-7764a0d7605e5f79bf04169ac380b46a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/aSD3dhKQLCDH3DHX9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://vrtourhoavang.danang.gov.vn/chi-tiet/3",
+      "https://vrtourhoavang.danang.gov.vn/api/location/getlocationbymap/3"
+    ],
+    "kind": "feature",
+    "latitude": 15.9804207,
+    "longitude": 108.009872,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9804156,
+      "linked_marker_longitude": 108.0124469,
+      "linked_marker_name": "Khu căn cứ cách mạng huyện uỷ",
+      "marker_offset_from_saved_pin_m": 275.3,
+      "source_id": "91"
+    },
+    "reason": "Dùng tọa độ do cổng tham quan Hòa Vang công bố. Hồ sơ nêu có thể tiếp cận khu nhà đón tiếp bằng ô tô hoặc xe máy. Bản OpenStreetMap đang dùng chưa thể hiện lối tiếp cận tới mốc này.",
+    "status": "verified"
+  },
+  "danang-7806e219d3f75ca7b7aa893c67553244": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Ci9KG6AAScHHrmuAA",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.990353,
+    "longitude": 108.141012,
+    "map_comparison": {
+      "linked_marker_latitude": 15.990353,
+      "linked_marker_longitude": 108.141012,
+      "linked_marker_name": "15°59'25.3\"N 108°08'27.6\"E",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "84"
+    },
+    "reason": "Liên kết FantastiCity trỏ thẳng đến một điểm tọa độ. Dùng làm mốc hồ sơ, chưa xác định được lối vào riêng.",
+    "status": "source_pin"
+  },
+  "danang-78d4c1a3e4ab517fa1c5d9051b7dd712": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/GzazvucL4YLoQdWy5",
+      "https://danangfantasticity.com/quan-the-du-lich-quoc-te-furama-ariyana-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0399456,
+    "longitude": 108.2510681,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0399456,
+      "linked_marker_longitude": 108.2510681,
+      "linked_marker_name": "Furama Resort Danang",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "11"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-7a77e393079a57d9ba5ccbbfb6347d43": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/ZjbxxNGGL6FpEqRm7",
+      "https://danangfantasticity.com/f29-golden-beef-sky-bar-tai-wyndham-danang-golden-bay/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0978264,
+    "longitude": 108.2245057,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0978264,
+      "linked_marker_longitude": 108.2245057,
+      "linked_marker_name": "F29 Golden Beef & Sky Bar",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "155"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-81c6f26047355aaab68c3f3b48c07634": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/R5QxaahM69n6v9u68",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.8592844,
+    "longitude": 108.2165164,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8594701,
+      "linked_marker_longitude": 108.2164467,
+      "linked_marker_name": "Nhà thờ tộc Phạm Phú",
+      "marker_offset_from_saved_pin_m": 22.0,
+      "source_id": "58"
+    },
+    "reason": "Giữ ghim tại khu mộ Phạm Phú Thứ. Liên kết chỉ nhà thờ tộc bên cạnh, cách ghim gốc 22 m.",
+    "status": "source_pin"
+  },
+  "danang-84ad75c9a33e5004a85c9f4c07a481d6": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/291ZyekUeKPMWP9T9",
+      "https://danangfantasticity.com/di-tich-khao-co-hoc-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8195379,
+    "longitude": 108.2378923,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8195379,
+      "linked_marker_longitude": 108.2378923,
+      "linked_marker_name": "Di tích thành cổ Trà Kiệu",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "96"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-85f7e83667b752d1b4d524337eda0aa6": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/d4DgwS8XsoswEHTg7",
+      "https://danangfantasticity.com/di-tich-lich-su-duong-truong-son-duong-ho-chi-minh/"
+    ],
+    "kind": "feature",
+    "latitude": 15.6914024,
+    "longitude": 107.7676648,
+    "map_comparison": {
+      "linked_marker_latitude": 15.6914024,
+      "linked_marker_longitude": 107.7676648,
+      "linked_marker_name": "Cầu Bến Giằng",
+      "marker_offset_from_saved_pin_m": 282.9,
+      "source_id": "21"
+    },
+    "reason": "Dùng cầu Bến Giằng làm mốc cho đoạn Đường Trường Sơn trong hồ sơ, theo liên kết bản đồ của mục này.",
+    "status": "source_pin"
+  },
+  "danang-87086a787820500d9a98071ab1f33fa3": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/YQcmLdCNauS2cL2V9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0242836,
+    "longitude": 108.2147979,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0242836,
+      "linked_marker_longitude": 108.2147979,
+      "linked_marker_name": "Công viên Nghĩa Trủng Hòa Vang - Di Tích Quốc Gia",
+      "marker_offset_from_saved_pin_m": 301.7,
+      "source_id": "83"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-87e727b3d5005612b8ea193814c234c5": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/ZL2zSpwMiijrrTvA9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://www.openstreetmap.org/way/596624577",
+      "https://www.openstreetmap.org/way/831544332"
+    ],
+    "kind": "feature",
+    "latitude": 15.8026391,
+    "longitude": 108.1614894,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8026391,
+      "linked_marker_longitude": 108.1614894,
+      "linked_marker_name": "Di tích vụ thảm sát Vĩnh Trinh",
+      "marker_offset_from_saved_pin_m": 275.5,
+      "source_id": "59"
+    },
+    "reason": "Di tích Vĩnh Trinh có công trình được đánh dấu riêng trong OpenStreetMap. Đường mòn đất gần di tích chưa nối với mạng đường ô tô của bản đồ đã dùng.",
+    "status": "source_pin"
+  },
+  "danang-8ab9197830b05eefb6110320d41ec99a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/3Qz8Pbe1RgfNZXnX8",
+      "https://danangfantasticity.com/sun-world-ba-na-hills-2/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0265144,
+    "longitude": 108.0327972,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0265144,
+      "linked_marker_longitude": 108.0327972,
+      "linked_marker_name": "Sun World Bà Nà Hills",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "14"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-8d5335476b6b5316addc73923b387327": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/XPsfRw9s23Q5epJG8",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.3193913,
+    "longitude": 108.1813298,
+    "map_comparison": {
+      "linked_marker_latitude": 15.3193913,
+      "linked_marker_longitude": 108.1813298,
+      "linked_marker_name": "Khu lưu niệm Ban Tổ chức Khu ủy khu V",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "78"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-931c0dbd09c05a0da470ddb07a4cb781": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/at1npcrrnqK8DZME6",
+      "https://danangfantasticity.com/vung-bot-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1208589,
+    "longitude": 107.9837066,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1208589,
+      "linked_marker_longitude": 107.9837066,
+      "linked_marker_name": "Vũng Bọt Hòa Bắc",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "132"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-93da185bbbc451e6988f6bf091487314": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/NdMRCsQXpzSqcP6C8",
+      "https://danangfantasticity.com/cham-spa-massage-vn/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0240487,
+    "longitude": 108.2250006,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0240487,
+      "linked_marker_longitude": 108.2250006,
+      "linked_marker_name": "Cham Riverside: Onsen - Jjimjilbang - Spa & Massage",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "163"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-961da4623f1a56dfb577ed1807116b2f": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/tc14oAeewed5wirf7",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0589495,
+    "longitude": 108.2315935,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0589495,
+      "linked_marker_longitude": 108.2315935,
+      "linked_marker_name": "Nhà thờ Tiền hiền Làng An Hải và Thoại Ngọc Hầu",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "86"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-963422cbce5e5100883a597302f3f33d": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/yUnvksdxiHm4Gb4E8",
+      "https://danangfantasticity.com/dai-tuong-niem-thanh-pho-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0410321,
+    "longitude": 108.2243161,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0410321,
+      "linked_marker_longitude": 108.2243161,
+      "linked_marker_name": "Đài Tưởng niệm Liệt sỹ TP Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "160"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-97768a7918cc5b56877797b01afd9089": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/NLajatP7RUshdGLcA",
+      "https://danangfantasticity.com/di-tich-khao-co-hoc-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8705165,
+    "longitude": 108.2645819,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8705165,
+      "linked_marker_longitude": 108.2645819,
+      "linked_marker_name": "Đình Làng Thanh Chiêm",
+      "marker_offset_from_saved_pin_m": 275.4,
+      "source_id": "95"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-9805803ce2b95d9e958b419f998232c9": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/LdscjPNv78Qks58y5",
+      "https://danangfantasticity.com/do-thi-co-hoi-an/",
+      "https://www.openstreetmap.org/way/565284245",
+      "https://www.hoianworldheritage.org.vn/vi/news/print/Tong-quan-Hoi-An/Lo-trinh-pho-di-bo-986.hwh"
+    ],
+    "kind": "access",
+    "latitude": 15.8767786,
+    "longitude": 108.322788,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8770873,
+      "linked_marker_longitude": 108.3260704,
+      "linked_marker_name": "Chùa Cầu",
+      "marker_offset_from_saved_pin_m": 47.9,
+      "source_id": "4"
+    },
+    "reason": "Dùng bãi đỗ xe gần Quảng trường Sông Hoài làm mốc tiếp cận phía tây khu phố cổ. Đoạn trong phố cổ tiếp tục đi bộ.",
+    "status": "verified"
+  },
+  "danang-9a008e455a7c548cb99430bb85eea698": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/yBYf1pQ4Zy1jwTLs5",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0221251,
+    "longitude": 108.2431677,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0221251,
+      "linked_marker_longitude": 108.2431677,
+      "linked_marker_name": "Khu Căn cứ Cách mạng K20",
+      "marker_offset_from_saved_pin_m": 275.2,
+      "source_id": "89"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-9ae65208113257f49b72d61c252dfb10": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/RcvTdR9c3qnXMkX5A",
+      "https://danangfantasticity.com/le-hoi-ba-phuong-chao/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8657235,
+    "longitude": 108.10043,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8657235,
+      "linked_marker_longitude": 108.10043,
+      "linked_marker_name": "Điện thờ Bà Phường Chào",
+      "marker_offset_from_saved_pin_m": 13.4,
+      "source_id": "36"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-9af42024e3f55c24b375cddc68a320f8": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/vLY1TMyaJb6afTad9",
+      "https://danangfantasticity.com/lang-me-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1366329,
+    "longitude": 108.0424912,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1366329,
+      "linked_marker_longitude": 108.0424912,
+      "linked_marker_name": "Làng Mê",
+      "marker_offset_from_saved_pin_m": 275.0,
+      "source_id": "128"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-9d8af2f92eb5511dad5ea9c8d76eccc2": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/nW3kRJY5rqUUYmhy8",
+      "https://vrmap.danangfantasticity.com/globe/index.php?code=c4ca4238a0b923820dcc509a6f75849b"
+    ],
+    "kind": "feature",
+    "latitude": 16.064286,
+    "longitude": 108.2201236,
+    "map_comparison": {
+      "linked_marker_latitude": 16.064286,
+      "linked_marker_longitude": 108.2201236,
+      "linked_marker_name": "Nhà hát Tuồng Nguyễn Hiển Dĩnh",
+      "marker_offset_from_saved_pin_m": 19.9,
+      "source_id": "103"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-9fc20deecd005e259f59c198c1c2298d": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Qk967JFkotaxmvhC6",
+      "https://danangfantasticity.com/nha-guol-hoa-bac-va-vu-dieu-tung-tung-da-za/"
+    ],
+    "kind": "feature",
+    "latitude": 16.119817,
+    "longitude": 107.987371,
+    "map_comparison": {
+      "linked_marker_latitude": 16.119817,
+      "linked_marker_longitude": 107.987371,
+      "linked_marker_name": "Nhà Gươl thôn Giàn Bí",
+      "marker_offset_from_saved_pin_m": 36099.0,
+      "source_id": "133"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-a2aceafb4efb5b2096025bdefe4407a4": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/wtEknjR5RizeCtdi9",
+      "https://danangfantasticity.com/di-tich-khao-co-hoc-tai-da-nang/",
+      "https://www.openstreetmap.org/node/14076086101",
+      "https://danangfantasticity.com/en/di-tich-khao-co-hoc-tai-da-nang"
+    ],
+    "kind": "feature",
+    "latitude": 15.9611558,
+    "longitude": 108.4982853,
+    "map_comparison": {
+      "linked_marker_latitude": 15.955349,
+      "linked_marker_longitude": 108.508398,
+      "linked_marker_name": "15°57'19.3\"N 108°30'30.2\"E",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "94"
+    },
+    "reason": "Điểm di tích khảo cổ học Bãi Ông được gắn tên riêng trên OpenStreetMap. Cổng du lịch thành phố xác nhận di tích thuộc vùng Bãi Ông.",
+    "status": "verified"
+  },
+  "danang-a2ed3bb54569543799cd1f5bb7aa9019": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/TAPiXsvcj6fNaQSX9",
+      "https://danangfantasticity.com/nghe-thuat-bai-choi-trung-bo-viet-nam/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8765062,
+    "longitude": 108.3269713,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8765062,
+      "linked_marker_longitude": 108.3269713,
+      "linked_marker_name": "Bài Chòi Hội An",
+      "marker_offset_from_saved_pin_m": 34.3,
+      "source_id": "115"
+    },
+    "reason": "Ghim điểm trình diễn Bài chòi ở đầu cầu An Hội khớp mô tả địa điểm của cổng du lịch.",
+    "status": "source_pin"
+  },
+  "danang-a32c04e06742561b993fac9c3228683f": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/aYARCCv2E262Up3Q8",
+      "https://vrmap.danangfantasticity.com/viewer/index.php?code=2b24d495052a8ce66358eb576b8912c8&lang=vi"
+    ],
+    "kind": "feature",
+    "latitude": 16.0503276,
+    "longitude": 108.2484905,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0503276,
+      "linked_marker_longitude": 108.2484905,
+      "linked_marker_name": "KHU PHỐ DU LỊCH AN THƯỢNG",
+      "marker_offset_from_saved_pin_m": 62.6,
+      "source_id": "145"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-a33f80de3c84562c80d27099aaeab2ab": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/oy2idCaxUhzjb4V69",
+      "https://vrmap.danangfantasticity.com/viewer/index.php?code=0a09c8844ba8f0936c20bd791130d6b6&lang=vi",
+      "https://danangfantasticity.com/en/khai-truong-duong-hoa-bien"
+    ],
+    "kind": "published_pin",
+    "latitude": 16.0559186,
+    "longitude": 108.2474157,
+    "map_comparison": {
+      "linked_marker_latitude": 16.055616,
+      "linked_marker_longitude": 108.2474841,
+      "linked_marker_name": "Beach Volleyball Nets",
+      "marker_offset_from_saved_pin_m": 34.4,
+      "source_id": "144"
+    },
+    "reason": "Giữ điểm tham chiếu trên dải Đường hoa biển dọc Võ Nguyên Giáp. Ghim sân bóng chuyền cách vị trí nguồn khoảng 34 m.",
+    "status": "source_pin"
+  },
+  "danang-a5320b12eff5554fbe6cebb83ecf6b21": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/DsQatAb2EBjbCJc48",
+      "https://danangfantasticity.com/trung-tam-bieu-dien-lune-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8750879,
+    "longitude": 108.3289792,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8750879,
+      "linked_marker_longitude": 108.3289792,
+      "linked_marker_name": "Hội An Lune Center for the Performing Arts",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "98"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-a6cd6e83ae605552ab727f3e5d68e72a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Bm9JAMkkbAsZXH5j6",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.3273495,
+    "longitude": 108.1795577,
+    "map_comparison": {
+      "linked_marker_latitude": 15.3273495,
+      "linked_marker_longitude": 108.1795577,
+      "linked_marker_name": "Khu di tích An ninh khu V",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "76"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-af8c83da0bde5fadbb3e18139dc892a9": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/NZaNVkz9znz3odXD6",
+      "https://danangfantasticity.com/nghe-moc-kim-bong-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.865156,
+    "longitude": 108.32423,
+    "map_comparison": {
+      "linked_marker_latitude": 15.865156,
+      "linked_marker_longitude": 108.32423,
+      "linked_marker_name": "Làng mộc Kim Bồng",
+      "marker_offset_from_saved_pin_m": 1622.6,
+      "source_id": "27"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-b2d3b2af38f6519b89b63c885732668b": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/2yDaypmXJw4ubR1t5",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8458655,
+    "longitude": 108.19301,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8458655,
+      "linked_marker_longitude": 108.19301,
+      "linked_marker_name": "Mộ Tổng Đốc Hoàng Diệu",
+      "marker_offset_from_saved_pin_m": 136.5,
+      "source_id": "54"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-bb148328f24958938e2859e3e9bd2aa5": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/pNz5JeTwuA1GaRL49",
+      "https://danangfantasticity.com/nghe-gom-thanh-ha-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8781302,
+    "longitude": 108.3005058,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8781302,
+      "linked_marker_longitude": 108.3005058,
+      "linked_marker_name": "Làng Gốm Thanh Hà",
+      "marker_offset_from_saved_pin_m": 275.4,
+      "source_id": "29"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-bb1c5fd8b31d5825a6214190b55ccf4b": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/AKtX9fzJbdQpBvE79",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.4453436,
+    "longitude": 108.2920774,
+    "map_comparison": {
+      "linked_marker_latitude": 15.4453436,
+      "linked_marker_longitude": 108.2920774,
+      "linked_marker_name": "Nhà lưu niệm Cụ Huỳnh Thúc Kháng",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "73"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-bfc2ad41588c568998263e336f21ea28": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/gnCBHPiurjkwkanL9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8797389,
+    "longitude": 108.358381,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8797389,
+      "linked_marker_longitude": 108.358381,
+      "linked_marker_name": "Di tích Khu mộ Thứ phi vua Quang Trung và các tướng Tây Sơn",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "48"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-bfed764ccfec5c298328d80f18667c7a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/panjgptrRSvseLGf9",
+      "https://danangfantasticity.com/cong-vien-apec/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0581055,
+    "longitude": 108.2232435,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0581055,
+      "linked_marker_longitude": 108.2232435,
+      "linked_marker_name": "Công Viên APEC",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "117"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-bff59cdeea11528e986d85a99cf430bb": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/AAAxZpXepSAgP3Cv5",
+      "https://danangfantasticity.com/vuon-nho-thung-lung-nam-yen-yen-valley-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1326097,
+    "longitude": 108.0514243,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1326097,
+      "linked_marker_longitude": 108.0514243,
+      "linked_marker_name": "Yên Valley",
+      "marker_offset_from_saved_pin_m": 1971.2,
+      "source_id": "130"
+    },
+    "reason": "Nguồn chính thức xác nhận Vườn nho thung lũng Nam Yên còn gọi là Yên Valley, đúng tên trong liên kết tọa độ.",
+    "status": "source_pin"
+  },
+  "danang-c030c203a9f752a28bc41771190b5f91": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/RQrpUNHo2NhRsTqE6",
+      "https://danangfantasticity.com/nha-tho-giao-xu-chanh-toa-da-nang-vn/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0666454,
+    "longitude": 108.2232636,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0666454,
+      "linked_marker_longitude": 108.2232636,
+      "linked_marker_name": "Giáo Xứ Chính Toà Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "164"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-c24c268446f650ae93ade4ecb7d338f4": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/LKd8vYoWhyyvRuMZ8",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.846526,
+    "longitude": 108.086585,
+    "map_comparison": {
+      "linked_marker_latitude": 15.846526,
+      "linked_marker_longitude": 108.086585,
+      "linked_marker_name": "15°50'47.5\"N 108°05'11.7\"E",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "65"
+    },
+    "reason": "Liên kết FantastiCity trỏ thẳng đến một điểm tọa độ. Dùng làm mốc hồ sơ, chưa xác định được lối vào riêng.",
+    "status": "source_pin"
+  },
+  "danang-c3d104bed5c05514835af378efec3b7c": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/kSnLpixxzTKAweBn6",
+      "https://danangfantasticity.com/nghe-lam-nuoc-mam-nam-o/"
+    ],
+    "kind": "access",
+    "latitude": 16.114754,
+    "longitude": 108.1298484,
+    "map_comparison": {
+      "linked_marker_latitude": 16.114754,
+      "linked_marker_longitude": 108.1298484,
+      "linked_marker_name": "Nước mắm Nam Ô - Hương Làng Cổ",
+      "marker_offset_from_saved_pin_m": 336.5,
+      "source_id": "22"
+    },
+    "reason": "Dùng cơ sở Nước mắm Nam Ô – Hương Làng Cổ làm điểm tham chiếu của làng nghề, theo liên kết của cổng du lịch.",
+    "status": "source_pin"
+  },
+  "danang-c40eb560e9c655b2b891eaee4fe664cc": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/vuoJ8QCiNrUQ5SeH9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://danangfantasticity.com/en/di-san-canh-quan/khu-du-tru-sinh-quyen-the-gioi-cu-lao-cham-hoi-an"
+    ],
+    "kind": "feature",
+    "latitude": 15.958649,
+    "longitude": 108.5052758,
+    "map_comparison": {
+      "linked_marker_latitude": 15.958649,
+      "linked_marker_longitude": 108.5052758,
+      "linked_marker_name": "Giếng Chăm cổ",
+      "marker_offset_from_saved_pin_m": 948.8,
+      "source_id": "50"
+    },
+    "reason": "Ghim Giếng Chăm cổ trên đảo khớp mô tả Giếng Xóm Cấm trong danh mục di sản Cù Lao Chàm.",
+    "status": "source_pin"
+  },
+  "danang-c56b427992bc53bcbe573b1a4f17393e": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/62fRMmNKk4LD8edj7",
+      "https://danangfantasticity.com/di-tich-khao-co-va-kien-truc-nghe-thuat-phat-vien-dong-duong/"
+    ],
+    "kind": "feature",
+    "latitude": 15.675262,
+    "longitude": 108.294299,
+    "map_comparison": {
+      "linked_marker_latitude": 15.675262,
+      "linked_marker_longitude": 108.294299,
+      "linked_marker_name": "Phật viện Đồng Dương",
+      "marker_offset_from_saved_pin_m": 275.7,
+      "source_id": "19"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-c8e2752bb21d586c9a207e2d740c892e": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/vpboiGLzkkesCrGV9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9731144,
+    "longitude": 108.1268923,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9731144,
+      "linked_marker_longitude": 108.1268923,
+      "linked_marker_name": "Mộ Ông Đỗ Thúc Tịnh (di tích quốc gia)",
+      "marker_offset_from_saved_pin_m": 23.9,
+      "source_id": "87"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-cabed40660d050b1a13a7a247a4f5732": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/1fByiYzgU4QoSYiY9",
+      "https://danangfantasticity.com/crescent-cafe-bar-tai-da-nang-mikazuki-japanese-resorts-spa/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0929729,
+    "longitude": 108.1447041,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0929729,
+      "linked_marker_longitude": 108.1447041,
+      "linked_marker_name": "CRESCENT Cafe & Bar",
+      "marker_offset_from_saved_pin_m": 194.3,
+      "source_id": "158"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-cb44793dadb4539c8e54385e7cdc4fe2": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/db7TCJXbGv88zgJB6",
+      "https://danangfantasticity.com/quan-spa-tai-danang-marriott-resort-spa/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0055036,
+    "longitude": 108.2661541,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0055036,
+      "linked_marker_longitude": 108.2661541,
+      "linked_marker_name": "Quan Spa Danang",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "162"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-cb489cc5ddf55c3c854cda39729b6838": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/jurg4D5rMoXsj5ze6",
+      "https://danangfantasticity.com/hoiana-resort-golf/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8320635,
+    "longitude": 108.4063551,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8320635,
+      "linked_marker_longitude": 108.4063551,
+      "linked_marker_name": "Hoiana Resort & Golf",
+      "marker_offset_from_saved_pin_m": 275.5,
+      "source_id": "13"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-cbb8c99bdd0a5474bd1895c72859aa98": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/uUekgvPYwmwmcYea7",
+      "https://danangfantasticity.com/danh-thang-ho-phu-ninh/",
+      "https://www.openstreetmap.org/way/1425733810",
+      "https://danangfantasticity.com/en/di-san-canh-quan/danh-thang-ho-phu-ninh"
+    ],
+    "kind": "feature",
+    "latitude": 15.4968959,
+    "longitude": 108.4640876,
+    "map_comparison": {
+      "linked_marker_latitude": 15.4853049,
+      "linked_marker_longitude": 108.4572788,
+      "linked_marker_name": "Hồ Phú Ninh",
+      "marker_offset_from_saved_pin_m": 4669.6,
+      "source_id": "10"
+    },
+    "reason": "Dùng mốc khu đón khách ven bờ tại công trình OpenStreetMap mang tên Phu Ninh Lake Resort. Hồ trải rộng nhiều kilômét.",
+    "status": "verified"
+  },
+  "danang-ce99f14c239059bf80a05200dd910d70": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/kYDPpHvM8G3R4EeG7",
+      "https://danangfantasticity.com/vinwonders-nam-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.7868077,
+    "longitude": 108.4086898,
+    "map_comparison": {
+      "linked_marker_latitude": 15.7868077,
+      "linked_marker_longitude": 108.4086898,
+      "linked_marker_name": "VinWonders Nam Hội An",
+      "marker_offset_from_saved_pin_m": 493.6,
+      "source_id": "15"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-cff3cef65bf351d08285467545676833": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/Xwom5Rzp2nXE1tLR8",
+      "https://danangfantasticity.com/yen-retreat-hoa-bac-hoa-vang-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1377817,
+    "longitude": 108.0582133,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1377817,
+      "linked_marker_longitude": 108.0582133,
+      "linked_marker_name": "Yên Retreat",
+      "marker_offset_from_saved_pin_m": 275.0,
+      "source_id": "131"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-d12b6c78333f5286863b374639638a81": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/1bzX6FiXFhr1WkdN6",
+      "https://danangfantasticity.com/dua-xanh-camping/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1301483,
+    "longitude": 108.0501371,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1301483,
+      "linked_marker_longitude": 108.0501371,
+      "linked_marker_name": "Camping Dừa Xanh",
+      "marker_offset_from_saved_pin_m": 520.3,
+      "source_id": "137"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-d1b353c7ae31525095b028dc0a59782b": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/die5uQ1fTksfF44dA",
+      "https://danangfantasticity.com/da-nang-mikazuki-japanese-resorts/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0934007,
+    "longitude": 108.1446875,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0934007,
+      "linked_marker_longitude": 108.1446875,
+      "linked_marker_name": "Da Nang Mikazuki Japanese Resorts & Spa",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "16"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-d26db5deaa8a5ea5aaaa6b16c79cc007": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/daRvRaJq1k8wWkss7",
+      "https://danangfantasticity.com/bien-cua-dai/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9018092,
+    "longitude": 108.3600129,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9018092,
+      "linked_marker_longitude": 108.3600129,
+      "linked_marker_name": "Bãi biển Cửa Đại",
+      "marker_offset_from_saved_pin_m": 813.4,
+      "source_id": "147"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-d6380ad13001526b9471a84fd30d843a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/55i1dUkPKcbtVVHE9",
+      "https://vrmap.danangfantasticity.com/globe/index.php?code=c4ca4238a0b923820dcc509a6f75849b"
+    ],
+    "kind": "feature",
+    "latitude": 16.07279,
+    "longitude": 108.1918996,
+    "map_comparison": {
+      "linked_marker_latitude": 16.07279,
+      "linked_marker_longitude": 108.1918996,
+      "linked_marker_name": "Công viên biển Hà Khê",
+      "marker_offset_from_saved_pin_m": 30.6,
+      "source_id": "31"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-d7c89db820745d6cab170f4bbae77957": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/J3iPmsZAe9wV6YLSA",
+      "https://danangfantasticity.com/bao-tang-da-nang-42-44-bach-dang-31-tran-phu/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0745542,
+    "longitude": 108.2239668,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0745542,
+      "linked_marker_longitude": 108.2239668,
+      "linked_marker_name": "Bảo Tàng Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "38"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-da71a919bd70563faefe0485d0a7b1f1": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/xs9d4As9i3sFPPnS9",
+      "https://danangfantasticity.com/bao-tang-dong-dinh/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1011538,
+    "longitude": 108.2753793,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1011538,
+      "linked_marker_longitude": 108.2753793,
+      "linked_marker_name": "Bảo tàng Đồng Đình",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "109"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-da73f621b24d5d36afd4a4272e518a40": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/RMxXWdAeGkQHUySbA",
+      "https://danangfantasticity.com/nghe-trong-rau-tra-que-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9023568,
+    "longitude": 108.337635,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9023568,
+      "linked_marker_longitude": 108.337635,
+      "linked_marker_name": "Tra Que Vegetable Village",
+      "marker_offset_from_saved_pin_m": 604.4,
+      "source_id": "26"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-dc128b5a7cef5a86a87bf1158d1da826": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/VCkx9sfxGuVrNk3E9",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.6709263,
+    "longitude": 108.2231721,
+    "map_comparison": {
+      "linked_marker_latitude": 15.6709263,
+      "linked_marker_longitude": 108.2231721,
+      "linked_marker_name": "Tượng đài chiến thắng Quế Sơn",
+      "marker_offset_from_saved_pin_m": 275.7,
+      "source_id": "66"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-de767c1b4cf4527889f181a0ba7d89d8": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/TFaDn7ZzMaHcXX9j6",
+      "https://danangfantasticity.com/di-tich-khao-co-hoc-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9576931,
+    "longitude": 108.5071247,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9576931,
+      "linked_marker_longitude": 108.5071247,
+      "linked_marker_name": "Bãi Lăng, Tân Hiệp, Đà Nẵng, Việt Nam",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "93"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-df4657aaa2ab5c558f2b6abc9cea59d7": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/zFMisNV3H7GVoJqd6",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://thangan.danang.gov.vn/chi-tiet-tin/group/153/nid/18545/default",
+      "https://danangfantasticity.com/en/di-san-canh-quan/khu-du-tru-sinh-quyen-the-gioi-cu-lao-cham-hoi-an"
+    ],
+    "kind": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "map_comparison": {
+      "linked_marker_latitude": 15.7069069,
+      "linked_marker_longitude": 108.4304124,
+      "linked_marker_name": "Mộ Tiền Hiền Làng Tiên Châu, thôn Châu Khê",
+      "marker_offset_from_saved_pin_m": 7346.4,
+      "source_id": "49"
+    },
+    "reason": "Nguồn bản đồ ghi Thăng Trường và dẫn đến Mộ Tiền hiền làng Tiên Châu. Danh mục di tích còn có Lăng Tiền Hiền tại Cù Lao Chàm, cần xác định đúng di tích.",
+    "status": "needs_review"
+  },
+  "danang-e0aac8aefaa1565d8e8cb24e00aabf1f": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/1piEFVcNgBdGXsSG9",
+      "https://danangfantasticity.com/leaf-village-farm-lang-la-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.1240295,
+    "longitude": 108.0062404,
+    "map_comparison": {
+      "linked_marker_latitude": 16.1240295,
+      "linked_marker_longitude": 108.0062404,
+      "linked_marker_name": "Leaf Village & Farm - Làng Lá",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "127"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-e3edcbcdc0245ab5894f1d56de328032": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/KJC9CajvD8x951DS6",
+      "https://danangfantasticity.com/bao-tang-dieu-khac-cham-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0603007,
+    "longitude": 108.2232677,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0603007,
+      "linked_marker_longitude": 108.2232677,
+      "linked_marker_name": "Bảo tàng Điêu khắc Chăm Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "42"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-e54374a9ce3e5f3b83cc260d91bd8c9a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/f9mWahE31DTDQJ4S9",
+      "https://danangfantasticity.com/bien-binh-minh-cham-nguyen-so-noi-ngay-moi-bat-dau/"
+    ],
+    "kind": "feature",
+    "latitude": 15.7781662,
+    "longitude": 108.4309562,
+    "map_comparison": {
+      "linked_marker_latitude": 15.7781662,
+      "linked_marker_longitude": 108.4309562,
+      "linked_marker_name": "Bãi Biển BÌNH MINH",
+      "marker_offset_from_saved_pin_m": 198.7,
+      "source_id": "150"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-e5a724d34ce357d1a89d45a7c78d9b96": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/36Mj9ELErs6Lb7376",
+      "https://danangfantasticity.com/bao-tang-van-hoa-sa-huynh-hoi-an/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8768419,
+    "longitude": 108.3263413,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8768419,
+      "linked_marker_longitude": 108.3263413,
+      "linked_marker_name": "Bảo tàng Văn hóa Sa Huỳnh",
+      "marker_offset_from_saved_pin_m": 175.2,
+      "source_id": "40"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-e5c83922eca0595fb4a42c7ac4293260": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/7P2aiTbRnvnwGqq58",
+      "https://danangfantasticity.com/khu-du-lich-sinh-thai-cong-troi-dong-giang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8656436,
+    "longitude": 107.7355137,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8656436,
+      "linked_marker_longitude": 107.7355137,
+      "linked_marker_name": "Khu du lịch sinh thái Cổng Trời Đông Giang",
+      "marker_offset_from_saved_pin_m": 519.1,
+      "source_id": "167"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-e64acf34ff585959a9702d3451f98010": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/bqNVoRDvevzRZcRe6",
+      "https://danangfantasticity.com/nha-ga-quoc-te-t2-da-nang-nam-thu-ba-lien-tiep-dat-chuan-5-sao-skytrax/"
+    ],
+    "kind": "feature",
+    "latitude": 16.056773,
+    "longitude": 108.202804,
+    "map_comparison": {
+      "linked_marker_latitude": 16.056773,
+      "linked_marker_longitude": 108.202804,
+      "linked_marker_name": "Ga quốc tế Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 39.9,
+      "source_id": "182"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-e729abd5c0ae54a1beeab344b7025ea3": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/KTjL225apU94F2Mc8",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "published_pin",
+    "latitude": 15.882412,
+    "longitude": 108.351878,
+    "map_comparison": {
+      "linked_marker_latitude": 15.882412,
+      "linked_marker_longitude": 108.351878,
+      "linked_marker_name": "15°52'56.7\"N 108°21'06.8\"E",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "47"
+    },
+    "reason": "Liên kết FantastiCity trỏ thẳng đến một điểm tọa độ. Dùng làm mốc hồ sơ, chưa xác định được lối vào riêng.",
+    "status": "source_pin"
+  },
+  "danang-e8170bb86e62595687a39bf99a848093": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/zyb15etzg1N9KamZ7",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0597945,
+    "longitude": 108.223266,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0597945,
+      "linked_marker_longitude": 108.223266,
+      "linked_marker_name": "Chùa An Long",
+      "marker_offset_from_saved_pin_m": 2336.9,
+      "source_id": "82"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-eed921743db25b0fa8c7183269b99ab0": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/FNMqu578XEDGjoae7",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 15.3248383,
+    "longitude": 108.180988,
+    "map_comparison": {
+      "linked_marker_latitude": 15.3248383,
+      "linked_marker_longitude": 108.180988,
+      "linked_marker_name": "Khu Di Tích Ban Kiểm Tra Khu V",
+      "marker_offset_from_saved_pin_m": 276.1,
+      "source_id": "79"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-f1d8b8ef3eff5f95881729e83da6830a": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/s7QxNLYy2tghChFw8",
+      "https://danangfantasticity.com/cong-vien-suoi-khoang-nong-nui-than-tai/"
+    ],
+    "kind": "feature",
+    "latitude": 15.9678512,
+    "longitude": 108.0198053,
+    "map_comparison": {
+      "linked_marker_latitude": 15.9678512,
+      "linked_marker_longitude": 108.0198053,
+      "linked_marker_name": "Công viên Suối khoáng nóng Núi Thần Tài Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "17"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-f6ae497bb0b857c78c7299b1ac40621f": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/ssG6edmHKF6F4JsY6",
+      "https://danangfantasticity.com/bao-tang-my-thuat-da-nang/"
+    ],
+    "kind": "feature",
+    "latitude": 16.0711877,
+    "longitude": 108.2179411,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0711877,
+      "linked_marker_longitude": 108.2179411,
+      "linked_marker_name": "Bảo tàng Mỹ thuật Đà Nẵng",
+      "marker_offset_from_saved_pin_m": 275.1,
+      "source_id": "107"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-f9a5de26cff4518b9d531f8973a4ca2e": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/UR1z8ctjVKuLpQhD9",
+      "https://danangfantasticity.com/le-hoi-ba-chiem-son/"
+    ],
+    "kind": "feature",
+    "latitude": 15.8240471,
+    "longitude": 108.2052362,
+    "map_comparison": {
+      "linked_marker_latitude": 15.8240471,
+      "linked_marker_longitude": 108.2052362,
+      "linked_marker_name": "Dinh Bà Chiêm Sơn",
+      "marker_offset_from_saved_pin_m": 0.0,
+      "source_id": "34"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  },
+  "danang-fccda0bd055e566985f544f1c4ce5f80": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/NAjXBbkc8J2dkHYu9",
+      "https://danangfantasticity.com/thien-de-cham-tinh-lang-tim-lai-nhip-can-bang-giua-ban-dao-son-tra/",
+      "https://www.openstreetmap.org/way/486703072",
+      "https://danangfantasticity.com/tin-tuc/thien-de-cham-tinh-lang-tim-lai-nhip-can-bang-giua-ban-dao-son-tra"
+    ],
+    "kind": "access",
+    "latitude": 16.1001877,
+    "longitude": 108.2792044,
+    "map_comparison": {
+      "linked_marker_latitude": 16.0996678,
+      "linked_marker_longitude": 108.2769531,
+      "linked_marker_name": "Tượng Quan Thế Âm Bồ Tát",
+      "marker_offset_from_saved_pin_m": 92.0,
+      "source_id": "176"
+    },
+    "reason": "Dùng bãi đỗ khách của khu chùa Linh Ứng, gần lối vào phía đông. Đây là mốc tới chùa và khu vực tượng Quan Âm.",
+    "status": "verified"
+  },
+  "danang-fe380df197c2512cb129dfc528c80a8c": {
+    "checked_at": "2026-12-01",
+    "evidence": [
+      "https://maps.app.goo.gl/fCwf7rYCpiC3SQdi6",
+      "https://danangfantasticity.com/quang-truong-24-3/"
+    ],
+    "kind": "feature",
+    "latitude": 15.573751,
+    "longitude": 108.4717459,
+    "map_comparison": {
+      "linked_marker_latitude": 15.573751,
+      "linked_marker_longitude": 108.4717459,
+      "linked_marker_name": "Quảng trường 24-3, Bàn Thạch, Đà Nẵng, Việt Nam",
+      "marker_offset_from_saved_pin_m": 267.1,
+      "source_id": "153"
+    },
+    "reason": "Dùng tọa độ điểm đánh dấu trong liên kết bản đồ của FantastiCity sau khi đối chiếu tên và khu vực. Vị trí đại diện theo nguồn, có thể ở trong khuôn viên.",
+    "status": "source_pin"
+  }
+}

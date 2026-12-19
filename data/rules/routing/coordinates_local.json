@@ -1,0 +1,510 @@
+{
+  "danang-12d78f6ce23a574fbf105dc669ce506d": {
+    "latitude": 15.8778967,
+    "longitude": 108.3001365,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí bảo tàng Terracotta Park trong xóm Nam Diêu, Thanh Hà khớp với ghim bản đồ do đơn vị vận hành công bố.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/5513474821",
+      "https://thanhhaterracotta.com/ghe-tham-chung-toi/",
+      "https://maps.app.goo.gl/AUL8CSvYoXK4JKiX8",
+      "https://thanhhaterracotta.com/en/",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#cong-vien-dat-nung-thanh-ha"
+    ]
+  },
+  "danang-a6f55481e1b652468e67f4ff22d5f1c9": {
+    "latitude": 16.04122,
+    "longitude": 108.22721,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ đại diện cho khuôn viên Đà Nẵng Downtown trên OpenStreetMap, tương ứng khu Asia Park do Sun World giới thiệu. Bản đồ ghi nhận khuôn viên đang xây dựng.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/667422708",
+      "https://sunworld.vn/vi/tin-tuc-sunworld/da-nang-downtown-tam-diem-vui-choi-cu-ma-moi-tai-da-nang-6155",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#da-nang-downtown-asia-park"
+    ]
+  },
+  "danang-f8e3e9ddd5165a7b93ca8292a7b4bdf2": {
+    "latitude": 16.119517,
+    "longitude": 108.2720456,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Dùng bãi đỗ gần Đỉnh Bàn Cờ làm điểm tiếp cận. Đi bộ từ bãi lên điểm ngắm cảnh. Ban quản lý quy định loại phương tiện và chiều lưu thông theo từng tuyến.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/11740402613",
+      "https://www.openstreetmap.org/node/1538334281",
+      "https://danangfantasticity.com/en/ban-dao-son-tra-don-hang-nghin-luot-khach-sau-khi-mo-lai-3-tuyen-tham-quan",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#dinh-ban-co"
+    ]
+  },
+  "danang-1b038d8a97355353a7002b8abdaa93da": {
+    "latitude": 15.9465078,
+    "longitude": 108.2985052,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Cổng du lịch và đơn vị vận hành xác nhận show tổ chức ở Thiên Đường Cổ Cò. Ghim cơ sở trùng bản đồ điểm đón công bố khi bán vé.",
+    "evidence": [
+      "https://dev.tixgo.vn/vi/ve-vui-choi/show-ca-heo-hai-cau-thien-duong-co-co",
+      "https://maps.app.goo.gl/xiCFymMwL1XxHAZ16",
+      "https://dolphinarium.tuanchaugroup.com/",
+      "https://danangfantasticity.com/en/xem-va-lam-gi/da-nang-dolphinarium-2",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#da-nang-dolphinarium"
+    ]
+  },
+  "danang-c04a3dfa4e60552cb505b7210cf9012d": {
+    "latitude": 16.0031975,
+    "longitude": 108.2639113,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "entrance",
+    "reason": "Cửa động Âm Phủ ở chân Thủy Sơn theo OpenStreetMap. Cổng du lịch xác nhận đây là điểm tham quan bán vé riêng.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/1758586686",
+      "https://danangfantasticity.com/en/cac-diem-du-lich-da-nang-2025/danh-thang-ngu-hanh-son",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#dong-am-phu"
+    ]
+  },
+  "danang-d994fa0c289f5b28aa55796e2639622d": {
+    "latitude": 16.0027826,
+    "longitude": 108.2624625,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Dùng cổng số 1 của Thủy Sơn làm điểm tiếp cận động Huyền Không. Từ cổng đi bộ trong danh thắng đến cửa hang.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/5570601627",
+      "https://www.openstreetmap.org/node/1758586757",
+      "https://danangfantasticity.com/den-danh-thang-ngu-hanh-son-kham-pha-ngon-thuy-son",
+      "https://danangfantasticity.com/en/danh-thang-ngu-hanh-son",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#dong-huyen-khong"
+    ]
+  },
+  "danang-7c3b62b1ee1256b28525ee8448d2f5a6": {
+    "latitude": 16.1124336,
+    "longitude": 108.3116322,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim Ghềnh Bàng trên đường Hoàng Sa. Ghềnh Bàng còn được gọi là Hục Lỡ và nằm trong nhóm tuyến cấm trekking tự phát theo Ban Quản lý Sơn Trà.",
+    "evidence": [
+      "https://www.google.com/maps?cid=18071023613830469926",
+      "https://tuoitre.vn/ngoai-mui-nghe-con-tuyen-trekking-song-du-tren-ban-dao-son-tra-can-tranh-100260810113551925.htm",
+      "https://danangfantasticity.com/en/ban-dao-son-tra-don-hang-nghin-luot-khach-sau-khi-mo-lai-3-tuyen-tham-quan",
+      "https://danangfantasticity.com/en/advisory-against-joining-unauthorized-trekking-and-ecotourism-tours-in-the-special-use-forest-of-son-tra-peninsula",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#ghenh-bang"
+    ],
+    "road_access": "no_car"
+  },
+  "danang-d709a213a5715334899aac6671899f50": {
+    "latitude": 16.0667419,
+    "longitude": 108.2134262,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí siêu thị GO! trên OpenStreetMap khớp số 257 Hùng Vương tại khu thương mại Vĩnh Trung.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/3564682825",
+      "https://mapcarta.com/N3564682825",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#go-da-nang"
+    ]
+  },
+  "danang-fd3bc526a6ad52dcb5d5abfd308a0942": {
+    "latitude": 16.1396632,
+    "longitude": 108.3220783,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí đại diện tòa hải đăng Tiên Sa trên bán đảo Sơn Trà. Cổng du lịch xác nhận tên khác là hải đăng Sơn Trà, còn tiếp cận khu vực hàng hải cần xác nhận tại chỗ.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/1263650800",
+      "https://danangfantasticity.com/ja/ban-dao-son-tra-3",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#hai-dang-tien-sa"
+    ]
+  },
+  "danang-0108d27eed1a52e993260d0f4d7cb0d8": {
+    "latitude": 16.0364559,
+    "longitude": 108.2246715,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Điểm Helio Center phía đường 2 Tháng 9 trên OpenStreetMap, khớp địa chỉ số 1 theo trang đơn vị vận hành.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/4807957148",
+      "https://helio.vn/vi/news/bat-mi-top-10-toa-do-check-in-trung-thu-ruc-ro-sac-mau-tai-da-nang.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#helio-center-da-nang"
+    ]
+  },
+  "danang-e60b2c815f975bb78f09ea8387883ab2": {
+    "latitude": 16.0800271,
+    "longitude": 108.0595751,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ mốc thông tin du lịch Hồ Hòa Trung trên bờ phía đông theo OpenStreetMap. Hồ nằm trong danh mục thủy lợi Đà Nẵng.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/5255590921",
+      "https://khuyennong.danang.gov.vn/QTIUpload/ThongBaoFLA/Flash/421_BC.CCTNNTL.signed.signed.pdf#page=8",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#ho-hoa-trung"
+    ]
+  },
+  "danang-4d308c79cd605776abd03219b98a89bc": {
+    "latitude": 15.956333497216944,
+    "longitude": 107.98955192923309,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí khu Hòa Phú Thành trên QL14G từ bản đồ gắn trên trang đơn vị vận hành.",
+    "evidence": [
+      "https://www.hoaphuthanh.com.vn/tour.html",
+      "https://cityguide.vn/vn/da-nang/dia-diem/hoa-phu-thanh",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#khu-du-lich-hoa-phu-thanh"
+    ]
+  },
+  "danang-180efdaa706b5db991c18838c52b790b": {
+    "latitude": 15.6268246,
+    "longitude": 108.0106728,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Dùng bến đò đi Hòn Kẽm Đá Dừng tại thôn 2, Quế Phước, làm điểm tiếp cận từ đường bộ. Chặng tham quan trên Thu Bồn cần đi đò.",
+    "evidence": [
+      "https://www.google.com/maps?cid=16588396433915518171",
+      "https://exotrails.com/routes/ben-do-di-hon-kem-da-dung",
+      "https://baodanang.vn/mot-doi-ke-chuyen-dong-song-3322577.html",
+      "https://cttdt.danangportal.gov.vn/vi/w/quang-nam-da-nang-qua-cac-dia-danh-phan-8-i",
+      "https://paivietnam.vn/vi/locations/all-locations/hon-kem-da-dung-266",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#hon-kem-da-dung"
+    ]
+  },
+  "danang-786cd822ef3c539aa8d8d749a8044508": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Cục Du lịch xác nhận Khe Lim ở Đại Hồng cũ. Bài đi thực địa ghi đường nhánh từ Quốc lộ 14B đến thác. Chưa đủ bằng chứng cho tọa độ cuối nhánh hoặc chỗ đón khách.",
+    "evidence": [
+      "https://vietnamtourism.vn/index.php/tourism/items/1048",
+      "https://tuoitre.vn/du-lich/ky-thu-khe-lim-976342.htm",
+      "https://baodanang.vn/thuong-duc-uu-tien-dau-tu-ha-tang-giao-thong-3358667.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#khe-lim",
+      "https://quyhoach.xaydung.gov.vn/Images/Quyhoach/fileDK/32450a27-9641-4573-8882-507d6cd75302_0122_qd_qhv_huyen_dai_loc%20signed.pdf#page=7"
+    ]
+  },
+  "danang-a2c2e525901d5fa59e60f2ec3fb94228": {
+    "latitude": 15.9574226,
+    "longitude": 107.9949721,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim bản đồ ghi tên Làng Toom Sara Đà Nẵng ở Phú Túc. Trang đơn vị vận hành xác nhận cơ sở này mang tên Suối Hoa trước đây.",
+    "evidence": [
+      "https://en.toomsaradanang.vn/contact",
+      "https://danangfantasticity.com/en/flower-stream",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#khu-du-lich-suoi-hoa"
+    ]
+  },
+  "danang-b3a7b949606c590d870bb23a426279f2": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Một cơ sở từng đón đoàn tham quan và công bố địa chỉ 200/1 Ông Ích Đường. Chưa có tọa độ cửa đón khách của cơ sở để làm điểm tiếp cận đại diện cho làng nghề.",
+    "evidence": [
+      "https://banhkhome.com/lien-he",
+      "https://camle.danang.gov.vn/vi/w/tinh-hinh-kinh-te-van-hoa",
+      "https://baodanang.vn/diem-cham-van-hoa-cua-du-khach-3338487.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-banh-kho-me-cam-le"
+    ]
+  },
+  "danang-24f2a0d1a1ed552eba456fa14ef4cbeb": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Nguồn du lịch ghi có thể gửi xe ở nhà văn hóa thôn hoặc các hộ làm bánh. Chưa xác định nhà văn hóa nào hoặc hộ nào là điểm đón của hồ sơ.",
+    "evidence": [
+      "https://visitdanang.travel/vi/kham-pha-lang-banh-trang-tuy-loan-di-san-500-nam-tuoi-o-da-nang-6978",
+      "https://danangfantasticity.com/en/le-hoi-dinh-lang-tuy-loan-2026",
+      "https://hoavang.danang.gov.vn/vi/w/cong-bo-quyet-dinh-di-san-van-hoa-phi-vat-the-quoc-gia-doi-voi-nghe-lam-banh-trang-tuy-loan-478903",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-banh-trang-tuy-loan"
+    ]
+  },
+  "danang-8676d99eb07f566aa4ec2860a18f54b3": {
+    "latitude": 15.9867322,
+    "longitude": 108.1772823,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Mốc làng nghề dệt chiếu Cẩm Nê được gắn nhãn điểm tham quan trên OpenStreetMap, khớp vùng Hòa Tiến do cổng du lịch giới thiệu. Điểm đón ở từng hộ phụ thuộc lịch hẹn.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/10709738005",
+      "https://danangfantasticity.com/lang-nghe/lang-nghe-det-chieu-tai-da-nang",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-chieu-cam-ne"
+    ]
+  },
+  "danang-bdd4f2c331575b89998ed1f8248dcc76": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Xã xác nhận đây là vùng sản xuất hoa theo vụ ở Dương Sơn. Nguồn chưa xác định cổng hoặc vườn đón khách chung.",
+    "evidence": [
+      "https://hoavang.danang.gov.vn/vi/w/nhon-nhip-cac-vung-hoa-tet-368134",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-hoa-duong-son"
+    ]
+  },
+  "danang-4280313575af53f4bce4a56b037b334f": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Kho dữ liệu văn hóa và cổng thành phố xác nhận làng nghề. Các hộ dệt còn hoạt động riêng lẻ và chưa có một điểm đón khách thống nhất.",
+    "evidence": [
+      "https://cdt.gov.vn/data/lang-lua-ma-chau",
+      "https://danang.gov.vn/vi/web/dng/w/lang-nghe-det-vai-to-lua-ma-chau-cham-vao-soi-to-ngan-nam-xu-quang",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-lua-ma-chau"
+    ]
+  },
+  "danang-56368bef0bb556dda6a5ab0575a5d2aa": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Triêm Nam có nhiều hộ làm mì. Các không gian quảng bá theo sự kiện chưa xác định được địa chỉ đón khách cố định của làng nghề.",
+    "evidence": [
+      "https://baodanang.vn/giu-mui-vi-que-nha-3130962.html",
+      "https://chicuckiemlam.snnmt.danang.gov.vn/Portals/1/2023/KH%202690.pdf#page=3",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-mi-quang-phu-chiem"
+    ]
+  },
+  "danang-7cda2312b7cc586097114a69be819921": {
+    "latitude": 15.8874208,
+    "longitude": 108.3543456,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Điểm đón ở vườn hữu cơ Thanh Đông, tổ 5 thôn Thanh Đông, từ bản đồ đơn vị vận hành liên kết trên trang liên hệ.",
+    "evidence": [
+      "https://thanhdongorganicfarm.com/contact-us",
+      "https://maps.google.com/maps?q=Thanh%20Dong%20Organic%20Garden%20Restaurant&t=m&z=13&ie=UTF8&output=embed",
+      "https://danangfantasticity.com/en/discovery/thanh-dong-organic-vegetable-village",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#lang-rau-huu-co-thanh-dong"
+    ]
+  },
+  "danang-c271b4cf46f35071a10d4a583fa2fedd": {
+    "latitude": 16.0033283,
+    "longitude": 108.2645619,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Dùng cổng số 2 của Thủy Sơn gần thang máy làm điểm tiếp cận chùa Linh Ứng Non Nước. Vị trí chùa được xác nhận ở ngọn Thủy Sơn.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/5922491525",
+      "https://www.openstreetmap.org/way/1205388457",
+      "https://danangfantasticity.com/den-danh-thang-ngu-hanh-son-kham-pha-ngon-thuy-son",
+      "https://danangfantasticity.com/en/danh-thang-ngu-hanh-son",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#chua-linh-ung-non-nuoc"
+    ]
+  },
+  "danang-89ddfa0c391b5dbbb82fa221ac4cedc1": {
+    "latitude": 16.0347352,
+    "longitude": 108.2292154,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ đại diện tòa Lotte Mart tại số 06 Nại Nam theo địa chỉ của LOTTE và đối tượng trung tâm thương mại OpenStreetMap.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/302765734",
+      "https://lottemart.com.vn/he-thong/sieu-thi-lotte-mart-da-nang/",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#khu-vui-choi-lotte-mart-da-nang"
+    ]
+  },
+  "danang-d231aab50cd15927bc449d562373050c": {
+    "latitude": 16.09265,
+    "longitude": 108.14366,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng vị trí khuôn viên Water Park 365 trên OpenStreetMap. Trang khu nghỉ dưỡng xác nhận công viên nước tại địa chỉ đường Nguyễn Tất Thành, phường Hải Vân.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/1098017450",
+      "https://mikazuki.com.vn/vn/hoat-dong-trong-nha-o-da-nang.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#mikazuki-water-park-365"
+    ]
+  },
+  "danang-d137ab438c615425acecbbcb427847b5": {
+    "latitude": 16.117875,
+    "longitude": 108.3386414,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ mũi đá Mũi Nghê trên bán đảo Sơn Trà. Ban quản lý công bố tuyến trekking tự phát xuống mũi thuộc nhóm tuyến cấm.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/1336383345",
+      "https://danangfantasticity.com/en/ban-dao-son-tra-don-hang-nghin-luot-khach-sau-khi-mo-lai-3-tuyen-tham-quan",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#mui-nghe"
+    ],
+    "road_access": "no_car"
+  },
+  "danang-67f75f698182587582e83ebc783c20c9": {
+    "latitude": 16.0513608,
+    "longitude": 108.223733,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Mốc tiếp cận tại nút Bạch Đằng và Bình Minh 9. Trung tâm Văn hóa xác nhận đây là điểm hoạt động trong tuyến phố đi bộ ven sông. Khung giờ hạn chế xe phụ thuộc thông báo địa phương.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/6040555856",
+      "https://www.openstreetmap.org/way/641397117",
+      "https://ttvhda.danang.gov.vn/tin-tuc/kpop-random-dance-diem-nhan-moi-tren-tuyen-pho-bach-dang.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#pho-di-bo-bach-dang"
+    ]
+  },
+  "danang-be2c51e146045c288fa011ebb4651d14": {
+    "latitude": 16.1190151,
+    "longitude": 108.1303016,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Dùng ghim bãi tắm Nam Ô làm mốc tiếp cận bờ rạn Nam Ô từ làng. Báo Đà Nẵng xác nhận rạn có đường từ khu dân cư, còn vị trí đá nổi thay đổi theo thủy triều.",
+    "evidence": [
+      "https://www.google.com/maps?cid=14733572167197901445",
+      "https://csdl.vietnamtourism.gov.vn/dest/?item=461",
+      "https://danangfantasticity.com/ru/ran-nam-o-dia-diem-sieu-chat-cho-nhung-tin-do-me-check-in",
+      "https://www.openstreetmap.org/way/895486328",
+      "https://baodanang.vn/mua-reu-xanh-o-ran-nam-o-3196153.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#ran-nam-o"
+    ]
+  },
+  "danang-e5ed2543610f5145b09bcd3219afcf20": {
+    "latitude": 16.1559167,
+    "longitude": 108.1098007,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí điểm Khu Du Lịch Sinh Thái Suối Lương trên OpenStreetMap. Cổng du lịch xác nhận địa chỉ trên đường Suối Lương ở chân đèo Hải Vân.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/5383428522",
+      "https://danangfantasticity.com/en/cung-kham-pha/khu-sinh-thai-suoi-luong-hai-van-park",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#suoi-luong"
+    ]
+  },
+  "danang-459af97a7b0e5eeaac0cc8d4bf46bf34": {
+    "latitude": 15.6777386,
+    "longitude": 107.7072076,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ thác Grăng trong lớp thủy hệ OpenStreetMap, khớp vùng Tà Bhing cũ. Đây là vị trí thác, lối xe và đoạn đi bộ cần đối chiếu khi lập lịch.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/11752083772",
+      "https://baodanang.vn/sat-lo-duong-vao-thac-grang-3118958.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#thac-grang"
+    ]
+  },
+  "danang-bb356b6d73855260aed4e5dccf9f9ece": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Các hồ sơ công khai gắn tên thác Ồ Ồ với Tiên Châu và Tiên Cảnh cũ. Cần đối chiếu đúng thác trước khi đặt tọa độ.",
+    "evidence": [
+      "https://chulaikkt.danang.gov.vn/Portals/0/QD860%20ve%20Danh%20muc%20thu%20hut%20dau%20tu%202026-2030.pdf#page=68",
+      "https://baodanang.vn/thac-o-o-tien-phuoc-vien-ngoc-hoang-so-dai-ngan-quang-nam-3157242.html",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#thac-o-o"
+    ]
+  },
+  "danang-88f8f7404708532eb4535a13fe967f4b": {
+    "latitude": 15.8241008,
+    "longitude": 108.2335543,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim đền Đức Mẹ trên đồi Bửu Châu thuộc Trung tâm Thánh Mẫu Trà Kiệu. Giáo phận phân biệt đền hành hương ở đồi với nhà thờ giáo xứ dưới đồng.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/6366523385",
+      "https://giaophandanang.org/mo-cua-nam-thanh-va-hanh-huong-trung-tam-thanh-mau-tra-kieu/",
+      "https://giaophandanang.org/giao-phan-da-nang-be-mac-nam-thanh-duc-me-tra-kieu/",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#trung-tam-thanh-mau-tra-kieu"
+    ]
+  },
+  "danang-5627ce24c027507c8762f378d67adbbd": {
+    "latitude": 15.8775398,
+    "longitude": 108.3313801,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí Quan Công Miếu trên OpenStreetMap khớp tên Chùa Ông và địa chỉ 24 Trần Phú của Trung tâm Bảo tồn Di sản. Quy định xe của khu phố áp dụng theo khung giờ.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/631064893",
+      "https://hoianheritage.danang.gov.vn/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/le-via-quan-cong-o-hoi-an-1153.html",
+      "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+    ]
+  },
+  "danang-eea1636947d055469723ee17c3378fbd": {
+    "latitude": 15.877412,
+    "longitude": 108.3306003,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "entrance",
+    "reason": "Lối vào Hội quán Phước Kiến trên đường Trần Phú theo OpenStreetMap. Khuôn viên di tích khớp tên Phúc Kiến và địa chỉ số 46 trong hồ sơ bảo tồn.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/11259291337",
+      "https://www.openstreetmap.org/way/320722329",
+      "https://hoianheritage.net/uploads/download/hq-03-hoi-quan-phuoc-kien.pdf#page=1",
+      "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+    ]
+  },
+  "danang-6c7ea536859850ba882500f9322c0149": {
+    "latitude": 15.8773783,
+    "longitude": 108.3265605,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí Hội quán Quảng Triệu trên OpenStreetMap khớp Hội quán Quảng Đông tại 176 Trần Phú, gần Chùa Cầu. Quy định xe của khu phố áp dụng theo khung giờ.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/565300448",
+      "https://mapcarta.com/35927352",
+      "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+    ]
+  },
+  "danang-6232dea9ccf65eefa17c5ee8465dc6fe": {
+    "latitude": 15.8884457,
+    "longitude": 108.3200549,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Khuôn viên Hội An Silk Village trên OpenStreetMap khớp điểm trình diễn nghề lụa tại 28 Nguyễn Tất Thành trong nguồn du lịch.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/565330550",
+      "https://dltm.vnptit3.vn/en/langluahoian",
+      "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+    ]
+  },
+  "danang-8d71bab0c2e15aa285331402ddea8d0c": {
+    "latitude": 15.879327,
+    "longitude": 108.321806,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim đưa đúng tên Văn Thánh miếu Cẩm Phô và số 32 Hùng Vương, khớp địa chỉ hồ sơ Trung tâm Bảo tồn Di sản Hội An.",
+    "evidence": [
+      "https://www.google.com/maps?cid=7389581167867264993",
+      "https://hoianheritage.danang.gov.vn/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/van-thanh-mieu-bieu-tuong-truyen-thong-hieu-hoc-cua-lang-cam-pho-1343.html",
+      "https://hoianheritage.net/uploads/download/ly-lich-di-tich-van-thanh-mieu-cam-pho.pdf#page=1",
+      "https://mytour.danang.vn/hoi-an-di-san-song-tu-kien-truc-tin-nguong-tam-linh-den-lang-que-va-am-thuc-rieng"
+    ]
+  }
+}

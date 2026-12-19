@@ -1,0 +1,222 @@
+\chapter{Fundamentals and Working Mechanisms of CP-SAT}
+\label{chap:cpsat-fundamentals}
+
+\section{Introduction to CP-SAT}
+
+A traveler can check whether a proposed tour fits into an afternoon by
+adding travel, waiting and visit times. Establishing that every more
+rewarding tour would violate at least one constraint is a harder task. An
+optimization solver must find a good candidate and establish how much
+room remains for improvement.
+
+CP-SAT is the discrete optimization solver in Google OR-Tools. It combines
+constraint programming (CP) with Boolean satisfiability (SAT). Constraint
+propagators narrow the possible values of integer variables. The SAT engine
+uses explanations for these deductions to recognize incompatible choices.
+A linear programming (LP) relaxation can also bound the objective. These
+mechanisms can interact repeatedly during a search~\cite{perron2023,ortools}.
+
+In the Python interface, \texttt{CpModel} stores variables, constraints and the objective. A separate \texttt{CpSolver} receives search parameters and solves this model. This separation lets the experiment keep the mathematical problem fixed when it changes the information supplied at the start of search.
+
+\section{Decision Variables and Constraint Propagation}
+
+Consider a knapsack with capacity eight. Items $A$, $B$ and $C$ weigh
+two, four and six units and have values six, ten and twelve, respectively.
+Each item is available once. A Boolean decision variable equals one if
+the corresponding item is packed. With $W$ denoting weight and $V$ denoting
+value, the model is
+\begin{equation}
+\label{eq:cp-knapsack}
+\begin{aligned}
+  \text{maximize}\quad & V = 6a + 10b + 12c \\
+  \text{subject to}\quad & W = 2a + 4b + 6c \leq 8, \\
+  & a,b,c \in \{0,1\}.
+\end{aligned}
+\end{equation}
+
+Suppose a branch selects $C$. Substituting $c=1$ leaves
+$2a+4b\leq 2$. Even the smallest possible contribution from $A$ leaves
+too little space for $B$, so the domain of $b$ shrinks to $\{0\}$.
+Both values of $a$ remain possible. This is \emph{propagation}. A single
+decision has settled a second variable while leaving a genuine choice
+for the search.
+
+In an itinerary, selecting a road segment similarly fixes the next
+arrival time once the departure time is known. A late arrival can rule
+out a performance and trigger further deductions about the route.
+
+\clearpage
+\section{Conflict Analysis and Clause Learning}
+
+A \emph{literal} expresses a Boolean variable or its negation. A
+\emph{clause} requires at least one of its literals to be true. For the
+knapsack, consider the joint requirement that the solution contain both
+$B$ and $C$. Their combined weight is ten, already two units over
+capacity. The value assigned to $a$ plays no part in the contradiction.
+Every feasible packing therefore satisfies
+\begin{equation}
+\label{eq:cp-cover}
+  \neg b \lor \neg c
+  \qquad\Longleftrightarrow\qquad b+c\leq 1.
+\end{equation}
+
+Conflict-driven clause learning (CDCL) uses the recorded reasons for
+deductions to trace a contradiction back to a set of incompatible
+conditions. The solver can retain a clause excluding that combination
+and backtrack to a decision level where the clause forces a new
+assignment~\cite{satcdcl}. For example, if $b=1$ remains in force,
+Equation~\eqref{eq:cp-cover} requires $c=0$ regardless of any intervening
+choice about $A$.
+
+This derivation explains a valid clause by hand. The capacity constraint
+itself can propagate $c=0$ as soon as $B$ is selected. A solver run
+could therefore avoid the conflicting assignment entirely.
+
+A solver records deductions together with the literals that justify them. When a conflict is found, resolving its reasons can eliminate decisions that played no role. The remaining clause can force a new assignment several levels earlier in the search tree. This ability to skip irrelevant levels is called \emph{backjumping}.
+
+\section{Presolve and Probing}
+
+Presolve simplifies a model before the main search. Dividing the weight
+constraint by two gives $a+2b+3c\leq4$ with exactly the same feasible
+packings. Other reductions can fix variables, remove redundant constraints
+or exploit the objective to preserve an optimal solution. The solver
+maps the result back to the original variables~\cite{perron2023,parameters}.
+
+\emph{Probing} temporarily assumes a value and propagates its consequences.
+Suppose a packing worth 16 is already available. Since values are integral,
+a search for an improvement can impose $V\geq17$. Probing $b=1$ excludes
+$C$, leaving at most $6+10=16$. This contradicts the improvement requirement,
+so the search can fix $b=0$ while that requirement holds.
+
+The scope of this deduction matters. The pair $A,B$ remains a feasible
+packing in the original problem. Only the additional value threshold
+justifies excluding $B$ altogether. The capacity constraint alone
+explains why $B$ and $C$ cannot be packed together.
+
+\clearpage
+\section{Linear Relaxation and Objective Bounds}
+
+Relaxing each binary domain to the interval $[0,1]$ permits fractional
+items. Every integer packing remains available, so the maximum of this
+larger problem is an upper bound on the integer optimum. The value per
+unit of weight is $3$ for $A$, $2.5$ for $B$ and $2$ for $C$. Taking
+$A$ and $B$ leaves two units of capacity, enough for one third of $C$.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1.18cm,y=1cm,font=\small\sffamily,
+  segment/.style={draw=white,line width=0.9pt},
+  labeltext/.style={font=\small\sffamily\bfseries,text=Ink}]
+  \foreach \y/\name/\score in {1.10/Integer/18,0/Relaxed/20}{
+    \node[anchor=east,labeltext] at (-0.15,\y+0.34) {\name};
+    \path[segment,fill=Teal!22] (0,\y) rectangle (2,\y+0.68)
+      node[midway,labeltext] {$A$};
+    \node[anchor=west,labeltext] at (8.12,\y+0.34) {$V=\score$};
+  }
+  \path[segment,fill=Rust!20] (2,1.10) rectangle (8,1.78)
+    node[midway,labeltext] {$C$};
+  \path[segment,fill=Ink!13] (2,0) rectangle (6,0.68)
+    node[midway,labeltext] {$B$};
+  \path[segment,fill=Rust!20] (6,0) rectangle (8,0.68)
+    node[midway,labeltext] {$C/3$};
+  \draw[Muted,thin] (0,-0.13) -- (8,-0.13);
+  \foreach \tick in {0,2,4,6,8}{
+    \draw[Muted,thin] (\tick,-0.13) -- (\tick,-0.21)
+      node[below,text=Muted,font=\footnotesize\sffamily] {\tick};
+  }
+  \node[font=\footnotesize\sffamily,text=Muted] at (4,-0.87) {Weight units};
+\end{tikzpicture}
+\caption{Both packings fill the knapsack. Fractional use of item $C$
+raises the relaxed objective by two points.}
+\label{fig:cp-knapsack}
+\end{figure}
+
+The fractional solution has value $6+10+12/3=20$. To show that this is
+the LP optimum, rewrite the objective using the weight expression in
+Equation~\eqref{eq:cp-knapsack}. The capacity and the individual upper
+bounds on $a$ and $b$ give
+\[
+  V=2W+2a+2b\leq 2(8)+2(1)+2(1)=20.
+\]
+The fractional solution attains that bound. Packing $A$ and $C$ supplies
+an integer solution worth 18. At this stage the two calculations place
+the integer optimum $V^\star$ in the interval $[18,20]$.
+
+\textbf{Closing the gap.}
+The fractional packing violates $b+c\leq1$ because $1+1/3>1$.
+Adding this valid inequality to the relaxation removes that packing
+while retaining every integer solution. The resulting upper bound proves
+optimality because
+\[
+  V=6a+10b+12c \leq 6a+12(b+c) \leq 6+12=18.
+\]
+The integer packing in Figure~\ref{fig:cp-knapsack} reaches the new
+upper bound. No other packing can improve on it.
+
+This example illustrates a \emph{cut}. The same incompatibility that
+propagates a Boolean decision also strengthens a continuous relaxation.
+A tighter bound can eliminate a branch whenever the best possible value
+in that branch falls at or below the best known feasible value. In
+CP-SAT, the linearization settings influence which constraints enter the
+relaxation. Solving a larger LP also consumes search time, so the benefit
+depends on the instance~\cite{perron2023,parameters}.
+
+\clearpage
+\section{Search Strategies and Solution Improvement}
+
+When propagation leaves several choices open, a solver can branch on a
+Boolean decision or an integer bound. A restart lets the search revisit
+earlier choices while retaining useful learned clauses. With multiple
+workers, CP-SAT can run a portfolio of strategies that exchange solutions
+and bounds~\cite{perron2023,parameters}.
+
+The best feasible solution found so far is the \emph{incumbent}. Large
+neighborhood search fixes part of an incumbent and reoptimizes the
+remaining decisions. In the knapsack, keeping $A$ and reopening the
+choices for $B$ and $C$ allows an improvement from 16 to 18. In a tour,
+reconsidering a group of visits may free enough time to reach a more
+valuable attraction. Solving one such neighborhood certifies only the
+best value under its fixed decisions.
+
+An application can also supply a \emph{solution hint}. The planner uses
+a greedy itinerary to suggest assignments to CP-SAT. The solver remains
+free to change the suggested visits and arcs. The time to find a useful
+tour and the time to certify its quality can therefore differ
+substantially~\cite{cpsatproto}.
+
+\section{Solver Status and Optimality}
+
+For maximization, let $L$ be the incumbent value and $U$ the best known
+global upper bound. The project measures progress toward a proof using
+the relative gap
+\[
+   L \leq V^\star \leq U,
+   \qquad
+   \text{relative gap}=\frac{U-L}{\max(1,|L|)}.
+\]
+For $L=18$ and $U=20$ this gap is approximately $11.1\%$, even though
+the integer packing is already optimal. The gap measures the remaining
+uncertainty in the proof.
+
+\begin{table}[H]
+\centering
+\caption[CP-SAT response statuses under the selected tolerances]{Interpretation of CP-SAT responses for this integer optimization
+model under the project's stopping tolerances~\cite{ortools,cpsatproto,parameters}.}
+\label{tab:cp-status}
+\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Status} & \textbf{What the solver established} \\
+\midrule
+\texttt{OPTIMAL} & A feasible solution attains the certified optimum. \\
+\texttt{FEASIBLE} & A solution is available and its optimality remains open. \\
+\texttt{UNKNOWN} & Search ended without a solution or an infeasibility proof. \\
+\texttt{INFEASIBLE} & No assignment satisfies all model constraints. \\
+\texttt{MODEL\_INVALID} & The submitted model failed validation. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The planner permits an empty tour. Every nonempty feasible tour scores
+above zero, so an optimal empty tour rules out a visit. An empty
+incumbent without a proof leaves that question open.

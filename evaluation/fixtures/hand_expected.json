@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "method": "hand_calculation",
+  "cases": [
+    {
+      "id": "H01",
+      "utility": 5,
+      "travel_minutes": 30,
+      "objective": 875,
+      "route": [
+        "A",
+        "B"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "A 08:10–08:40, B 08:50–09:20, về hotel 09:30. Chi phí 60000+40000=100000; T=10+10+10=30; thỏa cửa sổ và hạn 11:00.",
+        "Ba điểm tốn 140000 nên không khả thi. Trong các tập tối đa hai điểm, A+B có U=5 cao nhất; A+C có U=4, B+C có U=3; điểm đơn có U≤3. Hai thứ tự của A+B đều có T=30 nên cùng tối ưu.",
+        "Khoảng chuyến đi 180 phút, trọng số 181; Z=181×5−30=875."
+      ]
+    },
+    {
+      "id": "H02",
+      "utility": 3,
+      "travel_minutes": 20,
+      "objective": 523,
+      "route": [
+        "A"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "A đơn: đến 08:10, tham quan đến 08:40, về 08:50; chi phí 60000≤99999 và T=20.",
+        "A+B và A+C tốn 100000>99999; ba điểm tốn 140000. U lớn nhất còn lại bằng 3 ở A đơn hoặc B+C. B+C có T=30, lớn hơn T=20 của A; B đơn, C đơn và rỗng có U thấp hơn.",
+        "Trọng số 181; A cho Z=181×3−20=523, B+C cho Z=181×3−30=513. A tối ưu."
+      ]
+    },
+    {
+      "id": "H03",
+      "utility": 0,
+      "travel_minutes": 0,
+      "objective": 0,
+      "route": [],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "Mỗi vé đều dương (A=60000, B=C=40000) nên ngân sách 0 loại mọi tuyến không rỗng.",
+        "Rỗng ở lại hotel lúc 08:00, chi phí 0, U=0, T=0; thỏa hạn 11:00. Đây là tuyến khả thi duy nhất, Z=181×0−0=0."
+      ]
+    },
+    {
+      "id": "H04",
+      "utility": 5,
+      "travel_minutes": 30,
+      "objective": 425,
+      "route": [
+        "A",
+        "B"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "A 08:10–08:40, B 08:50–09:20, về 09:30 đúng hạn; chi phí 100000 và T=30. Tổng thời gian 30+30+30=90 phút vừa bằng khoảng chuyến đi.",
+        "Ba điểm vượt ngân sách 140000>100000 và cần ít nhất 130 phút. A+B có U=5 cao nhất trong mọi tập tối đa hai điểm; cả hai thứ tự có T=30 và cùng tối ưu.",
+        "Khoảng chuyến đi 90 phút, trọng số 91; Z=91×5−30=425."
+      ]
+    },
+    {
+      "id": "H05",
+      "utility": 3,
+      "travel_minutes": 20,
+      "objective": 250,
+      "route": [
+        "A"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "Mọi tuyến hai điểm cần ít nhất 3×10+2×30=90 phút, vượt 89 phút từ 08:00 đến 09:29. Tuyến nhiều điểm hơn cũng không vừa thời gian.",
+        "A đơn đến 08:10, kết thúc 08:40, về 08:50; chi phí 60000 và T=20. A có U=3 cao nhất trong các tuyến đơn; B=2, C=1, rỗng=0.",
+        "Trọng số 89+1=90; Z=90×3−20=250. Các tuyến đơn đều có T=20 nên A tối ưu."
+      ]
+    },
+    {
+      "id": "H06",
+      "utility": 5,
+      "travel_minutes": 30,
+      "objective": 475,
+      "route": [
+        "B",
+        "A"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "B 08:10–08:40; đến A 08:50, chờ đến 09:00, tham quan 09:00–09:30, về hotel 09:40 đúng hạn. Chi phí 100000; T=30, chờ 10 phút.",
+        "A trước phải chờ đến 09:00, kết thúc 09:30; B 09:40–10:10, về 10:20, vượt hạn 09:40. B,A thực hiện được tập có U=5 cao nhất; ba điểm vượt ngân sách, các tập khác có U≤4. B,A có T=30 nhỏ nhất có thể cho hai điểm.",
+        "Khoảng chuyến đi 100 phút, trọng số 101; Z=101×5−30=475."
+      ]
+    },
+    {
+      "id": "H07",
+      "utility": 3,
+      "travel_minutes": 30,
+      "objective": 513,
+      "route": [
+        "B",
+        "C"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "Đến A sớm nhất 08:10, kết thúc sớm nhất 08:40, muộn hơn giờ đóng cửa 08:39. Ghé điểm khác trước chỉ làm đến A muộn hơn; mọi tuyến chứa A bất khả thi.",
+        "B 08:10–08:40, C 08:50–09:20, về 09:30; chi phí 80000≤100000, T=30. Chỉ còn B,C: cả hai cho U=3, cao hơn B đơn (2), C đơn (1), hoặc rỗng (0); hai thứ tự có T=30 và cùng tối ưu.",
+        "Trọng số 181; Z=181×3−30=513, lớn hơn B đơn (181×2−20=342), C đơn (161), rỗng (0)."
+      ]
+    },
+    {
+      "id": "H08",
+      "utility": 5,
+      "travel_minutes": 30,
+      "objective": 875,
+      "route": [
+        "A",
+        "B"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "A 08:10–08:40, B 08:50–09:20, về 09:30; chi phí 100000; T=30 đúng bằng giới hạn 30 nên khả thi.",
+        "Ba điểm tốn 140000>100000 và có T=40>30. Trong các tập tối đa hai điểm, A+B có U=5 cao nhất; mọi tuyến hai điểm có T=30. B,A cũng tối ưu.",
+        "Khoảng chuyến đi vẫn là 180 phút; trọng số 181, Z=181×5−30=875. Giới hạn di chuyển 30 không đổi trọng số."
+      ]
+    },
+    {
+      "id": "H09",
+      "utility": 3,
+      "travel_minutes": 20,
+      "objective": 523,
+      "route": [
+        "A"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "Mỗi tuyến hai điểm có T=30>29; ba điểm có T=40>29. Chỉ tuyến đơn và rỗng khả thi về di chuyển.",
+        "A đơn đến 08:10, kết thúc 08:40, về 08:50; chi phí 60000≤100000 và T=20≤29. A có U=3 cao nhất trong các điểm đơn, đều có T=20.",
+        "Trọng số vẫn là 181; Z=181×3−20=523, cao hơn B đơn (342), C đơn (161), rỗng (0)."
+      ]
+    },
+    {
+      "id": "H10",
+      "utility": 0,
+      "travel_minutes": 0,
+      "objective": 0,
+      "route": [],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "Một điểm đã cần 10 phút đi và 10 phút về, T=20>0; mọi tuyến không rỗng đều vi phạm giới hạn di chuyển 0.",
+        "Rỗng ở lại hotel lúc 08:00, chi phí 0, U=0, T=0; thỏa mọi ràng buộc. Đây là tuyến khả thi duy nhất, Z=181×0−0=0."
+      ]
+    },
+    {
+      "id": "H11",
+      "utility": 5,
+      "travel_minutes": 30,
+      "objective": 875,
+      "route": [
+        "B",
+        "A"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "hotel→B→A→hotel: B 08:10–08:40, A 08:50–09:20, về 09:30; chi phí 100000, T=10+10+10=30. Chỉ B→hotel đổi thành 80; hotel→B vẫn bằng 10.",
+        "Ba điểm tốn 140000>100000; A+B có U=5 cao nhất. A,B vẫn khả thi: A 08:10–08:40, B 08:50–09:20, về 10:40; nhưng T=10+10+80=100.",
+        "Trọng số 181; B,A cho Z=181×5−30=875; A,B cho Z=181×5−100=805. Các tập khác có U≤4 nên dù T=0 vẫn có Z≤724<875. B,A tối ưu."
+      ]
+    },
+    {
+      "id": "H12",
+      "utility": 3,
+      "travel_minutes": 100,
+      "objective": 443,
+      "route": [
+        "A"
+      ],
+      "reasoning": [
+        "Tiện ích mỗi điểm bằng 1 cộng số sở thích khớp: A=3, B=2, C=1. Z=(số phút của chuyến đi+1)×U−T; T gồm chiều về, không gồm chờ và tham quan. Vì T khả thi không vượt thời lượng chuyến đi, tăng một đơn vị U luôn quan trọng hơn mọi mức giảm T.",
+        "Ngân sách 60000 loại mọi tập hai điểm: B+C tốn 80000; A+B, A+C tốn 100000. Chỉ tuyến đơn hoặc rỗng khả thi về chi phí.",
+        "Mọi cạnh nối A với hotel/B/C theo cả hai chiều bằng 50. A đơn đến 08:50, tham quan đến 09:20, về 10:10; chi phí 60000, T=50+50=100; thỏa cửa sổ và hạn 11:00.",
+        "Trọng số 181; A cho Z=181×3−100=443. B đơn cho 181×2−20=342; C đơn cho 181×1−20=161; rỗng cho 0. Do 443 lớn nhất, A tối ưu."
+      ]
+    }
+  ]
+}

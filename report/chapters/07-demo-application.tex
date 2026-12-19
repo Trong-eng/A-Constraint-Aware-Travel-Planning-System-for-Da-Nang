@@ -1,0 +1,74 @@
+\chapter{Demo Application}
+\label{ch:demo}
+\shorthead{Demo application}
+
+\section{Planning a Morning Trip}
+
+DanangGo lets a traveler plan a round trip and see how a change in
+the return deadline affects the itinerary. Both plans in this
+demonstration use CP-SAT with a greedy hint.
+
+Select \emph{Ga Đà Nẵng} as the starting point, set the date to
+5 December 2026 and choose \emph{Hai giờ buổi sáng} under
+\emph{Chọn kịch bản mẫu}. This preset allows 45 minutes per visit,
+30 minutes of driving in total and VND~100,000 for admission.
+Select \emph{Lập lịch trình} to plan the trip from 08:00 to 10:00.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{.305\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{figures/screenshots/request.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.66\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{figures/screenshots/itinerary.png}
+
+\smallskip
+\raggedright
+\textbf{Reading the map.} The red flag marks the station.
+The numbered pins match the stops in the timeline.
+Select a stop to locate it on the map. The dashed lines show
+the order of visits. Driving times come from the road network.
+Expand \emph{Xác suất mưa} under a stop to check the hourly forecast.
+\end{minipage}
+\caption{The two-hour trip request (left) and the resulting itinerary
+with its route map (right).}
+\label{fig:demo-itinerary}
+\end{figure}
+
+The traveler visits Chợ Cồn from 08:02 to 08:47 and reaches
+Hội Thánh Truyền Giáo Cao Đài Đà Nẵng at 08:49.
+After an 11-minute wait, the second visit runs from 09:00 to 09:45.
+The traveler returns to the station at 09:47, 13 minutes before the deadline.
+
+\clearpage
+\section{Changing the Return Deadline}
+
+Select \emph{Chỉnh sửa chuyến đi} and change only \emph{Hạn quay về}
+from 10:00 to 09:30. Select \emph{Lập lại lịch trình}, then
+\emph{So sánh với lịch trước} to view the two plans side by side.
+DanangGo computes a new itinerary from the same starting point.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.735\linewidth]{figures/screenshots/comparison.png}
+\caption{The original plan and the revised plan with an earlier return deadline.}
+\label{fig:demo-comparison}
+\end{figure}
+
+In Figure~\ref{fig:demo-comparison}, \emph{Lần trước} shows the original
+plan and \emph{Lần này} shows the new one. Blue cells highlight changes.
+The date, budget, driving limit and visit duration remain the same.
+Both runs used the same archived Open-Meteo forecast, and rain
+excluded no attractions.
+
+\textbf{Why the second stop disappears.} The revised trip lasts
+90 minutes. Two 45-minute visits would use all 90 minutes, leaving
+no time to drive. The revised route visits only Chợ Cồn and returns
+at 08:49. Driving time falls from six minutes to four, and admission
+remains free.
+
+\textbf{Checking the result.} Open the \emph{CP-SAT} panel to inspect
+the solver status and constraint checks. For both requests, the solver
+proved optimality and the validator reported zero violations.

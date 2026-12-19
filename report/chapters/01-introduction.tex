@@ -1,0 +1,44 @@
+\chapter{Introduction}
+\label{ch:intro}
+\section{Motivation}
+A traveler deciding whether to cross Đà Nẵng for a museum visit needs to know more than its opening hours. A performance may begin before the traveler can get back across town. Two attractions may share an admission ticket. An apparently convenient final stop may leave too little time to reach the railway station. The value and feasibility of a visit depend on what comes before and after it.
+
+Trip planning therefore involves two linked decisions. The traveler must select a subset of attractions and find an order that makes the subset possible. A ranking by personal interest helps with selection, but it says little about waiting for a venue to reopen or reaching the last admission of the day. Work on personalized itineraries also highlights the importance of travel preferences and pace~\cite{erbil}. The planner in this project makes its own preference rule explicit so that its recommendations can be checked.
+
+Đà Nẵng offers a useful setting for studying these decisions. Its museums, beaches, places of worship and scheduled performances have different access rules. Road travel between two sites can take longer in one direction. A single day can include both places with flexible admission and an event that starts at a fixed minute.
+
+\section{Problem Statement}
+Consider a visitor who leaves Đà Nẵng Railway Station at 08:00 and needs to return by 17:00. The visitor has VND~200,000 for admission, prefers history, culture and art, and wants to spend 45 minutes at each ordinary attraction. A proposed itinerary must account for every minute between departure and return, including driving and waiting.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\draw[Muted!55,thick] (.35,0)--(14.9,0);
+\foreach \x/\time in {.35/08:00,5.2/11:00,10.05/14:00,14.9/17:00}{
+\draw[Muted] (\x,-.09)--(\x,.09);\node[below=3pt,Muted] at (\x,0) {\time};}
+\draw[Teal,line width=1.3pt,{Stealth[length=2.1mm]}-{Stealth[length=2.1mm]}] (.35,.55)--(14.9,.55);
+\node[fill=white,text=Teal,font=\small\sffamily\bfseries] at (7.625,.55) {540 minutes for visits, driving and waiting};
+\end{tikzpicture}
+\caption{The return deadline limits all activities, including the trip back to the station.}
+\label{fig:horizon}
+\end{figure}
+
+\clearpage
+A solution specifies a sequence of distinct attractions, the arrival, start and finish of every visit, and the return time. The traveler can check the departure and return points, verify the ticket charges and see where waiting is necessary. The solver also reports whether it has proved that the itinerary achieves the best attainable score.
+
+Among feasible routes, the planner first maximizes a reward for visits and interest matches. When routes earn the same reward, it favors the one with less driving. A time limit creates a second practical concern. A model may describe an excellent itinerary yet fail to return even one visit before the traveler needs an answer. This motivates testing how an initial schedule affects the search.
+
+\section{Scope and Contributions}
+The project considers one traveler, one calendar day and a common departure and return point. The budget covers admissions. A saved car travel matrix represents movement between attractions. The web application can account for a forecast available when the request is submitted.
+
+\lead{1\quad A destination dataset for Đà Nẵng}
+The project reconciles public tourism records and links individual attractions to coordinates, dated hours, prices and a directed matrix of driving times. For the reference date, 100 attractions have a round trip by car from the railway station.
+
+\lead{2\quad A constraint-based travel planning model}
+An integer CP-SAT model chooses a closed route and schedules its visits. It accounts for split opening periods, fixed starts and group tickets. A separate validator reconstructs the timing and spending of the returned itinerary.
+
+\lead{3\quad A benchmark and an initialization method}
+The project constructs 300 reproducible requests and tests whether a feasible schedule from greedy insertion helps CP-SAT. Comparing the same cases with and without the hint makes it possible to separate the ability to return an itinerary from its score and its optimality certificate.
+
+\section{Report Organization}
+Chapter~2 explains CP-SAT. Chapters~3 and~4 connect the input data to the mathematical model and the insertion algorithm. Chapter~5 defines the experimental design and metrics. Chapter~6 compares the two configurations. Chapter~7 describes the application, and Chapter~8 identifies the conclusions and the remaining work.
