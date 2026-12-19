@@ -1,4 +1,6 @@
-# DanangGo · Lập lịch du lịch Đà Nẵng trong một ngày
+# A Constraint-Aware Travel Planning System for Da Nang
+
+**DanangGo · Lập lịch du lịch Đà Nẵng trong một ngày**
 
 Bạn có hai giờ trước chuyến tàu, muốn ghé vài nơi gần ga và về đúng giờ? **DanangGo** chọn địa điểm và sắp thứ tự ghé theo thời gian, ngân sách vé, sở thích và dự báo mưa. Bạn nhận được lịch từng chặng, gồm giờ đến, thời gian chờ, giờ tham quan, tiền vé và giờ quay về điểm xuất phát.
 
@@ -9,8 +11,8 @@ Bạn có hai giờ trước chuyến tàu, muốn ghé vài nơi gần ga và v
 Chuẩn bị **Git**, **Python 3.12** (lệnh `python3` có mô-đun `venv`) và **Node.js 22.13 trở lên** kèm npm. Dùng Terminal trên macOS, Linux hoặc WSL trên Windows. Cần Internet để tải thư viện lần đầu và lấy dự báo thời tiết khi lập lịch.
 
 ```sh
-git clone https://github.com/Trong-eng/Constraint_Aware_and_Adaptive_Travel_Planning_Agent_for_Da_Nang-.git dananggo
-cd dananggo
+git clone https://github.com/Trong-eng/A-Constraint-Aware-Travel-Planning-System-for-Da-Nang.git "A Constraint-Aware Travel Planning System for Da Nang"
+cd "A Constraint-Aware Travel Planning System for Da Nang"
 ./demo.sh
 ```
 
