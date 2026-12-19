@@ -1,0 +1,3562 @@
+{
+  "cases": [
+    {
+      "group": "small",
+      "id": "B5-small-001",
+      "n": 5,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 5
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-002",
+      "n": 5,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 2,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-003",
+      "n": 5,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 4,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-004",
+      "n": 5,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 5
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-005",
+      "n": 5,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 3,
+        "2": 2
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-006",
+      "n": 5,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 4,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-007",
+      "n": 5,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 5
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-008",
+      "n": 5,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 3,
+        "2": 2
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-009",
+      "n": 5,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 4,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-010",
+      "n": 5,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 5
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-011",
+      "n": 5,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 1,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-012",
+      "n": 5,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 4,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-013",
+      "n": 5,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 5
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-014",
+      "n": 5,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 1,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-015",
+      "n": 5,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 4,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-016",
+      "n": 5,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 5
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-017",
+      "n": 5,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 2,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-018",
+      "n": 6,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 5,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-019",
+      "n": 6,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 6
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-020",
+      "n": 6,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 2,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-021",
+      "n": 6,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 5,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-022",
+      "n": 6,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 6
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-023",
+      "n": 6,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 3,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-024",
+      "n": 6,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 5,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-025",
+      "n": 6,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 6
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-026",
+      "n": 6,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 2,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-027",
+      "n": 6,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 5,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-028",
+      "n": 6,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 6
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-029",
+      "n": 6,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 2,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-030",
+      "n": 6,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 5,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-031",
+      "n": 6,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 6
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-032",
+      "n": 6,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 2,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-033",
+      "n": 6,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 5,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-034",
+      "n": 6,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 6
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-035",
+      "n": 7,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 4,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-036",
+      "n": 7,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 6,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-037",
+      "n": 7,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 7
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-038",
+      "n": 7,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 4,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-039",
+      "n": 7,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 6,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-040",
+      "n": 7,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 7
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-041",
+      "n": 7,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 4,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-042",
+      "n": 7,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 6,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-043",
+      "n": 7,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 7
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-044",
+      "n": 7,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 2,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-045",
+      "n": 7,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 6,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-046",
+      "n": 7,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 7
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-047",
+      "n": 7,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 2,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-048",
+      "n": 7,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 6,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-049",
+      "n": 7,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 7
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-050",
+      "n": 7,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 2,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-051",
+      "n": 8,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 7,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-052",
+      "n": 8,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 8
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-053",
+      "n": 8,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 5,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-054",
+      "n": 8,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 7,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-055",
+      "n": 8,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 8
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-056",
+      "n": 8,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 3,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-057",
+      "n": 8,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 7,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-058",
+      "n": 8,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 8
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-059",
+      "n": 8,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 5,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-060",
+      "n": 8,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 7,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-061",
+      "n": 8,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 8
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-062",
+      "n": 8,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 5,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-063",
+      "n": 8,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 7,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-064",
+      "n": 8,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 8
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-065",
+      "n": 8,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 3,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-066",
+      "n": 8,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 7,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-067",
+      "n": 8,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 8
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-068",
+      "n": 9,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 4,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-069",
+      "n": 9,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 8,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-070",
+      "n": 9,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 9
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-071",
+      "n": 9,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 6,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-072",
+      "n": 9,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 8,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-073",
+      "n": 9,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 9
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-074",
+      "n": 9,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 6,
+        "2": 3
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-075",
+      "n": 9,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 8,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-076",
+      "n": 9,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 9
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-077",
+      "n": 9,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 3,
+        "2": 6
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-078",
+      "n": 9,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 8,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-079",
+      "n": 9,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 9
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-080",
+      "n": 9,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 3,
+        "2": 6
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-081",
+      "n": 9,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 8,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-082",
+      "n": 9,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 9
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-083",
+      "n": 9,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 2,
+        "2": 7
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-084",
+      "n": 9,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 8,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-085",
+      "n": 10,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 10
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-086",
+      "n": 10,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 5,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-087",
+      "n": 10,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 9,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-088",
+      "n": 10,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 10
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-089",
+      "n": 10,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 6,
+        "2": 4
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-090",
+      "n": 10,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 9,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-091",
+      "n": 10,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 10
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-092",
+      "n": 10,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 3,
+        "2": 7
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-093",
+      "n": 10,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 9,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-094",
+      "n": 10,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 10
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-095",
+      "n": 10,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 5,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-096",
+      "n": 10,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 9,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-097",
+      "n": 10,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 10
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-098",
+      "n": 10,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 5,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-099",
+      "n": 10,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 9,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "small",
+      "id": "B5-small-100",
+      "n": 10,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 10
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-001",
+      "n": 11,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 2,
+        "2": 9
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-002",
+      "n": 11,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 10,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-003",
+      "n": 11,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 11
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-004",
+      "n": 11,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 5,
+        "2": 6
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-005",
+      "n": 11,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 10,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-006",
+      "n": 12,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 12
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-007",
+      "n": 12,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 6,
+        "2": 6
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-008",
+      "n": 12,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 11,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-009",
+      "n": 12,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 12
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-010",
+      "n": 12,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 6,
+        "2": 6
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-011",
+      "n": 13,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 12,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-012",
+      "n": 13,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 13
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-013",
+      "n": 13,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 6,
+        "2": 7
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-014",
+      "n": 13,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 12,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-015",
+      "n": 13,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 13
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-016",
+      "n": 14,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 7,
+        "2": 7
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-017",
+      "n": 14,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 13,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-018",
+      "n": 14,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 14
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-019",
+      "n": 14,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 9,
+        "2": 5
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-020",
+      "n": 14,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 13,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-021",
+      "n": 15,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 15
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-022",
+      "n": 15,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 7,
+        "2": 8
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-023",
+      "n": 15,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 14,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-024",
+      "n": 15,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 15
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-025",
+      "n": 15,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 7,
+        "2": 8
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-026",
+      "n": 16,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 15,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-027",
+      "n": 16,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 16
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-028",
+      "n": 16,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 8,
+        "2": 8
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-029",
+      "n": 16,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 15,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-030",
+      "n": 16,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 16
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-031",
+      "n": 17,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 10,
+        "2": 7
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-032",
+      "n": 17,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 16,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-033",
+      "n": 17,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 17
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-034",
+      "n": 17,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 7,
+        "2": 10
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-035",
+      "n": 17,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 16,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-036",
+      "n": 18,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 18
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-037",
+      "n": 18,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 6,
+        "2": 12
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-038",
+      "n": 18,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 17,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-039",
+      "n": 18,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 18
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-040",
+      "n": 18,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 8,
+        "2": 10
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-041",
+      "n": 19,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 18,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-042",
+      "n": 19,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 19
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-043",
+      "n": 19,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 7,
+        "2": 12
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-044",
+      "n": 19,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 18,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-045",
+      "n": 19,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 19
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-046",
+      "n": 20,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 11,
+        "2": 9
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-047",
+      "n": 20,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 19,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-048",
+      "n": 20,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 20
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-049",
+      "n": 20,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 7,
+        "2": 13
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-050",
+      "n": 20,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 19,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-051",
+      "n": 21,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 21
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-052",
+      "n": 21,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 10,
+        "2": 11
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-053",
+      "n": 21,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 20,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-054",
+      "n": 21,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 21
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-055",
+      "n": 21,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 8,
+        "2": 13
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-056",
+      "n": 22,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 21,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-057",
+      "n": 22,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 22
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-058",
+      "n": 22,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 11,
+        "2": 11
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-059",
+      "n": 22,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 21,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-060",
+      "n": 22,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 22
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-061",
+      "n": 23,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 14,
+        "2": 9
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-062",
+      "n": 23,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 22,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-063",
+      "n": 23,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 23
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-064",
+      "n": 23,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 14,
+        "2": 9
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-065",
+      "n": 23,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 22,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-066",
+      "n": 24,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 24
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-067",
+      "n": 24,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 12,
+        "2": 12
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-068",
+      "n": 24,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 23,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-069",
+      "n": 24,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 24
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-070",
+      "n": 24,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 14,
+        "2": 10
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-071",
+      "n": 25,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 24,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-072",
+      "n": 25,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 25
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-073",
+      "n": 25,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 7,
+        "2": 18
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-074",
+      "n": 25,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 23,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-075",
+      "n": 25,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 25
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-076",
+      "n": 26,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 10,
+        "2": 16
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-077",
+      "n": 26,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 25,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-078",
+      "n": 26,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 26
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-079",
+      "n": 26,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 15,
+        "2": 11
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-080",
+      "n": 26,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 24,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-081",
+      "n": 27,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 27
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-082",
+      "n": 27,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 13,
+        "2": 14
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-083",
+      "n": 27,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 26,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-084",
+      "n": 27,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 27
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-085",
+      "n": 27,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 13,
+        "2": 14
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-086",
+      "n": 28,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 26,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-087",
+      "n": 28,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 28
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-088",
+      "n": 28,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 13,
+        "2": 15
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-089",
+      "n": 28,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 27,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-090",
+      "n": 28,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 28
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-091",
+      "n": 29,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 8,
+        "2": 21
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-092",
+      "n": 29,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 28,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-093",
+      "n": 29,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 29
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-094",
+      "n": 29,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 15,
+        "2": 14
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-095",
+      "n": 29,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 28,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-096",
+      "n": 30,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 30
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-097",
+      "n": 30,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 19,
+        "2": 11
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-098",
+      "n": 30,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 29,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-099",
+      "n": 30,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 30
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "medium",
+      "id": "B5-medium-100",
+      "n": 30,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 14,
+        "2": 16
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-001",
+      "n": 31,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 30,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-002",
+      "n": 31,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 31
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-003",
+      "n": 32,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 16,
+        "2": 16
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-004",
+      "n": 33,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 32,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-005",
+      "n": 33,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 33
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-006",
+      "n": 34,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 19,
+        "2": 15
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-007",
+      "n": 35,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 33,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-008",
+      "n": 35,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 35
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-009",
+      "n": 36,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 21,
+        "2": 15
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-010",
+      "n": 37,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 36,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-011",
+      "n": 38,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 38
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-012",
+      "n": 38,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 16,
+        "2": 22
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-013",
+      "n": 39,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 38,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-014",
+      "n": 40,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 40
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-015",
+      "n": 40,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 22,
+        "2": 18
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-016",
+      "n": 41,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 39,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-017",
+      "n": 42,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 42
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-018",
+      "n": 42,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 22,
+        "2": 20
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-019",
+      "n": 43,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 42,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-020",
+      "n": 44,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 44
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-021",
+      "n": 45,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 15,
+        "2": 30
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-022",
+      "n": 45,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 44,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-023",
+      "n": 46,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 46
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-024",
+      "n": 47,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 29,
+        "2": 18
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-025",
+      "n": 47,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 45,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-026",
+      "n": 48,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 48
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-027",
+      "n": 49,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 22,
+        "2": 27
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-028",
+      "n": 49,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 47,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-029",
+      "n": 50,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 50
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-030",
+      "n": 51,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 22,
+        "2": 29
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-031",
+      "n": 52,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 51,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-032",
+      "n": 52,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 52
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-033",
+      "n": 53,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 27,
+        "2": 26
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-034",
+      "n": 54,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 51,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-035",
+      "n": 54,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 54
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-036",
+      "n": 55,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 26,
+        "2": 29
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-037",
+      "n": 56,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 53,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-038",
+      "n": 56,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 56
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-039",
+      "n": 57,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 29,
+        "2": 28
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-040",
+      "n": 58,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 56,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-041",
+      "n": 59,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 59
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-042",
+      "n": 59,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 28,
+        "2": 31
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-043",
+      "n": 60,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 59,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-044",
+      "n": 61,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 61
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-045",
+      "n": 61,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 27,
+        "2": 34
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-046",
+      "n": 62,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 60,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-047",
+      "n": 63,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 63
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-048",
+      "n": 63,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 28,
+        "2": 35
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-049",
+      "n": 64,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 62,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-050",
+      "n": 65,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 65
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-051",
+      "n": 66,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 27,
+        "2": 39
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-052",
+      "n": 66,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 64,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-053",
+      "n": 67,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 67
+      },
+      "reward_mode": "uniform",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-054",
+      "n": 68,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 33,
+        "2": 35
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-055",
+      "n": 68,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 66,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-056",
+      "n": 69,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 69
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-057",
+      "n": 70,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 35,
+        "2": 35
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-058",
+      "n": 70,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 67,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-059",
+      "n": 71,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 71
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-060",
+      "n": 72,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 35,
+        "2": 37
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-061",
+      "n": 73,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 70,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-062",
+      "n": 73,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 73
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-063",
+      "n": 74,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 36,
+        "2": 38
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-064",
+      "n": 75,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 72,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-065",
+      "n": 75,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 75
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-066",
+      "n": 76,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 40,
+        "2": 36
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-067",
+      "n": 77,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 75,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-068",
+      "n": 77,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 77
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-069",
+      "n": 78,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 36,
+        "2": 42
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-070",
+      "n": 79,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 76,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-071",
+      "n": 80,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 80
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-072",
+      "n": 80,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 39,
+        "2": 41
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-073",
+      "n": 81,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 78,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-074",
+      "n": 82,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 82
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-075",
+      "n": 82,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 40,
+        "2": 42
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-076",
+      "n": 83,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 81,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-077",
+      "n": 84,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 84
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-078",
+      "n": 84,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 39,
+        "2": 45
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-079",
+      "n": 85,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 84,
+        "2": 1
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-080",
+      "n": 86,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 86
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-081",
+      "n": 87,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 42,
+        "2": 45
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-082",
+      "n": 87,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 84,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-083",
+      "n": 88,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 88
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-084",
+      "n": 89,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 44,
+        "2": 45
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-085",
+      "n": 89,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 87,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-086",
+      "n": 90,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 90
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-087",
+      "n": 91,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 44,
+        "2": 47
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-088",
+      "n": 91,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 88,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-089",
+      "n": 92,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 92
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-090",
+      "n": 93,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 46,
+        "2": 47
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-091",
+      "n": 94,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 91,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-092",
+      "n": 94,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 94
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-093",
+      "n": 95,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 45,
+        "2": 50
+      },
+      "reward_mode": "common",
+      "split": "holdout"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-094",
+      "n": 96,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 94,
+        "2": 2
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-095",
+      "n": 96,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 96
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-096",
+      "n": 97,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 47,
+        "2": 50
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-097",
+      "n": 98,
+      "profile": "relaxed",
+      "reward_histogram": {
+        "1": 95,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-098",
+      "n": 98,
+      "profile": "time_windows",
+      "reward_histogram": {
+        "1": 98
+      },
+      "reward_mode": "uniform",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-099",
+      "n": 99,
+      "profile": "budget_travel",
+      "reward_histogram": {
+        "1": 48,
+        "2": 51
+      },
+      "reward_mode": "common",
+      "split": "tuning"
+    },
+    {
+      "group": "large",
+      "id": "B5-large-100",
+      "n": 100,
+      "profile": "combined",
+      "reward_histogram": {
+        "1": 97,
+        "2": 3
+      },
+      "reward_mode": "rare",
+      "split": "tuning"
+    }
+  ],
+  "corpus_sha256": "06fde673ef8aaea0bb13c65b7fd1340c5c4e5ae4464b5d7a7fa35801190783e8",
+  "schema_version": 1,
+  "seed": 20261205,
+  "smoke_case_ids": [
+    "B5-small-053",
+    "B5-small-050",
+    "B5-small-051",
+    "B5-small-056",
+    "B5-medium-049",
+    "B5-medium-050",
+    "B5-medium-055",
+    "B5-medium-056",
+    "B5-large-049",
+    "B5-large-054",
+    "B5-large-055",
+    "B5-large-056"
+  ],
+  "source": {
+    "catalog_sha256": "8bc4b49c9c4d0c0abafbf06c0a40e6f731d8d45ee287fe8482752734dbc99ddf",
+    "matrix_sha256": "0afc8f7987f2f72d39618b2c9cee6a01b72605fa78ca47826bb0cfaa2c62d9b8",
+    "method": "osrm",
+    "origin_id": "origin-ga-da-nang",
+    "places_sha256": "0fec32260bfa16367883225ec46039dbd7193040fa7a04e02ec6d8b4daf4ba31",
+    "routing_graph": {
+      "algorithm": "MLD",
+      "bbox": [
+        106.85,
+        14.7,
+        108.95,
+        16.55
+      ],
+      "clip_strategy": "complete_ways",
+      "extract_sha256": "365b4a81c9a91674bf45967eb2dccec21b31c8cd31de112d92bd0ebc15ca1f68",
+      "extract_size_bytes": 30998069,
+      "osm_attribution": "© OpenStreetMap contributors",
+      "osm_license": "ODbL 1.0",
+      "osm_replication_sequence": 4986,
+      "osm_timestamp": "2026-11-30T21:26:17Z",
+      "osmium_version": "1.18.0",
+      "osrm_image": "ghcr.io/project-osrm/osrm-backend:v26.11.0-debian@sha256:e1929ae2818226284d7ef007329098a30851c11528ab3712bc9c8d68da78278b",
+      "osrm_linux_arm64_image_manifest": "sha256:232af221f1f64a19203d97fec78b0a954bfaa9bb604e49d2162b881d6b7e27c5",
+      "osrm_version": "v26.11.0",
+      "routing_profile_path": "/opt/car.lua",
+      "routing_profile_sha256": "57778a757711e2ebef95d304e03e6ddf1a5693110d13a151914642344d59fa66",
+      "source_date": "2026-11-30",
+      "source_md5": "fc2e834ce631aa09d04398749c3ee0ae",
+      "source_md5_url": "https://download.geofabrik.de/asia/vietnam/vietnam-261130.osm.pbf.md5",
+      "source_name": "Geofabrik Vietnam OpenStreetMap",
+      "source_sha256": "653e990a4bc5315c7507e4350d67c6792b57d1bf6ab7e74d945926f780d385e7",
+      "source_size_bytes": 334817771,
+      "source_url": "https://download.geofabrik.de/asia/vietnam/vietnam-261130.osm.pbf",
+      "vehicle_profile": "car"
+    },
+    "snapshot_id": "b4-8e2fba578efd72824581fe19",
+    "visit_data_sha256": "db144b0a36a5c244f7c35aecaa1949b0a2db34be51bd45f783e7be87e01a7652",
+    "visit_date": "2026-12-05"
+  },
+  "version": "b5-v1"
+}

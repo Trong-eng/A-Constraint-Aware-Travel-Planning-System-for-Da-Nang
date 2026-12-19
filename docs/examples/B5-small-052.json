@@ -1,0 +1,123 @@
+{
+  "case_id": "B5-small-052",
+  "split": "holdout",
+  "group": "small",
+  "n": 8,
+  "config": "baseline",
+  "seed": 0,
+  "time_limit_seconds": 10.0,
+  "status": "OPTIMAL",
+  "trip_status": "ok",
+  "has_solution": true,
+  "nonempty": true,
+  "known_nonempty_feasible": true,
+  "validator_valid": true,
+  "validation_scope": "original_plan",
+  "validation_errors": [],
+  "metadata_errors": [],
+  "U": 3,
+  "T": 43,
+  "Z": 1040,
+  "bound": 1040.0,
+  "gap_absolute": 0.0,
+  "gap_relative": 0.0,
+  "exact_optimal": true,
+  "first_nonempty_seconds": 0.004282166017219424,
+  "first_solution_seconds": 0.004282166017219424,
+  "first_nonempty_total_seconds": 0.005700708017684519,
+  "proof_seconds": 0.004377208009827882,
+  "proof_total_seconds": 0.005795750010292977,
+  "unproven_at_limit": false,
+  "error": null,
+  "metrics": {
+    "init_seconds": 0.00011283301864750683,
+    "preprocess_seconds": 0.0,
+    "build_seconds": 0.0012941249879077077,
+    "hint_seconds": 0.0,
+    "setup_seconds": 1.1583993909880519e-05,
+    "solve_seconds": 0.004377208009827882,
+    "extract_validate_seconds": 0.00011158300912939012,
+    "total_seconds": 0.005907333019422367
+  },
+  "events": [
+    {
+      "kind": "bound",
+      "time_seconds": 0.0037417499988805503,
+      "bound": 1395.0
+    },
+    {
+      "kind": "bound",
+      "time_seconds": 0.004198750015348196,
+      "bound": 1040.0
+    },
+    {
+      "kind": "solution",
+      "time_seconds": 0.004282166017219424,
+      "U": 3,
+      "T": 43,
+      "Z": 1040,
+      "bound": 1040.0
+    },
+    {
+      "kind": "final",
+      "time_seconds": 0.004456624999875203,
+      "U": 3,
+      "T": 43,
+      "Z": 1040,
+      "bound": 1040.0
+    }
+  ],
+  "plan": {
+    "status": "ok",
+    "reason": null,
+    "stops": [
+      {
+        "place_id": "danang-d7c89db820745d6cab170f4bbae77957",
+        "name": "Bảo tàng Đà Nẵng",
+        "arrival": "14:04",
+        "start": "14:04",
+        "end": "15:04",
+        "ticket_vnd": 50000
+      },
+      {
+        "place_id": "danang-2a5f5b29d470510c82bf61e270f9e4ac",
+        "name": "Chùa Quán Thế Âm",
+        "arrival": "15:18",
+        "start": "15:18",
+        "end": "16:18",
+        "ticket_vnd": 0
+      },
+      {
+        "place_id": "danang-01a511b61b2a5a8b8d7fd140ae798746",
+        "name": "Biển Non Nước",
+        "arrival": "16:25",
+        "start": "16:38",
+        "end": "17:38",
+        "ticket_vnd": 0
+      }
+    ],
+    "return_time": "17:56",
+    "total_cost_vnd": 50000,
+    "total_travel_minutes": 43,
+    "solver": {
+      "name": "OR-Tools CP-SAT",
+      "status": "OPTIMAL",
+      "optimal": true,
+      "total_utility": 3,
+      "objective_value": 1040,
+      "utility_weight": 361,
+      "wall_time_seconds": 0.004324000000000001,
+      "best_objective_bound": 1040.0
+    }
+  },
+  "hint": null,
+  "diagnostics": {},
+  "parameters": "random_seed: 0\nmax_time_in_seconds: 10\nlog_search_progress: true\nlinearization_level: 1\nnum_search_workers: 1\nabsolute_gap_limit: 0.0001\nrelative_gap_limit: 0\nlog_to_stdout: false",
+  "solver_statistics": {
+    "wall_time": 0.004324000000000001,
+    "deterministic_time": 0.0007059240999999993,
+    "branches": 62,
+    "conflicts": 0
+  },
+  "trial_id": "068-B5-small-052-baseline-s0"
+}

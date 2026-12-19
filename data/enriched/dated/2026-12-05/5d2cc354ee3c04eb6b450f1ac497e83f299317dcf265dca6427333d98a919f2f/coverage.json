@@ -1,0 +1,19 @@
+{
+  "excluded_places": 20,
+  "exclusion_reason_counts": {
+    "hours_fixed_start": 6,
+    "hours_multiple_windows": 8,
+    "road_no_car_route": 4,
+    "ticket_included_in_another_place": 4
+  },
+  "hours_closed": 0,
+  "hours_known": 104,
+  "hours_one_window": 90,
+  "places": 104,
+  "places_with_any_car_routes": 100,
+  "places_with_round_trip": 100,
+  "solver_eligible": 84,
+  "tags_assigned": 104,
+  "tickets_free": 55,
+  "tickets_known": 104
+}

@@ -1,0 +1,3 @@
+.publish.lock
+.publish-*/
+routing/osrm-cache.sqlite3*

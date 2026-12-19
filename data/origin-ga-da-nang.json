@@ -1,0 +1,15 @@
+{
+  "place_id": "origin-ga-da-nang",
+  "name": "Ga Đà Nẵng",
+  "latitude": 16.071587,
+  "longitude": 108.209315,
+  "status": "verified",
+  "kind": "feature",
+  "checked_at": "2026-12-01",
+  "reason": "Dùng điểm nhà ga phía đường Hải Phòng làm điểm xuất phát và quay về cho ca B4 mẫu. OSRM sẽ ghi vị trí ghim trên đường ô tô.",
+  "evidence": [
+    "https://tools.vietmap.vn/live/ban-do-3d/da-nang/ga-da-nang",
+    "https://visitdanang.travel/en/da-nang-station-transportation-and-tourism-hub-of-the-central-region-5423",
+    "https://www.openstreetmap.org/way/303615117"
+  ]
+}

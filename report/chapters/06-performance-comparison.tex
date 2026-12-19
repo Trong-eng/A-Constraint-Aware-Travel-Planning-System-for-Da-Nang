@@ -1,0 +1,107 @@
+\chapter[Performance Comparison of the Two CP-SAT Configurations]{Performance Comparison of Baseline CP-SAT and CP-SAT with Greedy Hint}
+\label{ch:results}
+\shorthead{Performance comparison}
+\section{Overall Performance Comparison}
+In the paired evaluation~\cite{b5runs}, CP-SAT with a greedy hint returned a valid itinerary on all 300 requests. The baseline returned 240. The gain of 20 percentage points concerned the ability to produce a usable itinerary within the search limit. The count of proven optima increased by one.
+
+\begin{table}[H]
+\centering\small
+\caption[Comparison of the two configurations on the frozen benchmark]{Comparison of the two configurations on the frozen benchmark. Rows marked with an asterisk use the 240 requests with a valid route from both configurations.}
+\label{tab:overall}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+\textbf{Measure}&\textbf{Baseline CP-SAT}&\textbf{CP-SAT with hint}\\
+\midrule
+Feasibility rate &240/300 (80\%)&300/300 (100\%)\\
+Violations / checked routes &0/240&0/300\\
+Median objective $Z$* &2,448&2,468\\
+Median optimality gap* &0\%&0\%\\
+Optimality rate &177/300 (59.00\%)&178/300 (59.33\%)\\
+Median solving time &0.2042 s&0.2055 s\\
+P95 total latency &10.0891 s&10.1577 s\\
+Feasibility by increasing size &100\%, 89\%, 51\%&100\%, 100\%, 100\%\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.97\linewidth]{figures/plots/outcomes.pdf}
+\caption[Search outcomes on 300 requests per configuration]{Search outcomes on 300 requests per configuration. Each segment counts runs, with proven optima separated from other feasible solutions.}
+\label{fig:outcomes}
+\end{figure}
+
+Every baseline \texttt{UNKNOWN} became a validated, nonempty \texttt{FEASIBLE} result in the hinted run. All 60 new routes still had an open proof at termination. The small net change in optimality came from the cases both methods solved. Two gained a proof and one lost it. The zero violation counts refer only to routes the validator could inspect.
+
+\clearpage
+\lead{Comparing like requests}
+The 240 matched pairs contain 192 tuning requests and 48 holdout requests. Their count happens to equal the size of the tuning partition. Membership in the matched set depends on whether both searches succeeded, while the tuning split was fixed before the runs.
+
+On these matched requests the hinted solver obtained a higher score 30 times, the same score 201 times and a lower score nine times. Ten gains came from higher utility and 20 from less driving at equal utility. Two losses reflected lower utility and seven reflected more driving. The median utility was six for both configurations. Median driving time changed from 54 to 52.5 minutes. The scoring rule permits routes with the same value to visit different attractions.
+
+\lead{What the reserved requests show}
+On the 60 holdout requests, coverage rose from 48 to 60 while the number of proofs fell from 36 to 35. Among the 48 matched pairs, six scores improved, 40 tied and two declined. The coverage gain persisted on the reserved requests. The evidence for a higher proof rate is weak even within this corpus.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.975\linewidth]{figures/plots/timing.pdf}
+\caption[Median search time and P95 processing latency]{Median search time and P95 processing latency in seconds. Each panel uses its own scale. All 300 runs enter each summary, including unresolved searches.}
+\label{fig:timing}
+\end{figure}
+
+\lead{What the time limit costs}
+The median cost of constructing, validating and attaching the hint was 3.62 milliseconds. The 95th percentile of total latency rose by 68.6 milliseconds. These statistics describe different parts of the time distribution. The difference between the two P95 values cannot be attributed to initialization alone. The searches may follow different branches, and the two batches ran on different dates.
+
+The median solve time changed by about 1.3 milliseconds. At the slow end, both configurations frequently used the entire ten-second search allowance. The reported timing covers the local planning pipeline. A traveler using the web interface also waits for any required forecast download and interface updates.
+
+\clearpage
+\section{Scalability Analysis}
+The overall coverage difference is concentrated in the larger candidate sets. The baseline missed 11 medium and 49 large requests. Each size stratum contains exactly 100 instances, so a one-point difference in the rates below represents one request.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.88\linewidth]{figures/plots/feasibility.pdf}
+\caption[Feasibility rate by candidate set size]{Feasibility rate by candidate set size. The hinted configuration returned an itinerary in each stratum for every request tested.}
+\label{fig:size-coverage}
+\end{figure}
+
+A feasible starting assignment gives the search a complete set of mutually consistent choices to consider. The largest cases have up to 10,100 directed arc variables. Selecting a route, scheduling the visits and accounting for shared tickets together can leave little time to construct an incumbent from scratch. The observed gains are consistent with the proposed role of the hint. The run records alone do not identify the internal search decisions responsible for each gain.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.88\linewidth]{figures/plots/optimality.pdf}
+\caption[Proven optimality rate by candidate set size]{Proven optimality rate by candidate set size. Every large request received a hinted route, but only eight received an optimality certificate.}
+\label{fig:size-proof}
+\end{figure}
+
+Both configurations proved every small instance optimal. For medium instances, the hinted run returned 11 more schedules while proving one fewer optimum. The large group gained 49 schedules and two proofs. Ruling out better routes remains difficult even when a valid route is available.
+
+\clearpage
+\lead{Search time as the candidate pool grows}
+\begin{figure}[H]
+\centering
+\includegraphics[width=.97\linewidth]{figures/plots/search-by-size.pdf}
+\caption[Individual search times against the number of candidates]{Each dot represents one recorded search. The vertical axis is logarithmic. Dashed vertical lines mark the size strata, and the horizontal line marks the ten-second search budget. Overlapping dots can represent several runs.}
+\label{fig:scaling}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption[Search and processing time by size]{Search and processing time by size, in seconds. Each statistic uses all 100 runs in its size group.}
+\label{tab:scaling}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{\textbf{Median search}}&\multicolumn{2}{c}{\textbf{P95 total latency}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\textbf{Size}&Baseline&With hint&Baseline&With hint\\
+\midrule
+Small&0.0061&0.0056&0.0190&0.0200\\
+Medium&0.2042&0.2055&10.0108&10.0270\\
+Large&10.0024&10.0029&10.1075&10.2254\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The large-group medians lie close to the cutoff. Elapsed time around the solver call can slightly exceed its configured limit. The cluster at ten seconds indicates that the experiment cannot resolve how much additional time the unfinished searches would need.
+
+On the 51 large requests with paired solutions, the median gap decreased from 237.06\% to 226.14\%. These large bounds leave considerable uncertainty about attainable scores even though the overall paired median gap was zero. Together, the three size groups show why a coverage measure and a certificate measure are both necessary. A traveler may receive a checked schedule while the solver still has considerable work left to prove optimality.

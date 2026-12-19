@@ -1,0 +1,502 @@
+{
+  "danang-00b2e584cdc95157a60b2cab8f9a74bd": {
+    "name": "Biển Tam Tiến",
+    "environment": "outdoor",
+    "reason": "Khách đi bộ trên bãi cát và xem thuyền về bờ ở chợ cá Tam Tiến."
+  },
+  "danang-01a511b61b2a5a8b8d7fd140ae798746": {
+    "name": "Biển Non Nước",
+    "environment": "outdoor",
+    "reason": "Lượt ghé là dạo bờ cát công cộng dưới chân Ngũ Hành Sơn."
+  },
+  "danang-04d6cad7ebdb5ce3b46ca24ddf6ee1e9": {
+    "name": "Biển Mỹ An",
+    "environment": "outdoor",
+    "reason": "Khách đi dạo, ngắm biển và đón nắng trên bãi cát Mỹ An."
+  },
+  "danang-0f04b90d5c2e57db9e7c8813b9228578": {
+    "name": "Chợ đêm Helio",
+    "environment": "outdoor",
+    "reason": "Khách đi giữa các quầy và sân chợ đêm B.Fair ngoài trời."
+  },
+  "danang-0f27469eb9bf519f820e34ccbb1d98c1": {
+    "name": "Cầu Trần Thị Lý",
+    "environment": "outdoor",
+    "reason": "Khách ngắm cầu từ bờ sông hoặc đi trên lối đi bộ của cầu."
+  },
+  "danang-0f6dc62469e35066a59e7fcac3862aae": {
+    "name": "Danh thắng Ngũ Hành Sơn",
+    "environment": "mixed",
+    "reason": "Tuyến tham quan nối các bậc đá và điểm ngắm cảnh ngoài trời với chùa, hang động."
+  },
+  "danang-12d78f6ce23a574fbf105dc669ce506d": {
+    "name": "Công viên Đất nung Thanh Hà",
+    "environment": "mixed",
+    "reason": "Khách xem mô hình đất nung ngoài sân và các bộ sưu tập trong nhà."
+  },
+  "danang-15fd10cdabc755119b8dc4c94d2aa77a": {
+    "name": "Cầu Rồng",
+    "environment": "outdoor",
+    "reason": "Khách đi trên cầu hoặc đứng bên bờ sông Hàn để xem cầu Rồng."
+  },
+  "danang-1677c997f63d59cdbca397f655f1304e": {
+    "name": "Quần thể Tượng đài Mẹ Việt Nam Anh hùng",
+    "environment": "mixed",
+    "reason": "Quần thể có tượng đài ngoài trời và phòng trưng bày bên trong."
+  },
+  "danang-175362ba357f547da789b4ac0d5ff999": {
+    "name": "Địa đạo Kỳ Anh",
+    "environment": "mixed",
+    "reason": "Khách khám phá hầm ngầm và các dấu tích trên mặt đất ở làng Thạch Tân."
+  },
+  "danang-180efdaa706b5db991c18838c52b790b": {
+    "name": "Hòn Kẽm Đá Dừng",
+    "environment": "outdoor",
+    "reason": "Khách đứng bên sông Thu Bồn ngắm hai vách núi và dòng nước."
+  },
+  "danang-1874a829dc625434b1161702cc98e55a": {
+    "name": "Làng bích họa Tam Thanh",
+    "environment": "outdoor",
+    "reason": "Tranh nằm trên tường nhà dọc các con hẻm ngoài trời của làng chài."
+  },
+  "danang-1941bf2dadc75d54b39957aff7c21bd8": {
+    "name": "SKY36",
+    "environment": "mixed",
+    "reason": "SKY36 có phòng khách trong nhà và khu quầy bar trên sân thượng ngoài trời."
+  },
+  "danang-1b038d8a97355353a7002b8abdaa93da": {
+    "name": "Da Nang Dolphinarium – show Vũ Điệu Đại Dương",
+    "environment": "indoor",
+    "reason": "Lượt ghé chỉ tính suất diễn cá heo và hải cẩu tại khán đài có mái vòm."
+  },
+  "danang-1f136f04c71750a6a7d95ea7064d8296": {
+    "name": "Chợ Hàn",
+    "environment": "indoor",
+    "reason": "Các quầy ẩm thực, đặc sản và hàng hóa chính nằm trong nhà chợ."
+  },
+  "danang-24f2a0d1a1ed552eba456fa14ef4cbeb": {
+    "name": "Làng bánh tráng Túy Loan",
+    "environment": "indoor",
+    "reason": "Khách xem tráng bánh và hơ bánh trên lửa than tại lò của hộ làm nghề."
+  },
+  "danang-2a5f5b29d470510c82bf61e270f9e4ac": {
+    "name": "Chùa Quán Thế Âm",
+    "environment": "mixed",
+    "reason": "Khách đi qua sân chùa, vào chính điện và tham quan động dưới chân núi Kim Sơn."
+  },
+  "danang-2cb9861c4bb75380a45818102627027a": {
+    "name": "Biển Tam Thanh",
+    "environment": "outdoor",
+    "reason": "Lượt ghé diễn ra trên bãi biển và dọc bờ làng chài Tam Thanh."
+  },
+  "danang-2cc6686f855b555b901daa87aa99ecd3": {
+    "name": "Hải Vân Quan",
+    "environment": "mixed",
+    "reason": "Khách đi qua sân và tường thành trên đèo để xem các công trình có mái của cửa ải."
+  },
+  "danang-30ca4959cd605c34847453df00d8cfb6": {
+    "name": "Biển An Bàng",
+    "environment": "outdoor",
+    "reason": "Khách dạo trên bãi cát và ngắm sóng ở An Bàng."
+  },
+  "danang-311a4f3c8ac150d4bc09deb1ce8eaf3f": {
+    "name": "Art in Paradise Danang – Phòng tranh 3D Đà Nẵng",
+    "environment": "indoor",
+    "reason": "Khách chụp ảnh cùng tranh 3D trong các phòng trưng bày của bảo tàng."
+  },
+  "danang-352f827c75e05c66bda5a92f6d1a82bf": {
+    "name": "Bana Rita Farm",
+    "environment": "outdoor",
+    "reason": "Khách dạo vườn, hái chè và câu cá bên suối trong khuôn viên trang trại."
+  },
+  "danang-38b66483bf295300bbab94b69772c917": {
+    "name": "Biển đêm Mỹ An",
+    "environment": "outdoor",
+    "reason": "Khách đi dạo và ghé các quầy dịch vụ trên bãi biển Mỹ An về đêm."
+  },
+  "danang-399a4cc4fecb5005aa5d1f8520326d02": {
+    "name": "Đà Nẵng quyến rũ",
+    "environment": "indoor",
+    "reason": "Khán giả xem ca múa nhạc trong hội trường Nhà Văn hóa Lao động."
+  },
+  "danang-3d6c619a9edb51369196bafbe8093045": {
+    "name": "Bảo tàng Văn hóa Phật giáo",
+    "environment": "indoor",
+    "reason": "Phòng trưng bày cổ vật nằm trên tầng hai chính điện chùa Quán Thế Âm."
+  },
+  "danang-41a7891d24a55fba8dc86413671d6ca2": {
+    "name": "Bãi Bụt Sơn Trà",
+    "environment": "outdoor",
+    "reason": "Lượt ghé tập trung vào bờ biển tự nhiên dưới chân bán đảo Sơn Trà."
+  },
+  "danang-459af97a7b0e5eeaac0cc8d4bf46bf34": {
+    "name": "Thác Grăng",
+    "environment": "outdoor",
+    "reason": "Khách theo đường rừng đến các tầng thác và bãi đá ven suối."
+  },
+  "danang-465959a2b65d574a99c8ecb366aba837": {
+    "name": "Bảo tàng Y khoa Trường Đại học Phan Châu Trinh",
+    "environment": "indoor",
+    "reason": "Khách xem hiện vật và hình ảnh kỹ thuật số trong các phòng của bảo tàng y khoa."
+  },
+  "danang-47f32b71ac925569948411eb7d3dd084": {
+    "name": "Hội Thánh Truyền Giáo Cao Đài Đà Nẵng",
+    "environment": "indoor",
+    "reason": "Trải nghiệm chính là xem kiến trúc và không gian thờ tự bên trong thánh thất."
+  },
+  "danang-4d308c79cd605776abd03219b98a89bc": {
+    "name": "Khu du lịch Hòa Phú Thành",
+    "environment": "outdoor",
+    "reason": "Trượt thác và tắm suối đều diễn ra ngoài trời giữa rừng."
+  },
+  "danang-5627ce24c027507c8762f378d67adbbd": {
+    "name": "Chùa Ông Hội An",
+    "environment": "indoor",
+    "reason": "Khách chủ yếu tham quan các gian thờ và hiện vật trong Quan Công Miếu."
+  },
+  "danang-57055de6bddc505685b2f7accf612349": {
+    "name": "Bảo tàng Hồ Chí Minh – CNQK 5 và Bảo tàng Khu 5",
+    "environment": "mixed",
+    "reason": "Tuyến tham quan gồm nhà trưng bày, khu nhà sàn và ao cá ngoài trời."
+  },
+  "danang-5e876d0cfed75f1b8860a4a4be0e167b": {
+    "name": "Rừng dừa Bảy mẫu",
+    "environment": "outdoor",
+    "reason": "Khách đi thuyền thúng trên các lạch nước giữa rừng dừa Cẩm Thanh."
+  },
+  "danang-5f59d654c3425328a858444260e5c63b": {
+    "name": "Địa điểm Chiến thắng Núi Thành",
+    "environment": "outdoor",
+    "reason": "Hoạt động chính là dâng hương và thăm tượng đài trên đồi."
+  },
+  "danang-6232dea9ccf65eefa17c5ee8465dc6fe": {
+    "name": "Làng lụa Hội An",
+    "environment": "mixed",
+    "reason": "Khách đi qua vườn dâu, tham quan nhà nuôi tằm và khu dệt lụa."
+  },
+  "danang-67f75f698182587582e83ebc783c20c9": {
+    "name": "Phố đi bộ Bạch Đằng",
+    "environment": "outdoor",
+    "reason": "Khách dạo trên phố đi bộ và xem các hoạt động đường phố ven sông Hàn."
+  },
+  "danang-6889be04abb453f9901c4209f05706ca": {
+    "name": "The Heritage Show",
+    "environment": "indoor",
+    "reason": "Khán giả xem chương trình trên sân khấu bên trong Nhà Văn hóa An Hải."
+  },
+  "danang-6c7ea536859850ba882500f9322c0149": {
+    "name": "Hội quán Quảng Đông",
+    "environment": "mixed",
+    "reason": "Khách xem kiến trúc, tiểu cảnh ngoài sân và hiện vật trong các gian thờ."
+  },
+  "danang-6d116051476c5abe86cfb397892caac0": {
+    "name": "Nhà Trưng bày Hoàng Sa",
+    "environment": "indoor",
+    "reason": "Các chuyên đề về Hoàng Sa được giới thiệu trong các phòng trưng bày."
+  },
+  "danang-6e5f29997c7b5b0a913828aa151f1f33": {
+    "name": "Áo Dài Show Đà Nẵng",
+    "environment": "indoor",
+    "reason": "Suất diễn áo dài được tổ chức trong Nhà Văn hóa Ngũ Hành Sơn."
+  },
+  "danang-6efc0414d58e538aa0f151dea9782a70": {
+    "name": "Đảo Ký Ức Hội An",
+    "environment": "mixed",
+    "reason": "Lượt vào công viên gồm các tuyến dạo ngoài trời và các công trình có mái trên đảo."
+  },
+  "danang-70ad9f639845536399cd79c6796b87be": {
+    "name": "Biển Phạm Văn Đồng",
+    "environment": "outdoor",
+    "reason": "Khách đi bộ trên bãi cát bên Công viên Biển Đông."
+  },
+  "danang-7349de6c36565ab88ff0472022ae4729": {
+    "name": "Biển Mỹ Khê",
+    "environment": "outdoor",
+    "reason": "Khách dạo trên bờ cát hoặc tham gia hoạt động dưới nước ở biển Mỹ Khê."
+  },
+  "danang-76000844d8d4547cbd3156c32ee396ae": {
+    "name": "Khu đền Tháp Mỹ Sơn",
+    "environment": "mixed",
+    "reason": "Khách đi bộ giữa các cụm tháp trong thung lũng và xem không gian bên trong tháp."
+  },
+  "danang-78bb035fcba4571e82e8db91c5be95f7": {
+    "name": "Bãi Rạng Sơn Trà",
+    "environment": "outdoor",
+    "reason": "Khách ngắm cảnh từ bờ biển với các bãi đá xen cát ở Sơn Trà."
+  },
+  "danang-7cbe28203c6b52aaac7e6f5bd8ae8e8a": {
+    "name": "Bãi biển Xuân Thiều – Biển Đỏ",
+    "environment": "outdoor",
+    "reason": "Khách đi dạo trên bờ cát Xuân Thiều để ngắm vịnh và bình minh."
+  },
+  "danang-8676d99eb07f566aa4ec2860a18f54b3": {
+    "name": "Làng chiếu Cẩm Nê",
+    "environment": "mixed",
+    "reason": "Lượt thăm làng nghề kết hợp sân phơi lát và nơi đặt khung dệt trong nhà."
+  },
+  "danang-86efb23558d45ac3a9286004081e02d6": {
+    "name": "Cầu quay Sông Hàn",
+    "environment": "outdoor",
+    "reason": "Khách đi trên cầu hoặc đứng bên bờ sông để ngắm nhịp cầu quay."
+  },
+  "danang-8ab9197830b05eefb6110320d41ec99a": {
+    "name": "Sun World Ba Na Hills",
+    "environment": "mixed",
+    "reason": "Tuyến tham quan gồm cáp treo, khu vui chơi trong nhà và các điểm ngoài trời như Cầu Vàng."
+  },
+  "danang-93da185bbbc451e6988f6bf091487314": {
+    "name": "Cham Spa & Massage",
+    "environment": "indoor",
+    "reason": "Gói tham quan tập trung vào các bồn ngâm và phòng xông hơi của khu spa."
+  },
+  "danang-9805803ce2b95d9e958b419f998232c9": {
+    "name": "Đô thị cổ Hội An",
+    "environment": "mixed",
+    "reason": "Khách đi bộ trên phố, dọc bờ sông và vào các nhà cổ, hội quán."
+  },
+  "danang-9af42024e3f55c24b375cddc68a320f8": {
+    "name": "Làng Mê",
+    "environment": "outdoor",
+    "reason": "Hoạt động chính là dã ngoại trên bãi cỏ ven sông Cu Đê."
+  },
+  "danang-a141640a1ba955d996d3e3f536933786": {
+    "name": "Cầu chữ T trước Bảo tàng Đà Nẵng",
+    "environment": "outdoor",
+    "reason": "Khách đứng trên sàn cảnh quan nhô ra sông Hàn để ngắm cảnh và chụp ảnh."
+  },
+  "danang-a2c2e525901d5fa59e60f2ec3fb94228": {
+    "name": "Khu du lịch sinh thái Suối Hoa",
+    "environment": "outdoor",
+    "reason": "Khách dạo vườn hoa, đến bờ suối và nghỉ ở các bãi cỏ."
+  },
+  "danang-a2ed3bb54569543799cd1f5bb7aa9019": {
+    "name": "Nghệ thuật Bài chòi Trung Bộ Việt Nam",
+    "environment": "outdoor",
+    "reason": "Khách xem và chơi bài chòi tại không gian ngoài trời ở An Hội."
+  },
+  "danang-a32c04e06742561b993fac9c3228683f": {
+    "name": "Khu phố du lịch An Thượng",
+    "environment": "outdoor",
+    "reason": "Lượt ghé là đi bộ trên các tuyến phố công cộng của khu An Thượng."
+  },
+  "danang-a5320b12eff5554fbe6cebb83ecf6b21": {
+    "name": "Trung tâm biểu diễn nghệ thuật Lune Hội An",
+    "environment": "indoor",
+    "reason": "Khán giả xem vở xiếc tre Teh Dar trong nhà hát có mái vòm."
+  },
+  "danang-ad5106382c8954fcb89c27627ea1fd74": {
+    "name": "Bãi Đá Obama – Bãi Đa",
+    "environment": "outdoor",
+    "reason": "Khách đi trên bãi đá ven biển để ngắm cảnh và chụp ảnh."
+  },
+  "danang-af8c83da0bde5fadbb3e18139dc892a9": {
+    "name": "Nghề mộc Kim Bồng",
+    "environment": "mixed",
+    "reason": "Khách đi theo đường làng giữa các xưởng để xem thợ chạm gỗ và đóng thuyền."
+  },
+  "danang-ba321f05c14a54fda852fe8307d10c93": {
+    "name": "Chùa Tam Thai",
+    "environment": "mixed",
+    "reason": "Khách theo lối bậc đá trên núi Thủy Sơn, qua sân chùa rồi vào chính điện."
+  },
+  "danang-bae9236dad235afc9414a22f9670a005": {
+    "name": "Chợ đêm Sơn Trà",
+    "environment": "outdoor",
+    "reason": "Khách đi giữa các dãy quầy hàng trên phố chợ đêm gần Cầu Rồng."
+  },
+  "danang-bb148328f24958938e2859e3e9bd2aa5": {
+    "name": "Nghề gốm Thanh Hà",
+    "environment": "mixed",
+    "reason": "Khách đi giữa các nhà làm gốm, sân phơi và khu bàn xoay có mái."
+  },
+  "danang-bb1c5fd8b31d5825a6214190b55ccf4b": {
+    "name": "Nhà lưu niệm Huỳnh Thúc Kháng",
+    "environment": "indoor",
+    "reason": "Trọng tâm lượt ghé là xem kiến trúc gỗ và hiện vật trong nhà lưu niệm."
+  },
+  "danang-be2c51e146045c288fa011ebb4651d14": {
+    "name": "Rạn Nam Ô",
+    "environment": "outdoor",
+    "reason": "Khách ngắm rạn và những bãi đá phủ rêu ở mép biển Nam Ô."
+  },
+  "danang-be9968b7d4f75d5aaf2f05a0f1330feb": {
+    "name": "Nami Beach Club",
+    "environment": "mixed",
+    "reason": "Khu câu lạc bộ kết hợp quầy bar có mái với hồ bơi và ghế tắm nắng ngoài trời."
+  },
+  "danang-bfed764ccfec5c298328d80f18667c7a": {
+    "name": "Công viên APEC",
+    "environment": "outdoor",
+    "reason": "Lượt ghé là dạo công viên, sân tượng và khu mái vòm mở bên sông Hàn."
+  },
+  "danang-bff59cdeea11528e986d85a99cf430bb": {
+    "name": "Vườn nho thung lũng Nam Yên",
+    "environment": "outdoor",
+    "reason": "Khách đi dưới giàn nho trong vườn để chụp ảnh và hái quả theo mùa."
+  },
+  "danang-c030c203a9f752a28bc41771190b5f91": {
+    "name": "Nhà thờ giáo xứ Chính tòa Đà Nẵng",
+    "environment": "mixed",
+    "reason": "Khách ngắm mặt tiền và hang đá ngoài sân, kết hợp tham quan bên trong nhà thờ."
+  },
+  "danang-c04a3dfa4e60552cb505b7210cf9012d": {
+    "name": "Động Âm Phủ",
+    "environment": "mixed",
+    "reason": "Tuyến tham quan kết hợp lòng động với cầu trước cửa động và lối lên điểm ngắm cảnh."
+  },
+  "danang-c271b4cf46f35071a10d4a583fa2fedd": {
+    "name": "Chùa Linh Ứng Non Nước",
+    "environment": "mixed",
+    "reason": "Khách đi trên các bậc đá, qua sân chùa trên núi Thủy Sơn rồi vào chính điện."
+  },
+  "danang-c3d104bed5c05514835af378efec3b7c": {
+    "name": "Nghề làm nước mắm Nam Ô",
+    "environment": "mixed",
+    "reason": "Khách đi trong làng biển và ghé cơ sở chế biến để xem cách ủ nước mắm."
+  },
+  "danang-c56b427992bc53bcbe573b1a4f17393e": {
+    "name": "Phật viện Đồng Dương",
+    "environment": "outdoor",
+    "reason": "Khách quan sát tháp và nền móng của di tích từ khu vực được phép ngoài trời."
+  },
+  "danang-c779a76d50c15e7495e8e2d1dcfda700": {
+    "name": "Bãi biển Hà My",
+    "environment": "outdoor",
+    "reason": "Khách đi trên dải cát và ngắm cảnh hàng dừa ven biển Hà My."
+  },
+  "danang-cbb8c99bdd0a5474bd1895c72859aa98": {
+    "name": "Danh thắng Hồ Phú Ninh",
+    "environment": "outdoor",
+    "reason": "Khách đi dọc bờ hồ và ngắm các đảo trong khu sinh thái."
+  },
+  "danang-ce99f14c239059bf80a05200dd910d70": {
+    "name": "VinWonders Nam Hội An",
+    "environment": "mixed",
+    "reason": "Công viên có khu trò chơi trong nhà, các tuyến đi bộ và hành trình đi thuyền ngoài trời."
+  },
+  "danang-cff3cef65bf351d08285467545676833": {
+    "name": "Yên Retreat",
+    "environment": "outdoor",
+    "reason": "Lượt ghé trong ngày tập trung vào bãi cắm trại và khu dã ngoại ven sông."
+  },
+  "danang-d231aab50cd15927bc449d562373050c": {
+    "name": "Mikazuki Water Park 365",
+    "environment": "indoor",
+    "reason": "Khung giờ trong dữ liệu dành riêng cho khu công viên nước trong nhà có mái che."
+  },
+  "danang-d26db5deaa8a5ea5aaaa6b16c79cc007": {
+    "name": "Biển Cửa Đại",
+    "environment": "outdoor",
+    "reason": "Khách dạo bờ biển Cửa Đại và ngắm thuyền ra khơi."
+  },
+  "danang-d7149416616f516a8b11529d40c20d77": {
+    "name": "Cầu Thuận Phước",
+    "environment": "outdoor",
+    "reason": "Khách ngắm cầu treo từ bờ sông hoặc từ lối đi bộ trên cầu."
+  },
+  "danang-d7c89db820745d6cab170f4bbae77957": {
+    "name": "Bảo tàng Đà Nẵng",
+    "environment": "indoor",
+    "reason": "Khách xem hiện vật, hình ảnh và phim trong các phòng trưng bày ở cơ sở Trần Phú."
+  },
+  "danang-d994fa0c289f5b28aa55796e2639622d": {
+    "name": "Động Huyền Không",
+    "environment": "mixed",
+    "reason": "Khách theo đường núi và các bậc đá ngoài trời vào lòng động có vòm thông thiên."
+  },
+  "danang-da71a919bd70563faefe0485d0a7b1f1": {
+    "name": "Bảo tàng Đồng Đình",
+    "environment": "mixed",
+    "reason": "Khách đi trên đường rừng giữa các nhà trưng bày của bảo tàng ở Sơn Trà."
+  },
+  "danang-da73f621b24d5d36afd4a4272e518a40": {
+    "name": "Nghề trồng rau Trà Quế",
+    "environment": "outdoor",
+    "reason": "Khách đi giữa các luống rau và xem người dân làm vườn trên đồng."
+  },
+  "danang-dc128b5a7cef5a86a87bf1158d1da826": {
+    "name": "Địa điểm Chiến thắng Cấm Dơi",
+    "environment": "outdoor",
+    "reason": "Khách tham quan tượng đài trên đỉnh đồi Cấm Dơi."
+  },
+  "danang-e0aac8aefaa1565d8e8cb24e00aabf1f": {
+    "name": "Leaf Village & Farm",
+    "environment": "outdoor",
+    "reason": "Khách trồng cây, chăm vườn và khám phá khu nông trại ở Hòa Bắc."
+  },
+  "danang-e1b7963506f95d35ab8a9f4bdb9a9b0f": {
+    "name": "Bảo tàng Ký ức điêu khắc đá mỹ nghệ Non Nước",
+    "environment": "indoor",
+    "reason": "Dụng cụ chế tác và sản phẩm đá được giới thiệu trong không gian trưng bày của bảo tàng."
+  },
+  "danang-e3edcbcdc0245ab5894f1d56de328032": {
+    "name": "Bảo tàng Điêu khắc Chăm Đà Nẵng",
+    "environment": "indoor",
+    "reason": "Khách xem các bộ sưu tập điêu khắc Chăm trong các phòng trưng bày."
+  },
+  "danang-e54374a9ce3e5f3b83cc260d91bd8c9a": {
+    "name": "Biển Bình Minh",
+    "environment": "outdoor",
+    "reason": "Khách đi dọc bờ cát để ngắm bình minh và thuyền đánh cá trở về."
+  },
+  "danang-e5a724d34ce357d1a89d45a7c78d9b96": {
+    "name": "Bảo tàng văn hoá Sa Huỳnh",
+    "environment": "indoor",
+    "reason": "Khách xem mộ chum và đồ trang sức trong bảo tàng trên đường Trần Phú ở Hội An."
+  },
+  "danang-e5c83922eca0595fb4a42c7ac4293260": {
+    "name": "Khu du lịch sinh thái Cổng Trời Đông Giang",
+    "environment": "mixed",
+    "reason": "Khách đi qua các tuyến thác, đường rừng và khu giới thiệu văn hóa Cơ Tu có mái."
+  },
+  "danang-e5ed2543610f5145b09bcd3219afcf20": {
+    "name": "Khu du lịch Suối Lương",
+    "environment": "outdoor",
+    "reason": "Lượt ghé tập trung vào đường dạo trong rừng và bờ suối dưới chân đèo Hải Vân."
+  },
+  "danang-e60b2c815f975bb78f09ea8387883ab2": {
+    "name": "Hồ Hòa Trung",
+    "environment": "outdoor",
+    "reason": "Khách ngắm cảnh và chụp ảnh trên bãi cỏ ven hồ Hòa Trung."
+  },
+  "danang-e908e2fdc099515fa5506aeff779dce9": {
+    "name": "Chợ Cồn",
+    "environment": "mixed",
+    "reason": "Trải nghiệm ẩm thực gồm các quầy trong nhà và khu ăn uống ngoài trời ở sân chợ."
+  },
+  "danang-ec1036fe609b5f00b843e241a957f24d": {
+    "name": "Nghề điêu khắc đá mỹ nghệ Non Nước",
+    "environment": "indoor",
+    "reason": "Khung giờ trong dữ liệu dành cho cửa hàng và gian trưng bày sản phẩm đá."
+  },
+  "danang-ed4fd744a1f95ca398cf65630612489c": {
+    "name": "Cầu Tình Yêu và tượng Cá chép hóa rồng",
+    "environment": "outdoor",
+    "reason": "Khách đi dọc bờ đông sông Hàn giữa tượng Cá chép hóa rồng và cầu tàu."
+  },
+  "danang-eea1636947d055469723ee17c3378fbd": {
+    "name": "Hội quán Phước Kiến",
+    "environment": "mixed",
+    "reason": "Khách qua cổng và sân hội quán để vào các gian thờ bên trong."
+  },
+  "danang-f1d8b8ef3eff5f95881729e83da6830a": {
+    "name": "Công viên suối khoáng nóng Núi Thần Tài – Hot Spring Park",
+    "environment": "mixed",
+    "reason": "Khu suối khoáng có bể tắm ngoài trời và các phòng dịch vụ có mái che."
+  },
+  "danang-f6ae497bb0b857c78c7299b1ac40621f": {
+    "name": "Bảo tàng Mỹ thuật Đà Nẵng",
+    "environment": "indoor",
+    "reason": "Khách xem các tác phẩm hội họa, điêu khắc và mỹ thuật dân gian trong nhà."
+  },
+  "danang-fccda0bd055e566985f544f1c4ce5f80": {
+    "name": "Chùa Linh Ứng Bãi Bụt – tượng Phật Bà Quan Âm",
+    "environment": "mixed",
+    "reason": "Khách thăm chính điện và ngắm tượng Quan Thế Âm lớn ngoài sân trên bán đảo Sơn Trà."
+  },
+  "danang-fe746df0b68a53858917bded1b79ae86": {
+    "name": "Bảo tàng Đà Nẵng cơ sở 2",
+    "environment": "mixed",
+    "reason": "Cơ sở ở Bàn Thạch có cả phòng trưng bày trong nhà và vườn tượng ngoài trời."
+  }
+}

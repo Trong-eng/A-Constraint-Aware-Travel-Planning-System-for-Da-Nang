@@ -1,0 +1,248 @@
+{
+  "source": "https://open-meteo.com/en/docs",
+  "variable": "precipitation_probability",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "threshold_percent": 50,
+  "note": "Trích kết quả API của bản demo khi chạy với dự báo thật. Mỗi mốc giờ đã quy đổi về đầu khoảng. Tệp dùng để đối chiếu báo cáo, ứng dụng không đọc tệp này.",
+  "cases": [
+    {
+      "request": {
+        "visit_date": "2026-12-21",
+        "origin_id": "origin-ga-da-nang",
+        "start": "13:45",
+        "end": "15:20",
+        "budget_vnd": 500000,
+        "interests": [
+          "beach",
+          "outdoors",
+          "nature"
+        ],
+        "visit_minutes": 60,
+        "max_travel_minutes": 60
+      },
+      "fetched_at": "2026-12-16T16:05:44+07:00",
+      "observed_places": [
+        {
+          "name": "Biển Phạm Văn Đồng",
+          "place_id": "danang-70ad9f639845536399cd79c6796b87be",
+          "environment": "outdoor",
+          "lat": 16.0703173,
+          "lng": 108.2458368,
+          "hourly_percent_by_start": {
+            "13:00": 52,
+            "14:00": 50,
+            "15:00": 51
+          },
+          "affected": true,
+          "excluded": false
+        },
+        {
+          "name": "Chợ Cồn",
+          "place_id": "danang-e908e2fdc099515fa5506aeff779dce9",
+          "environment": "mixed",
+          "lat": 16.0681275,
+          "lng": 108.2145213,
+          "hourly_percent_by_start": {
+            "13:00": 52,
+            "14:00": 50,
+            "15:00": 51
+          },
+          "affected": true,
+          "excluded": false
+        },
+        {
+          "name": "Bảo tàng Mỹ thuật Đà Nẵng",
+          "place_id": "danang-f6ae497bb0b857c78c7299b1ac40621f",
+          "environment": "indoor",
+          "lat": 16.0711877,
+          "lng": 108.2179411,
+          "hourly_percent_by_start": {
+            "13:00": 52,
+            "14:00": 50,
+            "15:00": 51
+          },
+          "affected": false,
+          "excluded": false
+        }
+      ],
+      "solver_status": "OPTIMAL",
+      "stops": [
+        {
+          "place_id": "danang-70ad9f639845536399cd79c6796b87be",
+          "name": "Biển Phạm Văn Đồng",
+          "arrival": "13:52",
+          "start": "14:00",
+          "end": "15:00",
+          "ticket_vnd": 0,
+          "travel_minutes": 7,
+          "reward": 4,
+          "access_mode": "continuous",
+          "ticket_group": null,
+          "environment": "outdoor",
+          "rain_probability": 50
+        }
+      ],
+      "return_time": "15:07",
+      "validation": {
+        "valid": true,
+        "errors": []
+      }
+    },
+    {
+      "request": {
+        "visit_date": "2026-12-21",
+        "origin_id": "origin-ga-da-nang",
+        "start": "13:45",
+        "end": "15:20",
+        "budget_vnd": 500000,
+        "interests": [
+          "beach",
+          "outdoors",
+          "nature"
+        ],
+        "visit_minutes": 61,
+        "max_travel_minutes": 60
+      },
+      "fetched_at": "2026-12-16T16:05:44+07:00",
+      "observed_places": [
+        {
+          "name": "Biển Phạm Văn Đồng",
+          "place_id": "danang-70ad9f639845536399cd79c6796b87be",
+          "environment": "outdoor",
+          "lat": 16.0703173,
+          "lng": 108.2458368,
+          "hourly_percent_by_start": {
+            "13:00": 52,
+            "14:00": 50,
+            "15:00": 51
+          },
+          "affected": true,
+          "excluded": true
+        },
+        {
+          "name": "Chợ Cồn",
+          "place_id": "danang-e908e2fdc099515fa5506aeff779dce9",
+          "environment": "mixed",
+          "lat": 16.0681275,
+          "lng": 108.2145213,
+          "hourly_percent_by_start": {
+            "13:00": 52,
+            "14:00": 50,
+            "15:00": 51
+          },
+          "affected": true,
+          "excluded": true
+        },
+        {
+          "name": "Bảo tàng Mỹ thuật Đà Nẵng",
+          "place_id": "danang-f6ae497bb0b857c78c7299b1ac40621f",
+          "environment": "indoor",
+          "lat": 16.0711877,
+          "lng": 108.2179411,
+          "hourly_percent_by_start": {
+            "13:00": 52,
+            "14:00": 50,
+            "15:00": 51
+          },
+          "affected": false,
+          "excluded": false
+        }
+      ],
+      "solver_status": "OPTIMAL",
+      "stops": [
+        {
+          "place_id": "danang-f6ae497bb0b857c78c7299b1ac40621f",
+          "name": "Bảo tàng Mỹ thuật Đà Nẵng",
+          "arrival": "13:48",
+          "start": "13:48",
+          "end": "14:49",
+          "ticket_vnd": 40000,
+          "travel_minutes": 3,
+          "reward": 1,
+          "access_mode": "continuous",
+          "ticket_group": null,
+          "environment": "indoor",
+          "rain_probability": 52
+        }
+      ],
+      "return_time": "14:52",
+      "validation": {
+        "valid": true,
+        "errors": []
+      }
+    },
+    {
+      "request": {
+        "visit_date": "2026-12-20",
+        "origin_id": "danang-9805803ce2b95d9e958b419f998232c9",
+        "start": "18:00",
+        "end": "22:30",
+        "budget_vnd": 500000,
+        "interests": [
+          "culture",
+          "art",
+          "entertainment"
+        ],
+        "visit_minutes": 45,
+        "max_travel_minutes": 60
+      },
+      "fetched_at": "2026-12-16T16:05:43+07:00",
+      "observed_places": [
+        {
+          "name": "Nghệ thuật Bài chòi Trung Bộ Việt Nam",
+          "place_id": "danang-a2ed3bb54569543799cd1f5bb7aa9019",
+          "environment": "outdoor",
+          "lat": 15.8765062,
+          "lng": 108.3269713,
+          "hourly_percent_by_start": {
+            "18:00": 84,
+            "19:00": 84,
+            "20:00": 85,
+            "21:00": 86,
+            "22:00": 87
+          },
+          "affected": true,
+          "excluded": true
+        },
+        {
+          "name": "Áo Dài Show Đà Nẵng",
+          "place_id": "danang-6e5f29997c7b5b0a913828aa151f1f33",
+          "environment": "indoor",
+          "lat": 16.0176654,
+          "lng": 108.2506648,
+          "hourly_percent_by_start": {
+            "18:00": 84,
+            "19:00": 84,
+            "20:00": 85,
+            "21:00": 86,
+            "22:00": 87
+          },
+          "affected": false,
+          "excluded": false
+        }
+      ],
+      "solver_status": "OPTIMAL",
+      "stops": [
+        {
+          "place_id": "danang-6e5f29997c7b5b0a913828aa151f1f33",
+          "name": "Áo Dài Show Đà Nẵng",
+          "arrival": "18:25",
+          "start": "19:45",
+          "end": "20:45",
+          "ticket_vnd": 400000,
+          "travel_minutes": 25,
+          "reward": 4,
+          "access_mode": "fixed_start",
+          "ticket_group": null,
+          "environment": "indoor",
+          "rain_probability": 85
+        }
+      ],
+      "return_time": "21:11",
+      "validation": {
+        "valid": true,
+        "errors": []
+      }
+    }
+  ]
+}

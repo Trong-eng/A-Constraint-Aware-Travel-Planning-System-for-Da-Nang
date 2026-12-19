@@ -1,0 +1,30 @@
+{
+  "source_name": "Geofabrik Vietnam OpenStreetMap",
+  "source_url": "https://download.geofabrik.de/asia/vietnam/vietnam-261130.osm.pbf",
+  "source_md5_url": "https://download.geofabrik.de/asia/vietnam/vietnam-261130.osm.pbf.md5",
+  "source_date": "2026-11-30",
+  "osm_timestamp": "2026-11-30T21:26:17Z",
+  "osm_replication_sequence": 4986,
+  "source_size_bytes": 334817771,
+  "source_md5": "fc2e834ce631aa09d04398749c3ee0ae",
+  "source_sha256": "653e990a4bc5315c7507e4350d67c6792b57d1bf6ab7e74d945926f780d385e7",
+  "extract_sha256": "365b4a81c9a91674bf45967eb2dccec21b31c8cd31de112d92bd0ebc15ca1f68",
+  "extract_size_bytes": 30998069,
+  "clip_strategy": "complete_ways",
+  "bbox": [
+    106.85,
+    14.7,
+    108.95,
+    16.55
+  ],
+  "osmium_version": "1.18.0",
+  "osrm_version": "v26.11.0",
+  "osrm_image": "ghcr.io/project-osrm/osrm-backend:v26.11.0-debian@sha256:e1929ae2818226284d7ef007329098a30851c11528ab3712bc9c8d68da78278b",
+  "osrm_linux_arm64_image_manifest": "sha256:232af221f1f64a19203d97fec78b0a954bfaa9bb604e49d2162b881d6b7e27c5",
+  "vehicle_profile": "car",
+  "routing_profile_path": "/opt/car.lua",
+  "routing_profile_sha256": "57778a757711e2ebef95d304e03e6ddf1a5693110d13a151914642344d59fa66",
+  "algorithm": "MLD",
+  "osm_license": "ODbL 1.0",
+  "osm_attribution": "© OpenStreetMap contributors"
+}

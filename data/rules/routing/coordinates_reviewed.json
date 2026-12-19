@@ -1,0 +1,414 @@
+{
+  "danang-0f04b90d5c2e57db9e7c8813b9228578": {
+    "latitude": 16.0370944,
+    "longitude": 108.2248186,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Điểm vị trí Chợ đêm Helio trong tổ hợp Helio tại đường 2 Tháng 9. Địa điểm được đối chiếu theo khu chợ đã công bố, tình trạng hoạt động cần kiểm tra riêng.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/7301996085",
+      "https://danangfantasticity.com/en/to-hop-noi-bat/helio-center-tam-dung-hoat-dong",
+      "https://danangfantasticity.com/en/cung-kham-pha/helio-center-vn"
+    ]
+  },
+  "danang-0f27469eb9bf519f820e34ccbb1d98c1": {
+    "latitude": 16.0503083,
+    "longitude": 108.2298944,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim thân Cầu Trần Thị Lý trong liên kết bản đồ khớp vị trí trục Duy Tân – Ngũ Hành Sơn. Dùng làm mốc trên đường qua cầu, không làm điểm dừng xe.",
+    "evidence": [
+      "https://maps.app.goo.gl/URs5yeysHhx3wxH86",
+      "https://danangfantasticity.com/cau-tran-thi-ly/"
+    ]
+  },
+  "danang-15fd10cdabc755119b8dc4c94d2aa77a": {
+    "latitude": 16.0611042,
+    "longitude": 108.2276926,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim thân Cầu Rồng trong liên kết bản đồ khớp vị trí trục Nguyễn Văn Linh – Võ Văn Kiệt. Dùng làm mốc trên đường qua cầu, không làm điểm dừng xe.",
+    "evidence": [
+      "https://maps.app.goo.gl/bebS1bw3MxS2iwtJ6",
+      "https://danangfantasticity.com/cau-rong/"
+    ]
+  },
+  "danang-1f136f04c71750a6a7d95ea7064d8296": {
+    "latitude": 16.0683525,
+    "longitude": 108.224283,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Điểm đại diện công trình Chợ Hàn theo OpenStreetMap, khớp cơ sở tại 119 Trần Phú. Chưa xác minh cổng chính.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/204885903",
+      "https://danangfantasticity.com/en/kham-pha-am-thuc-da-nang-tai-6-khu-cho-dia-phuong-noi-tieng"
+    ]
+  },
+  "danang-283e02f4295358309d5978fd7487b00f": {
+    "latitude": 16.0353201,
+    "longitude": 108.23569,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng mốc thân cầu đường bộ qua sông Hàn, được OpenStreetMap ghi tên Cầu Tiên Sơn. Đây là tên quen gọi được hồ sơ Du lịch Bản Địa ghi cùng Cầu Tuyên Sơn. Không dùng làm điểm dừng xe trên cầu.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/118672472",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#cau-tuyen-son"
+    ]
+  },
+  "danang-2a5f5b29d470510c82bf61e270f9e4ac": {
+    "latitude": 15.9990292,
+    "longitude": 108.2541356,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Liên kết bản đồ của lễ hội chỉ đúng địa chỉ 48 Sư Vạn Hạnh. Nguồn tổ chức xác nhận đây là địa chỉ Chùa Quán Thế Âm, dùng làm mốc tiếp cận ở đường Sư Vạn Hạnh.",
+    "evidence": [
+      "https://maps.app.goo.gl/t2ejiRSuE3RrSBjt9",
+      "https://danangfantasticity.com/en/le-hoi-truyen-thong/le-hoi-quan-the-am-ngu-hanh-son"
+    ]
+  },
+  "danang-2cc6686f855b555b901daa87aa99ecd3": {
+    "latitude": 16.1877471,
+    "longitude": 108.13129,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ công trình Hải Vân Quan theo hình học OpenStreetMap, khớp ghim công trình trong liên kết FantastiCity trong khoảng 1 m. Chưa xác minh cổng đón khách hoặc điểm dừng xe.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/466418347",
+      "https://maps.app.goo.gl/wpMRt6ZNWtJjgK8aA",
+      "https://anhai.danang.gov.vn/chi-tiet-tin/group/119/nid/2389/chi-bo-trung-tam-cung-ung-dich-vu-su-nghiep-cong-phuong-an-hai-to-chuc-sinh-hoat-chuyen-de-quy-iii-2-26"
+    ]
+  },
+  "danang-3ffaaada77145b918c464fdca661518e": {
+    "latitude": 15.9949375,
+    "longitude": 107.9965625,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim công trình Cầu Vàng trong Sun World Bà Nà Hills. Khách lên khu vực cầu bằng cáp treo và sang cầu bằng lối đi bộ, vì vậy tọa độ này không phải điểm tiếp cận bằng ô tô.",
+    "evidence": [
+      "https://maps.app.goo.gl/DMwRymJSa25e9R1j8",
+      "https://sunworld.vn/banahills/tin-tuc-sunworld/sun-world-ba-na-hills-so-do-chi-tiet-huong-dan-tham-quan-tron-ven-2026-19250",
+      "https://danangfantasticity.com/bored-panda-cau-vang-la-bieu-tuong-duoc-biet-den-nhieu-nhat-o-viet-nam/"
+    ],
+    "road_access": "no_car"
+  },
+  "danang-41a7891d24a55fba8dc86413671d6ca2": {
+    "latitude": 16.098234,
+    "longitude": 108.2714487,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim địa danh Bãi Bụt ở sườn phía nam bán đảo Sơn Trà, đối chiếu địa danh ven biển và vị trí gần chùa Linh Ứng trong các hồ sơ du lịch. Chưa xác minh điểm đón trả khách.",
+    "evidence": [
+      "https://www.google.com/maps?cid=16814008923013534660",
+      "https://danangfantasticity.com/en/ban-dao-son-tra-3",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-but-son-tra"
+    ]
+  },
+  "danang-517550504dde530f88e0d232c41f5d78": {
+    "latitude": 15.5885036,
+    "longitude": 108.3505852,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng ghim Nhà lưu niệm Phan Châu Trinh tại thôn Tây Lộc, xã Tây Hồ theo tên và khu vực do chính quyền xã xác nhận. Ghim đại diện công trình, chưa xác minh cổng tiếp đón.",
+    "evidence": [
+      "https://www.google.com/maps?cid=1195336159891234209",
+      "https://tayho.danang.gov.vn/gioi-thieu/tong-quan-tay-ho"
+    ]
+  },
+  "danang-575931fe30265f16b439cfa1b31588dc": {
+    "latitude": 15.8771173,
+    "longitude": 108.326023,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Mốc trên lối đi bộ Chùa Cầu nối Trần Phú và Nguyễn Thị Minh Khai. OpenStreetMap ghi cấm phương tiện tại công trình. Quy định tham quan của đơn vị quản lý cũng áp dụng phố đi bộ và xe không động cơ.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/39268284",
+      "https://hoianheritage.net/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/mot-so-thong-tin-ve-kien-truc-chua-cau-qua-tu-lieu-994.html",
+      "https://hoianheritage.net/vi/news/Tin-tuc-su-kien/thong-bao-ve-hoat-dong-tham-quan-khu-pho-co-hoi-an-1711.html"
+    ],
+    "road_access": "no_car"
+  },
+  "danang-5a7be6a116c45332a4c99d88eeca0391": {
+    "latitude": 16.1243646,
+    "longitude": 108.2210009,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng điểm đại diện đa giác bãi biển Tiên Sa của OpenStreetMap, khớp bãi ven phía bắc Sơn Trà. Chưa xác minh điểm vào và điều kiện tiếp cận qua khu vực cảng.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/630377259",
+      "https://danangfantasticity.com/en/ban-dao-son-tra-3"
+    ]
+  },
+  "danang-6111930f514a56fc85a4f03595aec608": {
+    "latitude": 16.0510759,
+    "longitude": 108.2291164,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Vị trí đại diện thân cầu Nguyễn Văn Trỗi theo OSM. Thành phố công bố cầu chỉ phục vụ đi bộ, vì vậy tọa độ trên mặt cầu không thể đến trực tiếp bằng ô tô.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/160628033",
+      "https://danangfantasticity.com/tin-tuc/da-nang-nang-ha-nhip-cau-va-khai-thac-di-bo-cau-nguyen-van-troi.html"
+    ],
+    "road_access": "no_car"
+  },
+  "danang-78bb035fcba4571e82e8db91c5be95f7": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Cổng du lịch phân biệt Bãi Rạng tại Sơn Trà với Biển Rạng ở Núi Thành. Kết quả bản đồ hiện trả tên Khu du lịch Sinh thái Suối Rạng; cần đối chiếu điểm tham quan ven bãi.",
+    "evidence": [
+      "https://danangfantasticity.com/en/ban-dao-son-tra-3",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-rang-son-tra",
+      "https://cttdt.danangportal.gov.vn/vi/web/dng/w/kham-pha-son-tra-trai-nghiem-can-di-cung-trach-nhiem"
+    ]
+  },
+  "danang-7c93381a60395055b64e25aadfa504e1": {
+    "latitude": 16.1313125,
+    "longitude": 108.0510781,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim Cầu treo Hòa Bắc, khớp hồ sơ cầu dây văng qua sông Cu Đê. Đây là mốc thân cầu, chưa xác minh vị trí dừng xe.",
+    "evidence": [
+      "https://maps.app.goo.gl/Gr8zA5WU823jEbRb7",
+      "https://danangfantasticity.com/cau-treo-day-vang-xa-hoa-bac/"
+    ]
+  },
+  "danang-7cbe28203c6b52aaac7e6f5bd8ae8e8a": {
+    "latitude": 16.1159314,
+    "longitude": 108.1262226,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng ghim có tên Bãi biển Xuân Thiều trên dải ven Nguyễn Tất Thành, đối chiếu vị trí được ghi trong hồ sơ nguồn. Ghim đại diện bãi biển, chưa xác định lối vào.",
+    "evidence": [
+      "https://www.google.com/maps?cid=7655341687062710842",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-bien-xuan-thieu"
+    ]
+  },
+  "danang-86efb23558d45ac3a9286004081e02d6": {
+    "latitude": 16.0721501,
+    "longitude": 108.2267961,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim thân Cầu quay Sông Hàn trong liên kết bản đồ khớp vị trí trục Lê Duẩn – Phạm Văn Đồng. Dùng làm mốc trên đường qua cầu, không làm điểm dừng xe.",
+    "evidence": [
+      "https://maps.app.goo.gl/vgSvX2CUF92Es57VA",
+      "https://danangfantasticity.com/cau-quay-song-han/"
+    ]
+  },
+  "danang-8c4fb36e21f15adb876c63336a57032f": {
+    "latitude": null,
+    "longitude": null,
+    "status": "needs_review",
+    "checked_at": "2026-12-01",
+    "kind": "unknown",
+    "reason": "Danh mục chính thức xác định Căn cứ Tỉnh uỷ Quảng Nam tại xã Sơn Cẩm Hà. Ghim nguồn mở hồ sơ An ninh Khu V gần Khu căn cứ Nước Oa tại Trà Tân. Chưa xác minh được địa chỉ tiếp cận đúng.",
+    "evidence": [
+      "https://maps.app.goo.gl/mwEa3J1X3FAU3iw1A",
+      "https://danangfantasticity.com/di-tich-quoc-gia-tai-da-nang/",
+      "https://file-qoffice.quangnam.gov.vn/_download/files-live/2023/12/20231214/ccbb0f8e-620b-4d01-aa1c-cc4e9327c925.pdf#page=12"
+    ]
+  },
+  "danang-a141640a1ba955d996d3e3f536933786": {
+    "latitude": 16.0749617,
+    "longitude": 108.2249139,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng ghim Cầu Chữ T đúng sàn cảnh quan phía trước 42 Bạch Đằng. Mốc trên công trình đi bộ, điểm đón trả cần tiếp cận từ đường Bạch Đằng.",
+    "evidence": [
+      "https://www.google.com/maps?cid=6925508645868650111",
+      "https://danangfantasticity.com/en/tin-tuc/trang-tri-hoa-va-dien-chieu-sang-duong-pho-phuc-vu-tet-nham-dan-2022",
+      "https://cttdt.danangportal.gov.vn/en/web/dng/w/thong-tin-bao-chi-chieu-24-02-2026"
+    ]
+  },
+  "danang-ad5106382c8954fcb89c27627ea1fd74": {
+    "latitude": 16.0988527,
+    "longitude": 108.3012745,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng mốc bãi biển Bãi Đá trong OpenStreetMap, thuộc bờ đông nam Sơn Trà. Nguồn Du lịch Bản Địa dùng hai tên Bãi Đá Obama và Bãi Đa cho cùng địa danh. Chưa kiểm tra điểm trả khách hoặc điều kiện tiếp cận.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/13040467529",
+      "https://danangfantasticity.com/en/attractions/son-tra-peninsula",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-da-obama-bai-da"
+    ]
+  },
+  "danang-ba321f05c14a54fda852fe8307d10c93": {
+    "latitude": 16.0038895,
+    "longitude": 108.2627912,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Điểm đại diện chùa Tam Thai trên núi Thủy Sơn theo OpenStreetMap, xác nhận cùng chùa trong danh thắng Ngũ Hành Sơn. Lối từ đường Huyền Trân Công Chúa là tuyến tham quan nội bộ, chưa xác minh tọa độ cổng.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/627383451",
+      "https://danangfantasticity.com/en/di-tich-quoc-gia-dac-biet/danh-thang-ngu-hanh-son"
+    ]
+  },
+  "danang-bae9236dad235afc9414a22f9670a005": {
+    "latitude": 16.0607228,
+    "longitude": 108.2315158,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Điểm đại diện khu chợ đêm từ OpenStreetMap, sát chân Cầu Rồng trên trục Võ Văn Kiệt phía phường An Hải, phù hợp cổng du lịch thành phố mô tả năm 2026. Chưa xác minh cổng đón khách.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/1556362196",
+      "https://danangfantasticity.com/en/kham-pha-am-thuc-da-nang-tai-6-khu-cho-dia-phuong-noi-tieng"
+    ]
+  },
+  "danang-bb6a35d4a95d58d6b3a4fddaae318727": {
+    "latitude": 16.0946471,
+    "longitude": 108.1465699,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim cầu vượt đi bộ Mikazuki, khớp bài khánh thành cầu Hữu nghị bắc qua đường Nguyễn Tất Thành. Điểm trên cầu chỉ dành cho người đi bộ.",
+    "evidence": [
+      "https://maps.app.goo.gl/7tbPv1M1ctK7Xeo4A",
+      "https://danangfantasticity.com/khanh-thanh-cau-huu-nghi-viet-nam-nhat-ban-nhan-dip-ky-niem-01-nam-khai-truong-khach-san-mikazuki-va-50-nam-quan-he-ngoai-giao-viet-nam-nhat-ban/"
+    ],
+    "road_access": "no_car"
+  },
+  "danang-be9968b7d4f75d5aaf2f05a0f1330feb": {
+    "latitude": 16.0955035,
+    "longitude": 108.1460448,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim Nami Beach Club trùng tên cơ sở ven biển tại đường Nguyễn Tất Thành của đơn vị vận hành. Chưa xác định cổng riêng.",
+    "evidence": [
+      "https://maps.app.goo.gl/zhr7q4D9itEn3BU17",
+      "https://mikazuki.com.vn/vn/nami-beach-club.html"
+    ]
+  },
+  "danang-c779a76d50c15e7495e8e2d1dcfda700": {
+    "latitude": 15.9268675,
+    "longitude": 108.3229985,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng mốc vọng cảnh Hà My trên bản đồ OpenStreetMap, khớp dải biển Hà My trong hồ sơ Du lịch Bản Địa. Chưa xác minh cổng bãi tắm.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/8292902918",
+      "https://mytour.danang.vn/tat-tan-tat-95-dia-diem-du-lich-da-nang-hoi-an-quang-nam#bai-bien-ha-my"
+    ]
+  },
+  "danang-d7149416616f516a8b11529d40c20d77": {
+    "latitude": 16.0878362,
+    "longitude": 108.2150363,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "access",
+    "reason": "Dùng mốc tiếp cận đầu cầu phía Tây tại vòng xoay Cầu Thuận Phước. OpenStreetMap xác định nút đường và OSRM khớp đúng vòng xoay. Ghim nguồn ở thân cầu được giữ để đối chiếu.",
+    "evidence": [
+      "https://maps.app.goo.gl/whVVLJnK1srbQenf7",
+      "https://danangfantasticity.com/cau-thuan-phuoc/",
+      "https://www.openstreetmap.org/way/89366099",
+      "https://www.openstreetmap.org/node/3510641722"
+    ]
+  },
+  "danang-e1b7963506f95d35ab8a9f4bdb9a9b0f": {
+    "latitude": 16.0039685,
+    "longitude": 108.2659277,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tọa độ điểm ghim bảo tàng theo bản đồ do FantastiCity liên kết. Địa chỉ R1–R12 Trường Sa trong hồ sơ chính thức khớp tên và khu vực. Đây là ghim công trình, chưa xác định cổng.",
+    "evidence": [
+      "https://maps.app.goo.gl/9wXvtTgy1AxCubVk9",
+      "https://danangfantasticity.com/bao-tang-ky-uc-dieu-khac-da-my-nghe-non-nuoc-ngu-hanh-son/"
+    ]
+  },
+  "danang-e8389000488652c09da860bf4126ae0d": {
+    "latitude": 16.0788505,
+    "longitude": 108.2290076,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng ghim DIFF nằm ở khu khán đài phía Trần Hưng Đạo của kỳ năm 2026, đối chiếu thông báo của cổng du lịch thành phố. Mốc đại diện lễ hội, cần xác nhận lối vào theo vé và chương trình từng kỳ.",
+    "evidence": [
+      "https://www.google.com/maps?cid=11358477915782896162",
+      "https://danangfantasticity.com/en/le-hoi-phao-hoa-quoc-te-da-nang-2026/pho-chu-tich-ubnd-thanh-pho-nguyen-thi-anh-thi-kiem-tra-san-khau-khan-dai-truoc-dem-khai-mac-diff-2026"
+    ]
+  },
+  "danang-e908e2fdc099515fa5506aeff779dce9": {
+    "latitude": 16.0681275,
+    "longitude": 108.2145213,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng điểm đại diện khuôn viên chợ theo OpenStreetMap. Địa chỉ 290 Hùng Vương khớp vị trí chợ, chưa xác minh cổng chính để thay điểm đại diện.",
+    "evidence": [
+      "https://www.openstreetmap.org/way/204790989",
+      "https://danangfantasticity.com/en/kham-pha-am-thuc-da-nang-tai-6-khu-cho-dia-phuong-noi-tieng"
+    ]
+  },
+  "danang-ec1036fe609b5f00b843e241a957f24d": {
+    "latitude": 16.0009523,
+    "longitude": 108.2666434,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Dùng điểm tham quan Làng đá mỹ nghệ Non Nước trên đường Mộc Sơn 5 ở chân Ngũ Hành Sơn, khớp khu vực làng nghề trong cổng du lịch. Đây là điểm đại diện cho làng nghề, cổng xưởng phụ thuộc cơ sở tham quan.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/10709724107",
+      "https://danangfantasticity.com/nghe-dieu-khac-da-my-nghe-non-nuoc/"
+    ]
+  },
+  "danang-ed4fd744a1f95ca398cf65630612489c": {
+    "latitude": 16.062925,
+    "longitude": 108.2298159,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Tượng Cá chép hóa rồng là mốc đại diện cho cụm Cầu Tình Yêu và tượng ở bờ Đông sông Hàn. Địa điểm tiếp cận từ Trần Hưng Đạo.",
+    "evidence": [
+      "https://www.openstreetmap.org/node/5272119221",
+      "https://mytour.danang.vn/cau-rong-cau-tinh-yeu-da-nang-diem-den-lang-man-ben-song-han-2025"
+    ]
+  },
+  "danang-fe746df0b68a53858917bded1b79ae86": {
+    "latitude": 15.5791123,
+    "longitude": 108.4755413,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Ghim tên cũ Bảo tàng tỉnh Quảng Nam. Hồ sơ FantastiCity xác nhận đây là Bảo tàng Đà Nẵng cơ sở 2, 281 Phan Bội Châu, phường Bàn Thạch. Chưa xác minh cổng đón khách.",
+    "evidence": [
+      "https://maps.app.goo.gl/ZQkSGxkeQTS4W8dNA",
+      "https://danangfantasticity.com/bao-tang-da-nang-co-so-2/"
+    ]
+  },
+  "danang-ff86aacd834d5c82be9827b69c47568b": {
+    "latitude": 16.0605672,
+    "longitude": 108.2180591,
+    "status": "verified",
+    "checked_at": "2026-12-01",
+    "kind": "feature",
+    "reason": "Hai liên kết nguồn đều chỉ Nghĩa trủng Phước Ninh tại Hải Châu. Dùng ghim có địa chỉ đường Huỳnh Thúc Kháng của hồ sơ 156 làm mốc công trình.",
+    "evidence": [
+      "https://maps.app.goo.gl/QmetxckEJwQL6gGS7",
+      "https://danangfantasticity.com/nghia-trung-phuoc-ninh/",
+      "https://maps.app.goo.gl/r2JFsXLS9QRBtqKh9"
+    ]
+  }
+}

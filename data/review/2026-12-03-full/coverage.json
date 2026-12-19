@@ -1,0 +1,132 @@
+{
+  "air_distance_cells": 41619,
+  "axis_size": 207,
+  "coordinate_status": {
+    "needs_review": 3,
+    "source_pin": 133,
+    "verified": 70
+  },
+  "coordinates_sha256": "354f9533ed1ee92dfeb092cb7cb736bc52cf8b8a1d9993e69d15866e7cace9a6",
+  "directed_off_diagonal": 42642,
+  "origin_id": "origin-ga-da-nang",
+  "places": 206,
+  "places_reachable_both_ways_from_origin": 186,
+  "places_with_car_routes": 190,
+  "point_issues": [
+    {
+      "name": "Cầu Vàng",
+      "place_id": "danang-3ffaaada77145b918c464fdca661518e",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Lăng Ông Ngư",
+      "place_id": "danang-40755099fad45889bdddfe6c4924ed36",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Làng nghề mì Quảng Phú Chiêm",
+      "place_id": "danang-56368bef0bb556dda6a5ab0575a5d2aa",
+      "snap": {
+        "status": "missing_coordinates"
+      }
+    },
+    {
+      "name": "Chùa Cầu Hội An",
+      "place_id": "danang-575931fe30265f16b439cfa1b31588dc",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Cầu Nguyễn Văn Trỗi",
+      "place_id": "danang-6111930f514a56fc85a4f03595aec608",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Căn cứ Huyện ủy Hòa Vang",
+      "place_id": "danang-7764a0d7605e5f79bf04169ac380b46a",
+      "snap": {
+        "status": "no_segment"
+      }
+    },
+    {
+      "name": "Ghềnh Bàng (khu vực cần kiểm tra hạn chế tiếp cận)",
+      "place_id": "danang-7c3b62b1ee1256b28525ee8448d2f5a6",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Địa điểm vụ thảm sát Vĩnh Trinh",
+      "place_id": "danang-87e727b3d5005612b8ea193814c234c5",
+      "snap": {
+        "status": "no_segment"
+      }
+    },
+    {
+      "name": "Căn cứ Tỉnh uỷ Quảng Nam",
+      "place_id": "danang-8c4fb36e21f15adb876c63336a57032f",
+      "snap": {
+        "status": "missing_coordinates"
+      }
+    },
+    {
+      "name": "Thác Ô Ô",
+      "place_id": "danang-bb356b6d73855260aed4e5dccf9f9ece",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Cầu hữu nghị Việt Nam – Nhật Bản",
+      "place_id": "danang-bb6a35d4a95d58d6b3a4fddaae318727",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Làng hoa Dương Sơn",
+      "place_id": "danang-bdd4f2c331575b89998ed1f8248dcc76",
+      "snap": {
+        "status": "missing_coordinates"
+      }
+    },
+    {
+      "name": "Mũi Nghê (không khuyến nghị tự ý tiếp cận)",
+      "place_id": "danang-d137ab438c615425acecbbcb427847b5",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Lăng Tiền Hiền",
+      "place_id": "danang-df4657aaa2ab5c558f2b6abc9cea59d7",
+      "snap": {
+        "status": "no_car_access"
+      }
+    }
+  ],
+  "points_with_coordinates": 203,
+  "road_cells": {
+    "diagonal": 207,
+    "missing_coordinates": 1230,
+    "no_car_route": 5844,
+    "ok": 34794,
+    "service_error": 0,
+    "snap_unresolved": 774
+  },
+  "snap_status": {
+    "missing_coordinates": 3,
+    "no_car_access": 9,
+    "no_segment": 2,
+    "snapped": 192
+  },
+  "snapshot_id": "b4-8e2fba578efd72824581fe19",
+  "total_cells": 42849
+}

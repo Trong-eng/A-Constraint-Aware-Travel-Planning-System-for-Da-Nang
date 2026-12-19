@@ -1,0 +1,28 @@
+{
+  "danang-24f2a0d1a1ed552eba456fa14ef4cbeb": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://visitdanang.travel/vi/kham-pha-lang-banh-trang-tuy-loan-di-san-500-nam-tuoi-o-da-nang-6978",
+      "https://www.google.com/maps?cid=3557395082355472324"
+    ],
+    "kind": "public_pickup",
+    "latitude": 15.9929374,
+    "longitude": 108.141318,
+    "reason": "Cổng du lịch chỉ dẫn có thể gửi xe tại nhà văn hóa thôn Túy Loan. Chọn nhà văn hóa Túy Loan Đông 1 làm điểm hẹn công cộng được ghi rõ trên bản đồ. Địa chỉ hộ làm bánh, giờ đón và dịch vụ vẫn cần xác nhận riêng.",
+    "status": "source_pin"
+  },
+  "danang-78bb035fcba4571e82e8db91c5be95f7": {
+    "checked_at": "2026-12-02",
+    "evidence": [
+      "https://cttdt.danangportal.gov.vn/images/danang/file/2016-VB%20ban%20hanh/DS%20nha%20hang%20dat%20chuan%20phuc%20vu-%20cap%20nhat%2024-05-2016_.PDF#page=11",
+      "https://dongdinhmuseum.vn/ban-do-son-tra-2026352293522935229",
+      "https://www.google.com/maps?cid=946935602289527686",
+      "https://sunworld.vn/vi/tin-tuc-du-lich/tong-hop-thong-tin-du-lich-son-tra-da-nang-moi-nhat-6107"
+    ],
+    "kind": "representative_landmark",
+    "latitude": 16.105964,
+    "longitude": 108.2932741,
+    "reason": "Ghim khu Suối Rạng làm mốc khu vực Bãi Rạng trên bán đảo. Danh sách của thành phố ghi Suối Rạng ở Bãi Rạng, Thọ Quang. Bản đồ của Bảo tàng Đồng Đình xác nhận đây là một điểm dừng trên bán đảo. Tọa độ biểu thị mốc định vị, còn giờ tiếp cận bãi cần xác nhận riêng.",
+    "status": "source_pin"
+  }
+}

@@ -1,0 +1,264 @@
+\chapter{Benchmark Design and Evaluation Methodology}
+\label{ch:benchmark}
+\shorthead{Benchmark design and evaluation}
+
+\section{Benchmark Construction}
+
+The first three tables describe the same 300 \texttt{b5-v1} cases by
+size, constraint profile and reward mode~\cite{b5corpus}. Baseline CP-SAT
+and CP-SAT with a greedy hint each ran once per case in the comparison,
+giving 600 runs in 300 pairs~\cite{bench,dolan,b5runs}.
+
+Both methods share the same request, candidates and saved OSRM travel
+times. Trips start and end at Đà Nẵng Railway Station on 5 December
+2026. The pool includes 100 attractions reachable by car both ways.
+The benchmark excludes live weather. Matching SHA-256 checksums confirm
+that both methods used the same input file.
+
+\subsection{Candidate Set Sizes}
+
+\emph{Size} groups cases by the number $n$ of available attractions
+(\emph{Candidates}). Adding the origin gives an $(n+1)\times(n+1)$
+matrix with $n(n+1)$ directed links (\emph{Arcs}) between distinct nodes.
+
+\begin{table}[H]
+\centering\small
+\caption{Distribution of test instances by candidate count.}
+\label{tab:size-strata}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{Size} & \textbf{Candidates} & \textbf{Arcs} &
+\textbf{Per profile} & \textbf{Total} \\
+\midrule
+Small  & 5--10   & 30--110     & 25 & 100 \\
+Medium & 11--30  & 132--930    & 25 & 100 \\
+Large  & 31--100 & 992--10,100 & 25 & 100 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Each size group has 25 cases \emph{per profile} and 100 in \emph{total},
+giving $3\times4\times25=300$ cases. A route can visit $k=0,\ldots,n$
+stops, allowing $\sum_{k=0}^{n}n!/(n-k)!$ sequences before constraints.
+
+\subsection{Constraint Profiles}
+
+Each \emph{Profile} sets the time available for the entire trip
+(\emph{Trip hours}), the duration of each regular stop (\emph{Visit})
+and the maximum total admission cost (\emph{Budget}).
+
+\begin{table}[H]
+\centering\small
+\caption{Trip constraints for each request profile.}
+\label{tab:profiles}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Profile} & \textbf{Trip hours} & \textbf{Visit} &
+\textbf{Budget (VND)} & \textbf{Drive cap} & \textbf{Window} \\
+\midrule
+Relaxed & 08:00--18:00 & 30 min & 700,000 & --- & Original \\
+Time windows & 08:00--14:00 & 45 min & 300,000 & --- & 75 min \\
+Budget and travel & 08:00--17:00 & 45 min & 100,000 & 60 min & Original \\
+Combined & 14:00--20:00 & 60 min & 150,000 & 90 min & 90 min \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\emph{Drive cap} is \texttt{max\_travel\_minutes}, including the return
+leg. A dash means no separate cap. \emph{Window} gives the new opening
+period length for selected sites. \emph{Original} keeps published hours.
+
+\clearpage
+\subsection{Candidate Selection and Rewards}
+
+Each \emph{Mode} sets the requested \emph{Interest}. Of $n$ candidates,
+$b$ match it. A visit earns one point plus one for a match
+(Equation~\eqref{eq:trip-objective}). The last column counts requests.
+
+\begin{table}[H]
+\centering\small
+\caption{Distribution of the 300 requests by reward mode.}
+\label{tab:reward-modes}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcr@{}}
+\toprule
+\textbf{Mode} & \textbf{Interest} & \textbf{Matching candidates} &
+\textbf{Cases} \\
+\midrule
+Uniform & None & $b=0$ & 100 \\
+Common & Culture & $\lceil n/3\rceil\leq b\leq n-1$ & 100 \\
+Rare & Wellness & $1\leq b\leq\lfloor n/5\rfloor$ & 100 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The generator samples $n$ distinct attractions. If $b$ falls outside
+the required range, it chooses the nearest feasible count and samples
+matching and nonmatching attractions separately.
+
+\subsection{Opening Window Generation}
+
+The generator narrows opening hours in all 75 \emph{Time windows}
+and 75 \emph{Combined} cases to test how the solver schedules visits.
+If $a$ attractions are eligible, it randomly selects $\lfloor a/2\rfloor$
+of them. Fixed performances keep their original times.
+
+Each selected attraction gets one window of $w=d+30$ minutes for a
+$d$-minute visit. If the window opens at $u$, the visitor can start
+immediately or up to 30 minutes later, subject to other constraints.
+
+The generator randomly chooses $u$ in whole minutes within an original
+period $[o,c]$ with $c-o>w$. For trip hours $[S,E]$, it requires
+\begin{equation}
+\label{eq:window-overlay}
+  \max(o,S-30)\leq u\leq\min(c-w,E-d).
+\end{equation}
+The window stays within the original hours and overlaps the trip by
+at least $d$ minutes. Any last admission time $L$ must satisfy
+$L\geq S$ and $L-w\leq u\leq L$.
+
+\subsection{Case Generation and Validation}
+
+For case $j=0,\ldots,99$ in size range $[l,h]$, the generator sets the
+candidate count $n$ and profile $p$ by
+\[
+  n=l+\left\lfloor\frac{j(h-l+1)}{100}\right\rfloor,\qquad
+  j=4r+p,\quad 0\leq p<4.
+\]
+Each round $r$ covers all four profiles $p$. For size group $g$, the
+reward mode is $(r+p+g)\bmod 3$. Indices start at zero in table order.
+
+The generator rejects duplicates and allows up to 250 attempts per case.
+For every request, the validator confirmed a round trip to one attraction
+within the opening hours, budget, travel limit and return deadline.
+This proves a feasible route exists. Neither method receives that route.
+
+The baseline first ran on 12 of the 240 cases labelled \texttt{tuning}
+to check the procedure. Both methods then ran on all 300 cases, including
+the 60 labelled \texttt{holdout}, with identical solver settings~\cite{b5runs}.
+
+\clearpage
+\section{Evaluation Metrics}
+
+Let $m\in\{\mathrm{base},\mathrm{hint}\}$ denote the method and $i$
+the request index. Each method has $N=300$ runs overall and $N=100$
+per size group.
+
+\lead{1. Feasibility rate}
+Let $\mathcal K$ be the requests with a verified feasible trip and
+$\mathcal F_m$ those for which $m$ returns a valid nonempty itinerary.
+\begin{equation}
+\label{eq:coverage-rate}
+  \mathrm{FeasibilityRate}_m
+  =100\,\frac{|\mathcal F_m\cap\mathcal K|}{|\mathcal K|}.
+\end{equation}
+This rate measures how often the solver delivers a usable route.
+Empty routes and \texttt{UNKNOWN} count as failures, even if Greedy
+constructed a hint.
+Let $G$ count requests solved only with the hint and $L$ those solved
+only by the baseline. The change in coverage, in percentage points, is
+\[
+  \Delta\mathrm{FeasibilityRate}=100\,\frac{G-L}{|\mathcal K|}.
+\]
+
+\lead{2. Constraint violations}
+Let $\mathcal C_m$ index the checked schedules and $v_{im}$ count
+validator errors for schedule $i$.
+\[
+  \mathrm{Violations}_m=\sum_{i\in\mathcal C_m}v_{im}.
+\]
+The validator checks visit times, travel, tickets and the return deadline.
+A route can trigger several errors. The report includes $|\mathcal C_m|$ because
+the validator can only inspect returned schedules.
+
+\lead{3. Objective value}
+The evaluator recomputes utility $U_{im}$ and driving time $T_{im}$
+from each route. With trip duration $H_i$, the score is
+\[
+  Z_{im}=(H_i+1)U_{im}-T_{im}.
+\]
+Higher scores favor greater utility, then less driving. Since the
+weight depends on $H_i$, the comparison uses the same requests for
+both methods. A missing route has no score.
+\[
+  \mathcal P=\mathcal F_{\mathrm{base}}\cap\mathcal F_{\mathrm{hint}},
+  \qquad
+  \Delta Z_i=Z_{i,\mathrm{hint}}-Z_{i,\mathrm{base}},
+  \quad i\in\mathcal P.
+\]
+A positive, zero or negative $\Delta Z_i$ indicates a win, tie or loss
+for the hint. The comparison uses median $Z$, $U$ and $T$ on $\mathcal P$, the requests
+for which both methods return a valid nonempty route.
+
+\lead{4. Optimality gap}
+Given a verified score $Z_{im}$ and a finite upper bound
+$\mathrm{UB}_{im}$, the relative gap in percent is
+\begin{equation}
+\label{eq:gap-rate}
+  g_{im}=100\,
+  \frac{\max(0,\mathrm{UB}_{im}-Z_{im})}{\max(1,|Z_{im}|)}.
+\end{equation}
+A smaller gap means less room for improvement. A loose bound can
+leave a positive gap even for an optimal route. The denominator
+prevents division by zero. Median gaps use matched requests only.
+A missing score or bound leaves the gap undefined.
+
+\clearpage
+\lead{5. Optimality rate}
+Let $o_{im}=1$ only when the route passes validation, its score agrees
+with the recomputed value, the status is \texttt{OPTIMAL} and
+$-10^{-6}\leq\mathrm{UB}_{im}-Z_{im}<1$. Otherwise $o_{im}=0$.
+\[
+  \mathrm{OptimalityRate}_m=\frac{100}{N}\sum_{i=1}^{N}o_{im}.
+\]
+Since scores are integers, a valid upper bound less than one point
+above the score rules out any improvement. The negative tolerance
+allows for rounding. Using all scheduled runs measures how often
+the method proves optimality within the time limit.
+
+\lead{6. Solving time}
+The benchmark reports $\operatorname{median}_{1\leq i\leq N}(s_{im})$,
+where $s_{im}$ measures the CP-SAT search call and its callbacks.
+Hint preparation takes place before this timer starts. Similar medians
+can hide different success rates when many runs reach the time limit.
+
+\lead{7. P95 latency}
+Total latency $\ell_{im}$ includes input preparation, model construction,
+optional hint generation and validation, search, solution extraction
+and final checks. Sort the times from fastest to slowest and use the
+nearest-rank percentile~\cite{quantiles}.
+\begin{equation}
+\label{eq:latency}
+  \mathrm{P95}_m=\ell_{(\lceil0.95N\rceil),m}.
+\end{equation}
+At least 95\% of runs finish within this time. Both timing metrics
+include unsuccessful searches. Total latency can exceed the search
+limit. It excludes startup, file access, weather requests and rendering.
+
+\lead{8. Scalability}
+The benchmark compares feasibility, optimality, gaps and runtime across
+size groups. This reveals whether larger inputs make it harder to find
+a route, prove optimality or both within the same time limit.
+
+\section{Experimental Environment}
+
+\begin{table}[H]
+\centering\small
+\caption{Settings and their role in the comparison.}
+\label{tab:environment}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+\textbf{Setting} & \textbf{Value} & \textbf{Purpose} \\
+\midrule
+Platform & macOS 27.2.1, ARM64, 8 logical CPUs, Python 3.12.5, OR-Tools 9.15.6755
+& Document the hardware and software for replication. \\
+Search & One worker, seed 0, 10-second limit, linearization level 1
+& Keep the search budget and solver settings identical. \\
+Gap limits & Relative 0, absolute 0.0001
+& Keep the stopping tolerance below one objective point. \\
+Randomization & Dataset seed 20261205, order seed 20261115
+& Reproduce the cases and their execution order. \\
+Run dates & Baseline on 11 December 2026, hinted CP-SAT on 16 December 2026
+& Flag a possible source of timing variation across days. \\
+\bottomrule
+\end{tabularx}
+\end{table}

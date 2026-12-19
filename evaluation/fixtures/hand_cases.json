@@ -1,0 +1,930 @@
+{
+  "schema_version": 1,
+  "description": "12 ca tổng hợp độc lập đã duyệt; mỗi ca chứa đầy đủ yêu cầu, địa điểm và ma trận di chuyển có hướng. Giờ HH:MM cùng ngày, chi phí VND.",
+  "cases": [
+    {
+      "id": "H01",
+      "title": "Cơ sở",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H02",
+      "title": "Ngân sách thiếu một đồng",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 99999,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H03",
+      "title": "Ngân sách bằng không",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 0,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H04",
+      "title": "Về đúng hạn 09:30",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "09:30",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H05",
+      "title": "Thiếu một phút để ghé hai điểm",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "09:29",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H06",
+      "title": "Chờ A mở cửa và chọn thứ tự B,A",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "09:40",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "09:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H07",
+      "title": "A đóng cửa sớm một phút",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "08:39",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H08",
+      "title": "Giới hạn di chuyển đúng 30 phút",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": 30
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H09",
+      "title": "Giới hạn di chuyển chỉ 29 phút",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": 29
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H10",
+      "title": "Giới hạn di chuyển bằng không",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": 0
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 10,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H11",
+      "title": "Chiều B về khách sạn dài hơn",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 100000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 10,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 10,
+          "A": 0,
+          "B": 10,
+          "C": 10
+        },
+        "B": {
+          "hotel": 80,
+          "A": 10,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 10,
+          "B": 10,
+          "C": 0
+        }
+      }
+    },
+    {
+      "id": "H12",
+      "title": "Di chuyển dài để nhận tiện ích cao hơn",
+      "request": {
+        "origin_id": "hotel",
+        "start": "08:00",
+        "end": "11:00",
+        "budget_vnd": 60000,
+        "interests": [
+          "culture",
+          "history"
+        ],
+        "max_travel_minutes": null
+      },
+      "places": [
+        {
+          "id": "A",
+          "name": "Địa điểm A",
+          "tags": [
+            "culture",
+            "history"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 60000
+        },
+        {
+          "id": "B",
+          "name": "Địa điểm B",
+          "tags": [
+            "culture"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        },
+        {
+          "id": "C",
+          "name": "Địa điểm C",
+          "tags": [
+            "nature"
+          ],
+          "open": "08:00",
+          "close": "11:00",
+          "visit_minutes": 30,
+          "ticket_vnd": 40000
+        }
+      ],
+      "travel_minutes": {
+        "hotel": {
+          "hotel": 0,
+          "A": 50,
+          "B": 10,
+          "C": 10
+        },
+        "A": {
+          "hotel": 50,
+          "A": 0,
+          "B": 50,
+          "C": 50
+        },
+        "B": {
+          "hotel": 10,
+          "A": 50,
+          "B": 0,
+          "C": 10
+        },
+        "C": {
+          "hotel": 10,
+          "A": 50,
+          "B": 10,
+          "C": 0
+        }
+      }
+    }
+  ]
+}

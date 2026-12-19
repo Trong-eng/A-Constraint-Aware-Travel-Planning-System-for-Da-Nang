@@ -1,0 +1,52 @@
+{
+  "air_distance_cells": 11025,
+  "axis_size": 105,
+  "coordinate_status": {
+    "source_pin": 56,
+    "verified": 48
+  },
+  "coordinates_sha256": "4e92b98229a59a9c33bb0ca3ae6d3072be59c28fc77fb9694cea8aabe720c99e",
+  "directed_off_diagonal": 10920,
+  "origin_id": "origin-ga-da-nang",
+  "places": 104,
+  "places_reachable_both_ways_from_origin": 100,
+  "places_with_car_routes": 100,
+  "point_issues": [
+    {
+      "name": "Cầu Vàng",
+      "place_id": "danang-3ffaaada77145b918c464fdca661518e",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Chùa Cầu Hội An",
+      "place_id": "danang-575931fe30265f16b439cfa1b31588dc",
+      "snap": {
+        "status": "no_car_access"
+      }
+    },
+    {
+      "name": "Cầu Nguyễn Văn Trỗi",
+      "place_id": "danang-6111930f514a56fc85a4f03595aec608",
+      "snap": {
+        "status": "no_car_access"
+      }
+    }
+  ],
+  "points_with_coordinates": 104,
+  "road_cells": {
+    "diagonal": 105,
+    "missing_coordinates": 0,
+    "no_car_route": 820,
+    "ok": 10100,
+    "service_error": 0,
+    "snap_unresolved": 0
+  },
+  "snap_status": {
+    "no_car_access": 3,
+    "snapped": 101
+  },
+  "snapshot_id": "b4-8e2fba578efd72824581fe19",
+  "total_cells": 11025
+}
