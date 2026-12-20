@@ -368,7 +368,7 @@ def _markdown(trials, summaries, info, figures):
         "",
         "Để đối chiếu một ca trong [trials.csv](trials.csv), dùng các công thức sau.",
         "",
-        "- **Điểm xếp lịch** `Z = (H + 1) × U − T`. H là số phút từ lúc xuất phát đến hạn về ga. "
+        "- **Điểm xếp lịch** `Z = H × U − T`. H là số phút từ lúc xuất phát đến hạn về ga. "
         "Công thức ưu tiên tổng điểm thưởng U, sau đó ưu tiên ít phút di chuyển T hơn. Chỉ so sánh Z cho cùng một đề bài.",
         "- **Gap tuyệt đối** bằng `B − Z`, với B là cận trên. **Gap tương đối** bằng `100 × (B − Z) / max(1, |Z|)` "
         "và có thể vượt 100%.",

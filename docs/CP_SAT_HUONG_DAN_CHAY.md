@@ -17,6 +17,8 @@ work=$(mktemp -d)
 echo "$work/run/summary.md"
 ```
 
+Với công thức hiện tại `Z = H × U − T`, cả hai lịch tối ưu có `U=5`, `T=30`. H01 có 180 phút nên đạt `Z=870`. H06 có 100 phút nên đạt `Z=470`. Bảng lưu trữ ở mục 2 bên dưới dùng trọng số cũ lớn hơn một đơn vị, nên mỗi điểm số cao hơn 5.
+
 Báo cáo nằm ở đường dẫn cuối cùng trên Terminal. Thư mục `trials/` bên cạnh báo cáo chứa nhật ký từng lượt. Để chạy giao diện có dữ liệu Đà Nẵng, xem [hướng dẫn demo](../README.md).
 
 ---

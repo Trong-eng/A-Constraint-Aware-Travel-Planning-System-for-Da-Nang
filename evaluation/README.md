@@ -77,7 +77,7 @@ done
   --greedy-dir "$work/greedy" --output-dir "$work/report"
 ```
 
-**Tạo lại báo cáo từ số đo đã lưu.** Đợt có gợi ý dùng bộ mã nguồn lưu kèm lần chạy baseline gốc trong `outputs/b5-v1-baseline-full/sources`. Chương trình kiểm tra SHA-256, cấu hình và thứ tự ca, xác minh lại từng lịch và đối chiếu tuyến Greedy với gợi ý trước khi xuất. Với ba bản lưu có sẵn trên máy, chỉ cần chạy lệnh sau vào một thư mục mới.
+**Tạo lại báo cáo từ số đo đã lưu.** Hai cấu hình CP-SAT dùng cùng phiên bản mã nguồn, được lưu trong thư mục `sources` của từng đợt chạy. Cả hai dùng `Z = H × U − T`. Không ghép kết quả từ các lần chạy có trọng số khác nhau. Chương trình kiểm tra SHA-256, cấu hình và thứ tự ca, xác minh lại từng lịch và đối chiếu tuyến Greedy với gợi ý trước khi xuất. Với ba bản lưu có sẵn trên máy, chỉ cần chạy lệnh sau vào một thư mục mới.
 
 ```sh
 .venv/bin/python -B -m evaluation.b5_comparison \
@@ -165,20 +165,20 @@ Dữ liệu được tự thiết kế, không lấy từ địa điểm thật.
 
 | Bài | Thay đổi từ H01 | U* | T* | Z* |
 | --- | --- | ---: | ---: | ---: |
-| H01 | Giữ nguyên; hai tuyến A→B/B→A đồng hạng | 5 | 30 | 875 |
-| H02 | Ngân sách 99.999 đ | 3 | 20 | 523 |
+| H01 | Giữ nguyên; hai tuyến A→B/B→A đồng hạng | 5 | 30 | 870 |
+| H02 | Ngân sách 99.999 đ | 3 | 20 | 520 |
 | H03 | Ngân sách 0 đ | 0 | 0 | 0 |
-| H04 | Hạn quay về 09:30 | 5 | 30 | 425 |
-| H05 | Hạn quay về 09:29 | 3 | 20 | 250 |
-| H06 | A mở 09:00, hạn quay về 09:40 | 5 | 30 | 475 |
-| H07 | A đóng 08:39 | 3 | 30 | 513 |
-| H08 | Giới hạn di chuyển 30 phút | 5 | 30 | 875 |
-| H09 | Giới hạn di chuyển 29 phút | 3 | 20 | 523 |
+| H04 | Hạn quay về 09:30 | 5 | 30 | 420 |
+| H05 | Hạn quay về 09:29 | 3 | 20 | 247 |
+| H06 | A mở 09:00, hạn quay về 09:40 | 5 | 30 | 470 |
+| H07 | A đóng 08:39 | 3 | 30 | 510 |
+| H08 | Giới hạn di chuyển 30 phút | 5 | 30 | 870 |
+| H09 | Giới hạn di chuyển 29 phút | 3 | 20 | 520 |
 | H10 | Giới hạn di chuyển 0 phút | 0 | 0 | 0 |
-| H11 | Chỉ B→hotel tăng thành 80 phút | 5 | 30 | 875 |
-| H12 | Ngân sách 60.000 đ; mọi chặng nối A với điểm khác là 50 phút theo cả hai chiều | 3 | 100 | 443 |
+| H11 | Chỉ B→hotel tăng thành 80 phút | 5 | 30 | 870 |
+| H12 | Ngân sách 60.000 đ; mọi chặng nối A với điểm khác là 50 phút theo cả hai chiều | 3 | 100 | 440 |
 
-Các giá trị trên là đáp án tính tay được ghi trước khi chạy oracle/solver. Mỗi bài lưu toàn bộ dữ liệu; các thay đổi không cộng dồn qua những bài khác. Trọng số luôn là H+1 theo khung giờ của từng bài, không theo giới hạn di chuyển.
+Mỗi bài có dữ liệu và đáp án tính tay riêng. Các thay đổi so với H01 độc lập với nhau. Điểm `Z = H × U − T` dùng toàn bộ số phút `H` từ lúc xuất phát đến hạn quay về. Giới hạn di chuyển chỉ là một ràng buộc. Chẳng hạn H08 cho phép lái xe tối đa 30 phút trong chuyến đi 180 phút, nên `Z = 180 × 5 − 30 = 870`.
 
 ### Chạy bộ kiểm thử tính tay
 
@@ -197,7 +197,7 @@ Mã thoát: **0** khi mọi bài có oracle khớp tính tay và đầu ra CP-SA
 
 `oracle.py` dùng thư viện chuẩn Python để kiểm tra độc lập với bộ lập lịch và OR-Tools. Với mỗi thứ tự ghé, oracle tìm khung sớm nhất đủ thời gian tham quan hoặc suất diễn đầu tiên khách đến kịp. Các khung của một địa điểm được sắp theo thời gian và không chồng lấn. Vì khách có thể chờ ở điểm kế tiếp, kết thúc sớm hơn luôn giữ được các lựa chọn còn lại. Oracle cộng điểm theo từng địa điểm, tính tiền một lần cho mỗi nhóm vé và kiểm tra từng chặng, kể cả đường về.
 
-Mọi tuyến ứng viên đều có bản ghi: tuyến, giờ, U/T/Z và lỗi ràng buộc nếu bị loại. H01 có 16 tuyến ứng viên, 10 tuyến hợp lệ gồm lịch rỗng, 2 tuyến tối ưu đồng hạng. Tối ưu được chọn theo Z=(H+1)U−T, tương đương ưu tiên U lớn nhất rồi T nhỏ nhất trong miền hiện tại.
+Mọi tuyến ứng viên đều có bản ghi: tuyến, giờ, U/T/Z và lỗi ràng buộc nếu bị loại. H01 có 16 tuyến ứng viên, 10 tuyến hợp lệ gồm lịch rỗng, 2 tuyến tối ưu đồng hạng. Mỗi lượt ghé cần ít nhất một phút, còn lịch rỗng có `T = 0`. Vì vậy `0 ≤ T ≤ H − 1` và tăng một điểm nguyên `U` luôn có lợi hơn mọi mức tiết kiệm thời gian lái xe. Khi `U` bằng nhau, tuyến có `T` nhỏ hơn đạt `Z` cao hơn.
 
 Runner kiểm tra **toàn bộ** đáp án tính tay và tuyến chứng minh trước khi gọi CP-SAT. Nếu có một bài lệch, tất cả lời gọi solver bị chặn; JSON vẫn lưu sai lệch để điều tra. Đáp án tay không được ghi lại từ kết quả chương trình.
 

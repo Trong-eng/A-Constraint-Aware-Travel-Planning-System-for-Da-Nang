@@ -3,217 +3,127 @@
 
 \section{Data Sources and Collection}
 
-The planner needs a physical destination for each possible stop. A tourism
-directory may list a festival and its host temple separately, even though
-both entries lead to the same place. Counting both as independent visits
-would allow a route to collect two rewards at one location.
+Da Nang FantastiCity and Du lịch Bản Địa provided 299 listings
+in total~\cite{fantasticity,localdata}. After checking locations and
+merging duplicates, the project retained 206 distinct places. Of the
+104 places with verified coordinates, hours and fees, 100 had car
+routes to and from Đà Nẵng Railway Station.
 
-The snapshot of 30 November 2026 combines two public sources. The
-FantastiCity map supplied 165 entries with attraction categories and map
-locations~\cite{fantasticity}. The Du lịch Bản Địa feed contributed 134
-entries, including Hàn Market and Cồn Market, together with alternative
-names and location descriptions~\cite{localdata}. The collection process
-checked each count against the total published by its source.
+\section{Solver Inputs}
 
-\begin{table}[H]
-\centering
-\caption{From source listings to candidates for 5 December 2026.}
-\label{tab:data-coverage}
-\small
-\begin{tabularx}{\linewidth}{@{}l r >{\raggedright\arraybackslash}X@{}}
-\toprule
-\textbf{Stage} & \textbf{Count} & \textbf{What each row represents} \\
-\midrule
-Collection & 299 & One listing from either tourism source. \\
-Reconciliation & 206 & One physical place with a persistent identifier. \\
-Enrichment & 104 & A place with coordinates, hours and admission data. \\
-Trip preparation & 100 & A candidate with car access in both directions from the station. \\
-\bottomrule
-\end{tabularx}
-\end{table}
+The solver reads a trip request, a list of destinations and a travel
+time matrix. The notation \texttt{...} marks omitted entries.
 
-The review compared names, addresses and locations. It merged 45 duplicate
-listings, excluded 34 entries outside the study area and set aside 14 for
-further verification. For example, the record for the Quán Thế Âm Festival
-links to Quán Thế Âm Pagoda. The reconciliation file retains the source
-identifiers and the reason for each decision.
-
-The project reviewed the 206 places for scheduling information and assembled
-an enriched catalog of 104. The reference fares apply to a Vietnamese
-adult who resides outside Đà Nẵng. Where several options exist, the
-catalog records the selected visit and its supporting evidence. Four
-places lack a usable round trip by car from Đà Nẵng Railway Station.
-The remaining 100 form the reference pool before the traveler's time
-limits, budget and weather conditions further restrict the choices.
-
-\clearpage
-\section{User Request Representation}
-
-The sample request in \texttt{data/request-example.json} describes a
-single day in local time. The traveler leaves the railway station at
-08:00 and must return there by 17:00. This gives the planner 540 minutes
-for driving, waiting and visiting attractions.
+\subsection{Trip Request (\texttt{request.json})}
 
 \begin{Verbatim}[fontsize=\small,frame=single,rulecolor=\color{Teal},framesep=5pt]
 {
-  "visit_date": "2026-12-05", "origin_id": "origin-ga-da-nang",
-  "start": "08:00", "end": "17:00", "budget_vnd": 200000,
+  "visit_date": "2026-12-05",
+  "origin_id": "origin-ga-da-nang",
+  "start": "08:00",
+  "end": "17:00",
+  "budget_vnd": 200000,
   "interests": ["history", "culture", "art"],
-  "visit_minutes": 45
+  "visit_minutes": 45,
+  "max_travel_minutes": 90
 }
 \end{Verbatim}
 
-The budget covers admission fees only. An optional
-\texttt{max\_travel\_minutes} field caps the sum of all driving times,
-including the return leg. The sample omits this field, so the return
-deadline limits the time available for travel. The parser converts clock
-times to minutes after midnight and checks that the departure precedes
-the deadline. A regular visit must last a positive whole number of minutes.
+The request defines the travel date, starting location, available
+time, admission budget, personal interests and visit duration.
+The trip starts and ends at the same location.
 
-\section{Destination Representation}
+The field \texttt{visit\_minutes} sets a positive whole number of minutes
+per regular visit. An optional driving limit, \texttt{max\_travel\_minutes},
+includes the return leg. Without this limit, travel and visits must still
+fit between departure and the return deadline.
+\clearpage
+\subsection{Candidate Destinations (\texttt{places.json})}
 
-Each enriched record links a stable \texttt{place\_id} to its source
-entries, coordinates, ticket conditions and opening schedules. The
-preparation step applies weekly schedules, seasonal rules and date
-exceptions to the requested day. A missing price remains unknown. Only
-a documented free admission can produce a zero ticket price.
+\begin{Verbatim}[fontsize=\small,frame=single,rulecolor=\color{Teal},framesep=5pt]
+[
+  {
+    "id": "danang-fe746df0b68a53858917bded1b79ae86",
+    "name": "Bảo tàng Đà Nẵng cơ sở 2",
+    "tags": ["culture", "history"], "ticket_vnd": 20000,
+    "open": "07:30", "close": "16:30", "visit_minutes": 45,
+    "windows": [["07:30", "11:30"], ["13:30", "16:30"]]
+  }, ...
+]
+\end{Verbatim}
+
+The planner matches \texttt{tags} against the traveler's interests.
+A visit must fit entirely within one opening window. Regular visits
+use the requested duration, while a \texttt{fixed\_start} performance
+occupies its full scheduled time slot.
+
+\subsection{Travel Time Matrix (\texttt{travel\_minutes.json})}
+
+\begin{Verbatim}[fontsize=\small,frame=single,rulecolor=\color{Teal},framesep=5pt]
+{
+  "origin-ga-da-nang": {
+    "origin-ga-da-nang": 0,
+    "danang-fe746df0b68a53858917bded1b79ae86": 52,
+    ...
+  },
+  "danang-fe746df0b68a53858917bded1b79ae86": {
+    "origin-ga-da-nang": 51,
+    "danang-fe746df0b68a53858917bded1b79ae86": 0,
+    ...
+  },
+  ...
+}
+\end{Verbatim}
+
+The outer key identifies the departure point and the inner key identifies
+the destination. The matrix includes the origin and all candidate places.
+For the reference request, this gives a $101 \times 101$ matrix.
+
+The Open Source Routing Machine (OSRM) estimates driving times using
+the OpenStreetMap road network~\cite{osrm,osm}. The planner rounds each
+duration up to a whole number of minutes. Travel times can differ by
+direction because of one-way streets and turn restrictions.
+
+\section{Weather Filtering with Open-Meteo}
+
+The web application uses Open-Meteo to retrieve hourly precipitation
+probabilities for each destination on the visit date~\cite{openmeteo}.
+It uses local time (\texttt{Asia/Ho\_Chi\_Minh}) and checks all 24 hourly
+values before planning.
+
+The application uses each destination's \texttt{id} to look up its
+\texttt{environment} category. Open-Meteo supplies the probabilities,
+and the planner applies a threshold of $50\%$.
 
 \begin{table}[H]
 \centering
-\caption{Fields retained in a destination record for the solver.}
-\label{tab:data-fields}
+\caption{Weather rules for the 100 reference destinations.}
+\label{tab:weather-rules}
 \small
-\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+\begin{tabularx}{\linewidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
 \toprule
-\textbf{Fields} & \textbf{Scheduling role} \\
+\textbf{Environment} & \textbf{Count} & \textbf{Scheduling rule} \\
 \midrule
-\texttt{id}, \texttt{name}, \texttt{tags} & Identify the stop and match its categories to interests. \\
-\texttt{open}, \texttt{close}, \texttt{windows} & Describe the intervals available for a complete visit. \\
-\texttt{last\_admission} & Restrict the latest entry where a cutoff applies. \\
-\texttt{access\_mode}, \texttt{visit\_minutes} & Distinguish a flexible visit from a fixed performance. \\
-\texttt{ticket\_vnd}, \texttt{ticket\_group} & Assign a fee and identify places sharing one ticket. \\
-\texttt{environment} & Classify indoor, outdoor and mixed sites in the demo. \\
+
+\texttt{indoor} & 22 &
+Visits take place indoors. Rain does not restrict opening hours. \\
+
+\texttt{outdoor} & 46 &
+Visits take place outdoors. Every hour overlapping the visit
+must have a rain probability of at most $50\%$. \\
+
+\texttt{mixed} & 32 &
+Visits include indoor and outdoor areas. The same threshold
+applies to the entire visit. \\
+
 \bottomrule
 \end{tabularx}
 \end{table}
 
-The field \texttt{windows} stores ordered pairs of local times. A single continuous interval can use \texttt{open} and \texttt{close}. The mode \texttt{fixed\_start} anchors the visit to an entire performance. Destinations sharing a \texttt{ticket\_group} are charged once across the route.
+For outdoor and mixed sites, the planner removes hours above $50\%$
+and drops any fixed-time performance that overlaps an excluded hour.
+Rain does not restrict driving or waiting.
 
-For example, the Đà Nẵng Museum of Fine Arts has all three tags in
-the request. A visit earns four points, one for the stop and three for
-the matches. The museum uses the requested 45 minutes. A performance
-with a fixed start instead occupies its full published time slot.
-
-\clearpage
-\section{Travel Time Matrix}
-
-The Open Source Routing Machine (OSRM) Table service computes driving
-times on an OpenStreetMap road network~\cite{osrm,osm}. The stored
-matrix has 105 rows and 105 columns, one for each of the 104 attractions
-and one for the station. Each row identifies a departure point and each
-column an arrival point. The car profile excludes ferries. The resulting
-times describe the saved road network without live traffic updates.
-
-For a reachable leg from \(i\) to \(j\), the planner converts the OSRM
-duration \(d_{ij}\) in seconds to \(\tau_{ij}=\lceil d_{ij}/60\rceil\)
-minutes. Rounding up each leg prevents the schedule from gaining time
-by dropping fractional minutes. A one-way street or a turn restriction
-can change the route in the opposite direction.
-
-\begin{table}[H]
-\centering
-\caption{Two directions of the same trip in the stored OSRM matrix.}
-\label{tab:data-directed}
-\small
-\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
-\toprule
-\textbf{Directed leg} & \textbf{Meters} & \textbf{Seconds} & \textbf{Minutes} \\
-\midrule
-APEC Park \(\rightarrow\) Hàn Market & 1,262.7 & 101.7 & 2 \\
-Hàn Market \(\rightarrow\) APEC Park & 1,402.0 & 123.5 & 3 \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-The illustrated round trip takes five minutes. Copying the outward
-duration to the return leg would leave the schedule one minute short.
-The diagonal is zero. For a trip lasting \(H\) minutes, the exporter
-assigns \(H+1\) to a confirmed unavailable car route. Unresolved
-coordinates or service errors halt the export for the affected input.
-
-\section{Weather Data Acquisition and Processing}
-
-The web demonstration obtains hourly precipitation probabilities from
-Open-Meteo~\cite{openmeteo}. It submits the coordinates of all 100
-reference attractions in one request using the local time zone
-(\texttt{Asia/Ho\_Chi\_Minh}). The value stamped 15:00 describes the
-hour from 14:00 to 15:00. Reading from 01:00 through midnight of the
-following day therefore provides the 24 hourly intervals for the visit
-date.
-
-The server checks the location order, time zone, units and completeness
-of the response. It reuses a valid forecast for the same date and
-coordinates for 15 minutes. If it cannot obtain a complete forecast
-after the cached data expire, it stops the request and reports the
-problem to the traveler.
-
-\clearpage
-\lead{How precipitation affects visit windows}
-The demonstration classifies 46 attractions as outdoor, 32 as mixed
-and 22 as indoor. For a visit to place \(i\) from minute \(s\) until
-minute \(e\), let \(p_{ih}\) be the forecast percentage for local hour
-\(h\). An outdoor or mixed visit must satisfy
-\[
-  \max_{\{h:\,[60h,\,60(h+1))\,\cap\,[s,e)\ne\varnothing\}} p_{ih}
-  \ \leq\ 50\%.
-\]
-The rule covers every hour touched by the visit. Exactly 50\% remains admissible. The chosen threshold is a project policy, while the forecast provides the input probability. Indoor visits, travel
-and waiting are exempt. The filter splits opening windows around wet
-hours and removes any fixed performance that overlaps one.
-
-The forecast retrieved on 16 December 2026 for 21 December illustrates
-the boundary. At Phạm Văn Đồng Beach, the probability was 50\% from
-14:00 to 15:00 and 51\% in the next hour. A 60-minute visit starting at
-14:00 could finish exactly at 15:00. Extending it by one minute ruled
-out the beach, and the planner selected the Museum of Fine Arts.
-
-\section{Final Solver Input Preparation}
-
-The preparation step checks the request, selects the applicable tickets
-and hours, and looks up the directed travel times by identifier. The
-meeting point remains in the matrix for departure and return. It earns
-no reward and incurs no admission fee.
-
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[
-  box/.style={draw=Teal,fill=Fog,rounded corners=2pt,line width=.6pt,
-    align=center,text=Ink,font=\small,inner sep=4pt,minimum height=11mm},
-  flow/.style={-{Stealth[length=2mm]},draw=Teal,line width=.8pt},
-  optional/.style={flow,dashed,draw=Rust}]
-  \node[box,text width=33mm] (request) at (0,0) {Trip request};
-  \node[box,text width=44mm] (project) at (5.25,0) {Apply dated rules\\and select candidates};
-  \node[box,text width=38mm] (output) at (10.8,0) {Request, places\\and travel times};
-  \node[box,text width=33mm] (catalog) at (0,-1.8) {Catalog and\\OSRM matrix};
-  \node[box,text width=44mm,fill=Sand,draw=Rust] (weather) at (5.25,-1.8)
-    {Hourly weather filter\\\footnotesize Web demonstration only};
-  \node[box,text width=38mm,fill=Teal,text=white] (solver) at (10.8,-1.8)
-    {Greedy hint\\and CP-SAT};
-  \draw[flow] (request) -- (project);
-  \draw[flow] (catalog.east) -- ++(.45,0) |- ([yshift=-3mm]project.west);
-  \draw[optional] (weather) -- (project);
-  \draw[flow] (project) -- (output);
-  \draw[flow] (output) -- (solver);
-\end{tikzpicture}
-\caption{Input preparation for the web planner. The dashed arrow marks
-the weather step omitted from the benchmark.}
-\label{fig:data-pipeline}
-\end{figure}
-
-The native interface accepts three objects, \texttt{request.json},
-\texttt{places.json} and \texttt{travel\_minutes.json}. The demonstration
-passes their equivalents in memory. Greedy and CP-SAT use the same filtered
-windows. A separate check compares the returned visits with the original
-hours and hourly forecasts. The 300 benchmark cases keep the railway
-station as their origin and exclude weather, so every method receives
-the same saved inputs for a given case.
+The greedy algorithm and CP-SAT use the same filtered windows in the
+web application. The benchmark excludes live forecasts so that both
+configurations receive the same inputs on every run.

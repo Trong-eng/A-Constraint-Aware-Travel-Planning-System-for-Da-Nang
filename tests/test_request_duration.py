@@ -9,7 +9,7 @@ from evaluation.cp_sat.run import run_one
 from travel_planner.models import InputError, Place, TripRequest
 from travel_planner.solver import plan_trip
 from travel_planner.validator import validate_plan
-from evaluation.oracle import evaluate_route
+from evaluation.oracle import evaluate_route, exhaustive_optimum
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -97,6 +97,23 @@ class RequestDurationTests(unittest.TestCase):
         checked = evaluate_route(case, ["0"])
         self.assertIn("last_admission:0", checked["errors"])
         self.assertEqual(checked["return_minutes"], plan.return_minutes)
+
+    def test_one_minute_visit_beats_maximum_driving_savings(self):
+        # H=120. Stop 0 uses 119 minutes of travel, stop 1 uses zero.
+        # Either order needs at least 119 minutes of travel plus two visits.
+        case = make_case(1, count=2, leg=60)
+        case["travel_minutes"]["0"]["station"] = 59
+        case["travel_minutes"]["station"]["1"] = case["travel_minutes"]["1"]["station"] = 0
+        case["places"][0]["tags"] = ["culture"]
+        for interests, route, score in [(["culture"], ["0"], 121), ([], ["1"], 120)]:
+            with self.subTest(interests=interests):
+                case["request"]["interests"] = interests
+                optimum = exhaustive_optimum(case)
+                self.assertEqual((optimum["route"], optimum["objective"]), (route, score))
+                row, _ = run_one(case, "hint", 0, 2, optimum=optimum)
+                self.assertEqual(row["oracle_assessment"]["conclusion"], "optimal_match")
+                self.assertEqual(row["plan"]["solver"]["utility_weight"], 120)
+                self.assertEqual((row["hint"]["route"], row["hint"]["objective"]), (route, score))
 
     def test_explicit_invalid_request_durations_are_rejected(self):
         for invalid in (0, -1, True, "45", 45.0, None):

@@ -32,22 +32,22 @@ class B5MetricTests(unittest.TestCase):
     def setUpClass(cls):
         cls.case = hand_case()
         cls.valid, _ = run_one(cls.case, "baseline", 0, 1)
-        if (cls.valid["status"], cls.valid["Z"]) != ("OPTIMAL", 875):
-            raise AssertionError("Independent hand fixture H01 must give a proved Z of 875")
+        if (cls.valid["status"], cls.valid["Z"]) != ("OPTIMAL", 870):
+            raise AssertionError("Independent hand fixture H01 must give a proved Z of 870")
 
     def test_proof_and_relative_gap_match_hand_calculation(self):
         optimal = make_trial(self.case, self.valid)
-        self.assertEqual((optimal["U"], optimal["T"], optimal["Z"]), (5, 30, 875))
+        self.assertEqual((optimal["U"], optimal["T"], optimal["Z"]), (5, 30, 870))
         self.assertTrue(optimal["optimal"])
         self.assertEqual((optimal["gap_absolute"], optimal["gap_percent"]), (0, 0))
 
         row = copy.deepcopy(self.valid)
-        row.update(status="FEASIBLE", exact_optimal=False, bound=1050, gap_absolute=175, gap_relative=0.2)
-        row["plan"]["solver"].update(status="FEASIBLE", optimal=False, best_objective_bound=1050)
+        row.update(status="FEASIBLE", exact_optimal=False, bound=1044, gap_absolute=174, gap_relative=0.2)
+        row["plan"]["solver"].update(status="FEASIBLE", optimal=False, best_objective_bound=1044)
         feasible = make_trial(self.case, row)
         self.assertTrue(feasible["feasible"])
         self.assertFalse(feasible["optimal"])
-        self.assertEqual((feasible["gap_absolute"], feasible["gap_percent"]), (175, 20))
+        self.assertEqual((feasible["gap_absolute"], feasible["gap_percent"]), (174, 20))
 
     def test_unknown_observed_bound_and_failed_run_stay_in_the_denominators(self):
         unknown_row = {
@@ -75,7 +75,7 @@ class B5MetricTests(unittest.TestCase):
         self.assertEqual((totals["runs"], totals["known_count"], totals["feasible_count"]), (3, 3, 1))
         self.assertEqual(totals["feasibility_rate"], 1 / 3)
         self.assertEqual(totals["optimality_rate"], 1 / 3)
-        self.assertEqual(totals["z_median"], 875)
+        self.assertEqual(totals["z_median"], 870)
         self.assertEqual((totals["gap_count"], totals["solve_count"], totals["latency_count"]), (1, 2, 2))
         self.assertEqual((totals["error_count"], totals["unchecked_count"]), (1, 2))
 
@@ -122,8 +122,8 @@ class B5MetricTests(unittest.TestCase):
         self.assertEqual(totals["violation_counts"]["budget"], 1)
 
     def test_tampered_score_is_detected_even_if_runner_lists_no_metadata_errors(self):
-        # U=6, T=30, Z=1056 are internally consistent, but the returned route only earns U=5.
-        row = {**self.valid, "U": 6, "Z": 1056, "bound": 1056, "metadata_errors": []}
+        # U=6, T=30, Z=1050 are internally consistent, but the returned route only earns U=5.
+        row = {**self.valid, "U": 6, "Z": 1050, "bound": 1050, "metadata_errors": []}
         trial = make_trial(self.case, row)
         self.assertTrue(trial["feasible"])
         self.assertTrue(trial["metadata_errors"])
@@ -153,7 +153,7 @@ class B5MetricTests(unittest.TestCase):
         for line, name, result in zip(lines, (
             "Feasibility Rate", "Constraint Violations", "Objective Value", "Optimality Gap",
             "Optimality Rate", "Solving Time", "P95 Latency", "Scalability",
-        ), ("75%", "0 lỗi", "875", "0%", "75%", "5,125 giây", "10,2 giây", "100% → 100% → 50%")):
+        ), ("75%", "0 lỗi", "870", "0%", "75%", "5,125 giây", "10,2 giây", "100% → 100% → 50%")):
             self.assertIn(name, line)
             self.assertIn(result, line.split("|")[3])
         self.assertIn("0,01 → 0,25 → 10 giây", lines[-1])

@@ -60,20 +60,22 @@ Giao diện **React + Leaflet** gửi biểu mẫu tới **FastAPI**. Máy chủ
 
 ## Kết quả trên 300 ca
 
-Khi thêm gợi ý Greedy, CP-SAT tìm được **300/300 lịch hợp lệ**, tăng 60 lịch so với bản gốc. Trong 240 ca cả hai cùng có lịch, bản có gợi ý đạt điểm cao hơn ở 30 ca, bằng ở 201 ca và thấp hơn ở 9 ca.
+Khi thêm gợi ý Greedy, CP-SAT tìm được **300/300 lịch hợp lệ**, tăng 56 lịch so với bản gốc. Trong 244 ca cả hai cùng có lịch, bản có gợi ý đạt điểm cao hơn ở 33 ca, bằng ở 199 ca và thấp hơn ở 12 ca.
 
 | Chỉ số | CP-SAT gốc | CP-SAT + Greedy Hint | Greedy chạy riêng |
 | --- | ---: | ---: | ---: |
-| Tỷ lệ có lịch hợp lệ | 80% | 100% | 100% |
-| Số vi phạm ràng buộc | 0 trên 240 lịch | 0 trên 300 lịch | 0 trên 300 lịch |
-| Điểm mục tiêu Z trung vị | 2.448 | 2.851,5 | 2.800,5 |
-| Khoảng cách tới cận trên trung vị | 0% | 0% | — |
-| Tỷ lệ chứng minh tối ưu | 59% | 59,33% | — |
-| Thời gian giải trung vị | 0,2042 giây | 0,2055 giây | 0,0013 giây |
-| Thời gian xử lý P95 | 10,0891 giây | 10,1577 giây | 0,0593 giây |
-| Tỷ lệ có lịch theo nhóm nhỏ → vừa → lớn | 100% → 89% → 51% | 100% → 100% → 100% | 100% → 100% → 100% |
+| Tỷ lệ có lịch hợp lệ | 81,33% | 100% | 100% |
+| Số vi phạm ràng buộc | 0 trên 244 lịch | 0 trên 300 lịch | 0 trên 300 lịch |
+| Điểm mục tiêu Z trung vị¹ | 2.439,5 | 2.461 | 2.147 |
+| Khoảng cách tới cận trên trung vị¹ | 0% | 0% | — |
+| Tỷ lệ chứng minh tối ưu | 59% | 58,67% | — |
+| Thời gian giải trung vị | 0,1829 giây | 0,1515 giây | 0,0013 giây |
+| Thời gian xử lý P95 | 10,0888 giây | 10,1563 giây | 0,0567 giây |
+| Tỷ lệ có lịch theo nhóm nhỏ → vừa → lớn | 100% → 88% → 56% | 100% → 100% → 100% | 100% → 100% → 100% |
 
-Bộ thử nghiệm cố định điểm đi và về tại ga, dùng cùng 300 yêu cầu và **không xét thời tiết**. Hai cấu hình CP-SAT có 10 giây giải mỗi ca. P95 tính cả chuẩn bị và kiểm tra kết quả. Z và khoảng cách tới cận trên chỉ tính trên những ca có số đo, nên cần ghép cùng mã ca để so chất lượng. Greedy chạy riêng không tự chứng minh tối ưu hoặc tính cận trên.
+¹ Để so sánh công bằng, các trung vị Z và gap ở đây cùng dùng 244 yêu cầu có lịch từ cả ba phương pháp. Điểm `Z = H × U − T` ưu tiên tổng điểm thưởng U, sau đó chọn lịch ít phút lái xe T hơn. Mỗi lượt ghé mất ít nhất một phút trong quỹ thời gian H. Greedy chạy riêng không tính cận trên hay chứng minh tối ưu.
+
+Bộ thử nghiệm dùng 300 yêu cầu xuất phát và quay về Ga Đà Nẵng, **không xét thời tiết**. Hai cấu hình CP-SAT có 10 giây tìm kiếm mỗi ca. Thời gian toàn trình tính cả chuẩn bị và kiểm tra kết quả. P95 dùng cả 300 lượt của từng phương pháp, kể cả lượt chưa tìm được lịch.
 
 [Báo cáo và biểu đồ](evaluation/results/b5-v1-comparison/report.md) · [Đối chiếu từng ca](evaluation/results/b5-v1-comparison/paired.csv) · [Hướng dẫn chạy lại](evaluation/README.md#so-sánh-greedy-và-cp-sat-trên-300-ca)
 

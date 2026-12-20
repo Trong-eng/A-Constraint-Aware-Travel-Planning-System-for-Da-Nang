@@ -22,7 +22,7 @@ class GreedyBenchmarkTests(unittest.TestCase):
                 patch.object(DayTripPlanner, "solve", side_effect=AssertionError):
             row = run_one(case)
             trial = _checked_trial(case, row)
-        self.assertEqual((trial["U"], trial["T"], trial["Z"]), (5, 30, 875))
+        self.assertEqual((trial["U"], trial["T"], trial["Z"]), (5, 30, 870))
         self.assertTrue(trial["feasible"])
         self.assertFalse(trial["optimal"])
         for key in ("bound", "gap_percent", "gap_absolute"):
@@ -43,7 +43,7 @@ class GreedyBenchmarkTests(unittest.TestCase):
         changed = copy.deepcopy(row)
         changed["plan"]["stops"][0]["arrival"] = "08:01"
         self.assertTrue(validate_stored_plan(case, changed["plan"]))
-        for bad in (changed, {**row, "Z": 876}, {**row, "bound": 875},
+        for bad in (changed, {**row, "Z": 871}, {**row, "bound": 870},
                     {**row, "metrics": {"solve_seconds": 1, "total_seconds": 0.9}}):
             with self.assertRaises(ValueError):
                 _checked_trial(case, bad)

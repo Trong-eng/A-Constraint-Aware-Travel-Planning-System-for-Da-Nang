@@ -3,333 +3,434 @@
 
 \section{Mathematical Notation}
 
-A traveler leaves a meeting point, visits a subset of the available attractions,
-and returns to the same point within one day. Choosing the stops and their order
-together matters. An affordable museum visit can still make the traveler miss
-the last performance of the day.
+The planner chooses which attractions to visit and in what order.
+Let $P=\{1,\ldots,n\}$ index attractions by identifier. Node $0$ is the
+origin, with no reward or admission fee. The directed graph has
+nodes $V=\{0\}\cup P$ and arcs $A=\{(i,j)\in V^2\mid i\ne j\}$.
 
-Let $P=\{1,\ldots,n\}$ index the candidate attractions in increasing order of
-identifier. The meeting point is node $0$. The directed graph has nodes
-$V=\{0\}\cup P$ and arcs $A=\{(i,j)\in V^2\mid i\ne j\}$. Node $0$ earns no
-reward and incurs no admission charge. Times are integer minutes after midnight.
+Times are integer minutes after midnight. In the web application, the
+windows already reflect the weather rules in Chapter~3.
 
 \begin{table}[H]
 \centering
-\caption{Inputs for one planning request.}
-\label{tab:model-inputs}
 \small
-\renewcommand{\arraystretch}{1.16}
-\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\caption{Model inputs for one trip.}
+\label{tab:model-inputs}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
 \toprule
-Symbol & Meaning \\
+\textbf{Symbol} & \textbf{Meaning} \\
 \midrule
-$S,E,H$ & Departure, return deadline and available time $H=E-S>0$. \\
-$\tau_{ij}$ & Travel minutes from $i$ to $j$. The two directions can differ. \\
-$K_i,\ [o_{ik},c_{ik}]$ & Ordered, non-overlapping opening periods or shows at $i$. \\
-$d_i,\ L_i$ & Standard visit duration and latest admission, with $L_i=+\infty$ if absent. \\
-$I,\ F_i$ & Sets of traveler interests and attraction tags, respectively. \\
-$P_0,\ p_i$ & Attractions with individual admission and their prices in VND. \\
-$\mathcal G,\ P_g,\ p_g$ & Ticket groups, members of group $g$ and its shared price in VND. \\
-$B,\ M$ & Admission budget in VND and optional limit on travel minutes. \\
+
+$S,E,H$ &
+Departure time, return deadline and trip duration $H=E-S>0$. \\
+
+$\tau_{ij}$ &
+Driving time from $i$ to $j$, possibly different from $\tau_{ji}$. \\
+
+$K_i,[o_{ik},c_{ik}]$ &
+Indices and endpoints of ordered, non-overlapping windows at $i$. \\
+
+$d_i,L_i$ &
+Regular visit duration and last admission time
+($+\infty$ if absent). \\
+
+$I,F_i$ &
+Traveler interests and tags of attraction $i$. \\
+
+$P_0,p_i$ &
+Individually ticketed attractions and their admission fees. \\
+
+$\mathcal G,P_g,p_g$ &
+Ticket groups, members of group $g$ and its shared fee. \\
+
+$B,M$ &
+Admission budget in VND and optional driving limit in minutes. \\
+
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \section{Decision Variables}
 
-Binary variables $x_i$ and $y_{ij}$ select visits and directed legs. The flag
-$e$ identifies an empty trip. A group indicator $q_g$ records whether a shared
-ticket is required. For attractions with several periods or a fixed show,
-$s_{ik}$ selects period $k$. Each of these variables takes a value in $\{0,1\}$.
-
-For every $i\in P$, integer variables $a_i$, $t_i$ and $f_i$ denote arrival,
-start of service and finish. They lie in $[S,E]$, as does the return time $r$.
-The difference $t_i-a_i$ gives the wait at a selected stop. A continuous visit
-with one opening period uses an auxiliary integer $h_i$ for the earliest start.
-The model needs $n(n+1)$ directed arc variables, including both legs between
-each attraction and the meeting point.
-
-\clearpage
-\section{Objective Function}
-
-The planner ranks feasible itineraries first by total utility $U$ and then by
-travel time $T$. Each visit earns one point, plus one for every distinct tag
-shared with the traveler's interests. The model uses the integer objective
-\begin{equation}
-\label{eq:trip-objective}
-\begin{gathered}
- u_i=1+|I\cap F_i|,\qquad
- U=\sum_{i\in P}u_i x_i,\qquad
- T=\sum_{(i,j)\in A}\tau_{ij}y_{ij},\\
- \max\ Z=(H+1)U-T.
-\end{gathered}
-\end{equation}
-
-\noindent\textbf{Why the weight is sufficient.}
-Every feasible itinerary spends at most $H$ minutes traveling because visits
-and waiting consume nonnegative time within the same horizon. For any two
-itineraries $A_1$ and $A_2$ for the same request, if $U_1>U_2$, integrality
-gives $U_1-U_2\geq 1$. Hence
-\begin{equation}
-\label{eq:priority-proof}
- Z_1-Z_2=(H+1)(U_1-U_2)-(T_1-T_2)\geq(H+1)-H=1.
-\end{equation}
-When $U_1=U_2$, the route with fewer travel minutes wins. Two routes with
-equal $U$ and $T$ can differ in cost, waiting time and return time.
-
-\medskip
-\noindent\textbf{What the score represents.}
-The base point rewards each additional visit. With no declared interests, maximizing $U$
-maximizes the number of visits. Four stops with no matching tags earn four
-points, ahead of one stop matching two tags. This trade-off follows from
-equal weights and additive rewards. The score measures the specified
-preference rule, and its relationship to traveler satisfaction remains an
-empirical question.
-
-\section{Constraint Formulation}
-
-\noindent\textbf{One closed route.}
-The CP-SAT \texttt{add\_circuit} constraint receives each arc $(i,j,y_{ij})$
-and a self-loop for every node \cite{cpsatproto}. An omitted attraction uses
-the literal $\neg x_i$ on its loop. The meeting point uses $e$. Two implications
-link that loop to the number of visits.
-\begin{equation}
-\label{eq:empty-route}
- e=1\ \Longrightarrow\ \sum_{i\in P}x_i=0,\qquad
- e=0\ \Longrightarrow\ \sum_{i\in P}x_i\geq 1.
-\end{equation}
-The circuit gives each selected attraction one incoming and one outgoing leg.
-All selected legs form a single cycle through node $0$, excluding disconnected
-subtours and repeat visits. The empty solution activates every self-loop.
-
-\clearpage
-\lead{Arrival and return}
-The traveler leaves each attraction as soon as the visit ends. A selected
-leg fixes the next arrival exactly. The separate return variable $r$ lets the
-same physical node represent departure and arrival at different times.
-\begin{equation}
-\label{eq:time-propagation}
-\begin{aligned}
- y_{0j}=1 &\ \Longrightarrow\ a_j=S+\tau_{0j} &&(j\in P),\\
- y_{ij}=1 &\ \Longrightarrow\ a_j=f_i+\tau_{ij} &&(i,j\in P,\ i\ne j),\\
- y_{i0}=1 &\ \Longrightarrow\ r=f_i+\tau_{i0} &&(i\in P).
-\end{aligned}
-\end{equation}
-The domain of $r$ enforces $r\leq E$. An empty route has $r=S$. An omitted
-attraction has $a_i=t_i=f_i=S$.
-
-\medskip
-\noindent\textbf{Opening periods and admission.}
-For continuous access, $d_i$ comes from the request when supplied and otherwise
-from the attraction. With one period, $h_i=\max(a_i,o_{i1})$. A selected
-visit starts at $h_i$, satisfies $t_i\leq L_i$, and finishes at
-$f_i=t_i+d_i\leq c_{i1}$. A visit may finish after the last admission time.
-
-For multiple periods or fixed shows, set $d_{ik}=d_i$ for continuous access
-and $d_{ik}=c_{ik}-o_{ik}$ for a show. Define the latest admissible arrival
-$b_{ik}=\min(c_{ik}-d_{ik},L_i)$. Disable a period if $b_{ik}<o_{ik}$.
-Let $b^-_{ik}$ be the latest admissible arrival of the preceding usable
-period, or $-1$ for the first. The active slot satisfies
-\begin{equation}
-\label{eq:slot-selection}
- \sum_{k\in K_i}s_{ik}=x_i,\qquad
- s_{ik}=1\ \Longrightarrow\ b^-_{ik}<a_i\leq b_{ik}.
-\end{equation}
-For continuous access, the chosen period gives $t_i=\max(a_i,o_{ik})$ and
-$f_i=t_i+d_i$. For a show, $t_i=o_{ik}$ and $f_i=c_{ik}$. Choosing the
-earliest usable period preserves subsequent options because periods are
-ordered and each leg has a fixed duration. An earlier arrival can always wait.
-
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\footnotesize]
-  \fill[Teal!14] (0,0) rectangle (3.6,.6);
-  \fill[Sand] (3.6,0) rectangle (10.8,.6);
-  \fill[Teal!14] (10.8,0) rectangle (14.4,.6);
-  \fill[Teal] (10.8,0) rectangle (13.5,.6);
-  \node[Ink] at (1.8,.3) {Open};
-  \node[Ink] at (7.2,.3) {Midday closure};
-  \node[white] at (12.15,.3) {Visit};
-  \draw[Ink] (0,0) -- (14.4,0);
-  \foreach \x/\t in {2.4/11:10,3.6/11:30,10.8/13:30,13.5/14:15}{
-    \draw[Ink] (\x,0) -- (\x,-.10);
-    \node[below,Ink,inner sep=2pt] at (\x,-.10) {\t};
-  }
-  \draw[Rust,thick] (2.4,0) -- (2.4,.96);
-  \node[above,Rust,inner sep=2pt] at (2.4,.96) {Arrival};
-  \draw[<->,Rust,>=Stealth] (2.50,.83) -- node[above] {140 minutes of waiting} (10.8,.83);
-\end{tikzpicture}
-\caption{At Hoàng Sa Exhibition House, only 20 minutes remain before closing.
-A 45-minute visit fits in the afternoon period.}
-\label{fig:morning-closure}
-\end{figure}
-
-A scheduled show uses the same test with a different duration. Since $d_{ik}=c_{ik}-o_{ik}$, its latest possible arrival is the published start, subject to last admission. Arriving one minute later forces the next eligible show. A traveler who arrives early waits until the show begins. This prevents the requested duration for ordinary visits from shortening a scheduled event.
-
-\clearpage
-\lead{Shared admission and travel limits}
-Each attraction belongs either to $P_0$ or to exactly one ticket group.
-All members of a group must agree on its price. The solver charges the group
-once whenever at least one member appears in the route.
-\begin{equation}
-\label{eq:ticket-budget}
- q_g=\max_{i\in P_g}x_i,\qquad
- \sum_{i\in P_0}p_i x_i+\sum_{g\in\mathcal G}p_g q_g\leq B.
-\end{equation}
-For example, visiting all four sites covered by the Thủy Sơn ticket costs
-VND~40,000 in the project data. The itinerary assigns the charge to the first
-of those stops and records zero at the other three. Each stop still earns its
-own utility. The budget covers admission only.
-
-When a traveler supplies a travel limit $M$, the planner requires
-$T\leq\min(M,H)$. The sum in Equation~\eqref{eq:trip-objective} includes
-the trip back to the meeting point. Time spent waiting or visiting counts
-against the return deadline but leaves the travel allowance unchanged.
-
-\section{Baseline CP-SAT Approach}
-
-The baseline builds the integer model in OR-Tools and starts CP-SAT with no
-initial itinerary \cite{ortools,perron2023}. The solver searches for feasible
-assignments while tightening an upper bound on $Z$. Each improvement supplies
-a new incumbent. Finding a good incumbent and proving that no higher score
-is possible are separate tasks.
-
 \begin{table}[H]
 \centering
-\caption{How the planner interprets a completed search.}
-\label{tab:planner-status}
 \small
-\renewcommand{\arraystretch}{1.20}
-\begin{tabularx}{\linewidth}{@{}ll>{\raggedright\arraybackslash}X@{}}
+\caption{Decision variables and their domains.}
+\label{tab:model-variables}
+\begin{tabularx}{\linewidth}{@{}llY@{}}
 \toprule
-Solver status & Visits & Interpretation for the traveler \\
+\textbf{Variable} & \textbf{Domain} & \textbf{Meaning} \\
 \midrule
-\texttt{OPTIMAL} & At least one & The route achieves the best possible model score. \\
-\texttt{FEASIBLE} & At least one & A valid route is available. A better one may exist. \\
-\texttt{OPTIMAL} & None & No route with a visit meets all requirements. \\
-\texttt{FEASIBLE} & None & Only an empty route has been found so far. \\
-\texttt{UNKNOWN} & Unresolved & Search ended without a confirmed solution. \\
+
+$x_i$ & $\{0,1\}$ &
+1 if the traveler visits attraction $i$. \\
+
+$y_{ij}$ & $\{0,1\}$ &
+1 if the route goes directly from $i$ to $j$. \\
+
+$e$ & $\{0,1\}$ &
+1 if the route contains no visits. \\
+
+$q_g$ & $\{0,1\}$ &
+1 if the trip requires the shared ticket for group $g$. \\
+
+$s_{ik}$ & $\{0,1\}$ &
+1 if the visit to $i$ uses window $k$. \\
+
+$a_i,t_i,f_i$ & $[S,E]\cap\mathbb Z$ &
+Arrival, visit start and finish at $i$. \\
+
+$r$ & $[S,E]\cap\mathbb Z$ &
+Return time at the origin. \\
+
+$h_i$ & $[0,1439]\cap\mathbb Z$ &
+Earliest start for a regular visit with one window. \\
+
 \bottomrule
 \end{tabularx}
 \end{table}
 
-The empty route scores zero. Equation~\eqref{eq:priority-proof} implies a
-positive score for every route with at least one visit. This makes an optimal
-empty route a certificate that no visit is possible. Since the model always
-admits the empty assignment, the planner treats \texttt{INFEASIBLE} and
-\texttt{MODEL\_INVALID} as errors requiring investigation.
+The model has $n(n+1)$ directed travel variables. Waiting time at a
+selected stop is $t_i-a_i$. Only multi-window visits and fixed
+performances require $s_{ik}$.
 
 \clearpage
+
+\section{Objective Function}
+
+Each visit earns one point plus one per distinct matching interest.
+Let $U$ be total utility and $T$ total driving time.
+
+\begin{equation}
+\label{eq:trip-objective}
+\begin{gathered}
+u_i=1+|I\cap F_i|,\qquad
+U=\sum_{i\in P}u_i x_i,\qquad
+T=\sum_{(i,j)\in A}\tau_{ij}y_{ij},\\
+\max\ Z=HU-T.
+\end{gathered}
+\end{equation}
+
+Every visit takes at least one whole minute. A nonempty route therefore
+leaves at most $H-1$ minutes for driving. An empty route has $T=0$.
+Thus $0\leq T\leq H-1$. For two routes on the same request,
+$U_1>U_2$ implies $U_1-U_2\geq 1$ because rewards are integers. Hence
+
+\begin{equation}
+\label{eq:priority-proof}
+Z_1-Z_2=H(U_1-U_2)-(T_1-T_2)
+\geq H-(H-1)=1.
+\end{equation}
+
+One extra utility point therefore outweighs any saving in driving time.
+When utility is equal, the route with less driving wins.
+
+\section{Constraint Formulation}
+
+\lead{1. One closed route}
+
+\begin{equation}
+\label{eq:empty-route}
+\begin{gathered}
+\mathcal A=\{(i,j,y_{ij}):(i,j)\in A\}
+\cup\{(i,i,1-x_i):i\in P\}
+\cup\{(0,0,e)\},\\
+\operatorname{Circuit}(\mathcal A),\qquad
+e=1\iff\sum_{i\in P}x_i=0.
+\end{gathered}
+\end{equation}
+
+Each triple gives the start node, end node and activation flag of an arc.
+A self-loop skips a node. The origin can be skipped only on an empty trip.
+For any nonempty trip, \texttt{add\_circuit} forms a single cycle through
+the origin and each selected attraction exactly once~\cite{cpsatproto}.
+
+\lead{2. Arrival and return times}
+
+\begin{equation}
+\label{eq:time-propagation}
+\begin{aligned}
+y_{0j}=1 &\implies a_j=S+\tau_{0j}
+&&(j\in P),\\
+y_{ij}=1 &\implies a_j=f_i+\tau_{ij}
+&&(i,j\in P,\ i\ne j),\\
+y_{i0}=1 &\implies r=f_i+\tau_{i0}\leq E
+&&(i\in P),\\
+x_i=0 &\implies a_i=t_i=f_i=S
+&&(i\in P),\\
+e=1 &\implies r=S.
+\end{aligned}
+\end{equation}
+
+Travel starts immediately after each visit. The final drive must end
+by $E$. Unvisited stops use $S$ as a placeholder. An empty trip ends at $S$.
+
+\lead{3. Opening hours and last admission}
+
+Every visit satisfies $x_i=1\implies t_i\leq L_i$. A regular visit uses
+the duration $d_i$ from the request, or the site's duration if omitted.
+For a single opening window, the timing constraints are
+
+\begin{equation}
+\label{eq:single-window}
+h_i=\max(a_i,o_{i1}),\qquad
+x_i=1\implies
+\begin{cases}
+t_i=h_i,\\
+f_i=t_i+d_i\leq c_{i1}.
+\end{cases}
+\end{equation}
+
+An early arrival requires waiting until the venue opens. Last admission
+limits the start time, while closing time limits the finish.
+
+
+\lead{4. Multiple windows and fixed performances}
+
+For regular visits with several windows and for all fixed performances,
+let
+
+\[
+d_{ik}=
+\begin{cases}
+d_i & \text{for a regular visit},\\
+c_{ik}-o_{ik} & \text{for a fixed performance},
+\end{cases}
+\qquad
+b_{ik}=\min(c_{ik}-d_{ik},L_i).
+\]
+
+Here $b_{ik}$ is the latest arrival that allows the full visit.
+If $b_{ik}<o_{ik}$, the window cannot be used, so $s_{ik}=0$.
+Let $b^-_{ik}$ be the previous usable window's latest arrival, or $-1$
+for the first usable window.
+
+\begin{equation}
+\label{eq:slot-selection}
+\begin{gathered}
+\sum_{k\in K_i}s_{ik}=x_i,\qquad
+s_{ik}=1\implies b^-_{ik}<a_i\leq b_{ik},\\
+s_{ik}=1\implies
+\begin{cases}
+t_i=\max(a_i,o_{ik}),\quad f_i=t_i+d_i
+& \text{for a regular visit},\\
+t_i=o_{ik},\quad f_i=c_{ik}
+& \text{for a fixed performance}.
+\end{cases}
+\end{gathered}
+\end{equation}
+
+The sum selects exactly one window for a visited attraction and none
+for a skipped one. The lower bound on $a_i$ prevents choosing a later
+window when an earlier one still fits. A fixed performance requires
+arrival by its start and occupies the full scheduled interval.
+
+\lead{5. Admission budget}
+
+\begin{equation}
+\label{eq:ticket-budget}
+q_g=\max_{i\in P_g}x_i,\qquad
+\sum_{i\in P_0}p_i x_i+
+\sum_{g\in\mathcal G}p_g q_g\leq B.
+\end{equation}
+
+Each attraction belongs to $P_0$ or to one ticket group. The maximum
+sets $q_g$ to one as soon as any member is visited, so the planner
+charges the group fee only once. The budget covers admission fees only.
+
+\lead{6. Maximum driving time}
+
+\begin{equation}
+\label{eq:travel-limit}
+T\leq\min(M,H)\qquad\text{when }M\text{ is supplied}.
+\end{equation}
+
+The field \texttt{max\_travel\_minutes} sets $M$ for the entire route,
+including the return leg. Waiting and visits count toward the deadline
+but do not use the driving allowance. If $M$ is omitted, the trip still
+has to end by $E$.
+
+\section{Baseline CP-SAT Approach}
+
+The baseline runs OR-Tools CP-SAT without an initial itinerary.
+The solver searches for better feasible routes and tightens an upper
+bound on $Z$ to prove optimality~\cite{ortools,perron2023}.
+
+The empty route scores zero, while every nonempty feasible route
+scores at least one by Equation~\eqref{eq:priority-proof}.
+An \texttt{OPTIMAL} empty route therefore proves that no visit
+is possible. A \texttt{FEASIBLE} empty route leaves that question open.
+
 \section{Greedy Insertion Heuristic}
 
-The planner constructs an initial itinerary by inserting one attraction at a
-time. Insertion heuristics evaluate several positions for a new stop
-\cite{tspinsertion}. Here the comparison uses the score of the entire
-rescheduled trip. Moving a museum visit ahead of a performance can change
-whether the traveler arrives on time, even when the extra driving is minimal.
+Starting from an empty route, Greedy tries every unvisited attraction
+at every insertion position~\cite{tspinsertion}. It rebuilds the schedule
+for each trial and keeps the feasible insertion with the highest score.
 
 \begin{algorithm}[H]
-\caption{Best feasible insertion with full schedule reconstruction}
+\caption{Greedy insertion with schedule reconstruction}
 \label{alg:greedy-insertion}
+\small
 \begin{algorithmic}[1]
-\Require Candidates $P$ in identifier order, request and travel matrix
-\Ensure Ordered visits $R$ and the associated schedule $D$
-\State $R\gets [\,]$, \quad $D\gets\Call{Schedule}{R}$
+
+\Require Attractions $P$ in identifier order, request and travel matrix
+\Ensure Route $R$ and schedule $D$
+
+\State $R\gets[\,]$, $D\gets\Call{Schedule}{R}$
+
 \Loop
-  \State $R^\star\gets R$, \quad $D^\star\gets D$
-  \For{each $i\in P$ absent from $R$}
-    \For{$j=0,\ldots,|R|$}
-      \State $R'\gets\Call{Insert}{R,i,j}$
-      \State $D'\gets\Call{Schedule}{R'}$
-      \If{$D'$ is feasible and $Z(D')>Z(D^\star)$}
-        \State $R^\star\gets R'$, \quad $D^\star\gets D'$
-      \EndIf
+    \State $(R^\star,D^\star)\gets(R,D)$
+
+    \For{each unvisited $i\in P$ in identifier order}
+        \For{$j=0,\ldots,|R|$}
+
+            \State $R'\gets\Call{Insert}{R,i,j}$
+            \State $D'\gets\Call{Schedule}{R'}$
+
+            \If{$D'$ is feasible and $Z(D')>Z(D^\star)$}
+                \State $(R^\star,D^\star)\gets(R',D')$
+            \EndIf
+
+        \EndFor
     \EndFor
-  \EndFor
-  \If{$R^\star=R$}
-    \State \Return $(R,D)$
-  \EndIf
-  \State $R\gets R^\star$, \quad $D\gets D^\star$
+
+    \If{$R^\star=R$}
+        \State \Return $(R,D)$
+    \EndIf
+
+    \State $(R,D)\gets(R^\star,D^\star)$
+
 \EndLoop
+
 \end{algorithmic}
 \end{algorithm}
 
-\noindent\textbf{Feasibility and ties.}
-\textsc{Schedule} starts at the meeting point at $S$, takes the first usable
-period at every stop and tracks paid tickets. It rejects a missed window,
-a budget overrun or a late finish. It adds the return leg before checking
-the deadline and travel limit. Strict improvement retains the first candidate
-on a tie, using ascending identifier and then position order.
+\textsc{Schedule} uses the earliest feasible window at each stop and
+checks ticket costs, driving time and the return deadline. The strict
+comparison keeps the first insertion on a tie. The algorithm stops
+when no feasible insertion improves the score.
 
-\medskip
-\noindent\textbf{Computational cost.}
-At length $k$, the algorithm tests $(n-k)(k+1)$ insertions. Copying and
-rescheduling a candidate costs $O((k+1)w)$ when each attraction has at most
-$w$ periods. Summing over $k=0,\ldots,n-1$ gives $O(wn^4)$ worst-case time,
-or $O(n^4)$ for bounded $w$. The implementation keeps only the current,
-best and trial schedules, using $O(n)$ auxiliary space beyond the input.
+With $k$ stops, Greedy tests $(n-k)(k+1)$ insertions. If each attraction
+has at most $w$ windows, rebuilding one schedule costs $O((k+1)w)$.
+The worst-case running time is
 
-\clearpage
+\[
+O\!\left(w\sum_{k=0}^{n-1}(n-k)(k+1)^2\right)=O(wn^4).
+\]
+
+For bounded $w$, this becomes $O(n^4)$. Auxiliary space is $O(n)$.
+
 \section{Proposed Greedy-Initialized CP-SAT}
 
-Both configurations solve the model in Equations~\eqref{eq:trip-objective}
-through~\eqref{eq:ticket-budget}. The proposed configuration supplies CP-SAT
-with an assignment derived from Algorithm~\ref{alg:greedy-insertion}.
-A solution hint suggests values to the solver while leaving the feasible
-set unchanged \cite{cpsatproto}. CP-SAT can change any of the proposed visits,
-legs or times as it searches for a higher score.
+Both methods use the same inputs, constraints and objective.
+Figure~\ref{fig:hint-pipeline} shows how the proposed method
+prepares an initial itinerary before CP-SAT starts searching.
 
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[
-  box/.style={draw=Teal!60,fill=Teal!7,rounded corners=2pt,align=center,
-    minimum height=10mm,text width=28mm,inner sep=3pt,font=\sffamily\small,text=Ink},
-  flow/.style={-{Stealth[length=2.2mm]},line width=.8pt,draw=Teal},
-  note/.style={font=\sffamily\footnotesize,text=Muted}]
-  \node[box] (model) at (0,0) {Build shared\\model};
-  \node[box] (greedy) at (3.85,0) {Insert stops\\and validate};
-  \node[box] (hint) at (7.7,0) {Supply variable\\values};
-  \node[box,fill=Teal,text=white] (solve) at (11.55,0) {Run CP-SAT\\and extract};
-  \draw[flow] (model) -- (greedy);
-  \draw[flow] (greedy) -- (hint);
-  \draw[flow] (hint) -- (solve);
-  \draw[flow,draw=Muted,dashed] (model.north) -- ++(0,.60) -|
-    node[note,pos=.25,above] {Baseline runs without a hint} (solve.north);
-  \draw[Teal] (2.22,-.70) -- (2.22,-.84) -- (9.33,-.84) -- (9.33,-.70);
-  \node[note,below] at (5.775,-.84) {Initialization precedes the solver time limit};
+  font=\sffamily\normalsize,
+  box/.style={
+    draw=Muted!55,
+    fill=Ink!3,
+    text=Ink,
+    align=center,
+    rounded corners=3pt,
+    line width=.6pt,
+    text width=6.7cm,
+    minimum height=10mm,
+    inner xsep=3mm,
+    inner ysep=2pt
+  },
+  head/.style={
+    box,
+    fill=#1,
+    draw=#1,
+    text=white,
+    font=\sffamily\bfseries
+  },
+  extra/.style={
+    box,
+    fill=Fog,
+    draw=Teal,
+    text=Teal
+  },
+  flow/.style={
+    -{Stealth[length=2.3mm]},
+    draw=Muted,
+    line width=.85pt
+  }
+]
+
+% Method headers
+\node[head=Ink] at (0,0)
+    {Baseline CP-SAT};
+
+\node[head=Teal] at (8.1,0)
+    {CP-SAT + Greedy Hint};
+
+% Common processing steps
+\foreach \p/\x in {L/0,R/8.1}{
+
+  \node[box] (\p-in) at (\x,-1.35)
+      {Request, places and travel times};
+
+  \node[box] (\p-model) at (\x,-3.0)
+      {Build the CP-SAT model};
+
+  \node[box] (\p-run) at (\x,-9.6)
+      {\textbf{Run CP-SAT}};
+
+  \node[box] (\p-out) at (\x,-11.25)
+      {Return status and itinerary if found};
+
+  \draw[flow] (\p-in) -- (\p-model);
+
+  \draw[flow] (\p-run) -- (\p-out);
+}
+
+% Baseline approach
+\draw[flow] (L-model) --
+    node[
+      fill=white,
+      text=Muted,
+      inner sep=5pt
+    ] {No hint supplied}
+    (L-run);
+
+% Proposed approach
+\node[extra] (g) at (8.1,-4.65)
+    {Build a route by greedy insertion};
+
+\node[extra] (v) at (8.1,-6.30)
+    {Validate the schedule};
+
+\node[extra] (h) at (8.1,-7.95)
+    {Pass values via \texttt{add\_hint()}};
+
+% Connect the additional steps
+\foreach \a/\b in {R-model/g,g/v,v/h,h/R-run}
+    \draw[flow,draw=Teal] (\a) -- (\b);
+
 \end{tikzpicture}
-\caption{The two configurations use the same model and extraction procedure.}
+
+\caption{Comparison between Baseline CP-SAT and the proposed
+CP-SAT with Greedy Hint.}
 \label{fig:hint-pipeline}
 \end{figure}
 
-\noindent\textbf{Encoding the initialization.}
-The planner validates the proposed schedule against the request, attractions
-and travel matrix. It clears earlier hints and checks that every proposed
-edge exists. A failed check stops initialization. For a valid proposal,
-\texttt{add\_hint} supplies the following values.
+The planner checks the greedy route against the opening hours,
+ticket budget, driving limit and return deadline. It then uses
+\texttt{add\_hint()} to suggest values for the selected
+attractions ($x_i$), travel arcs ($y_{ij}$), visit times
+($a_i,t_i,f_i$) and return time ($r$). CP-SAT can change
+any suggested value~\cite{cpsatproto}.
 
-\begin{table}[H]
-\centering
-\caption{Mapping a constructed schedule to CP-SAT variables.}
-\label{tab:hint-map}
-\small
-\renewcommand{\arraystretch}{1.15}
-\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
-\toprule
-Variables & Values supplied to the solver \\
-\midrule
-$x_i,\ y_{ij}$ & One for each visited attraction and each traversed leg, including the return. All remaining entries are zero. \\
-$a_i,\ t_i,\ f_i$ & Scheduled times for visited sites and $S$ for omitted sites. \\
-$h_i,\ s_{ik}$ & The maximum of arrival and opening for single-period visits. Slot flags mark the selected period or all zero for an omitted site. \\
-$q_g,\ r,\ e$ & Groups used, scheduled return minute and empty-route indicator. \\
-\bottomrule
-\end{tabularx}
-\end{table}
+If CP-SAT accepts the route as its best solution so far,
+the route's score becomes a lower bound on the maximum score.
+The solver can then skip any branch whose upper bound cannot
+improve that score.
 
-\noindent\textbf{Failure and timing.}
-If no first insertion succeeds, the heuristic supplies an empty hint. With
-a nonmetric matrix, a longer route may still be feasible. CP-SAT retains
-the full search space. Both runs use one worker, seed zero and ten seconds
-of search. End-to-end timing includes hint construction and validation.
-If search returns \texttt{UNKNOWN}, the planner reports that outcome even
-when the heuristic had constructed a valid route.
+In the benchmark, each search uses one worker, seed zero
+and a 10-second limit. Hint preparation counts toward total
+runtime and takes place before the search timer starts.

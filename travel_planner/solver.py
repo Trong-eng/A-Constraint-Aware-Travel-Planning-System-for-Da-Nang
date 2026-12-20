@@ -44,7 +44,7 @@ class DayTripPlanner:
         self.node_ids = [request.origin_id] + [p.id for p in self.places.values()]
         self.travel_minutes = travel_minutes
         self.horizon = request.end_minutes - request.start_minutes
-        self.utility_weight = self.horizon + 1
+        self.utility_weight = self.horizon
         self.utility = {
             i: 1 + len(set(request.interests).intersection(place.tags))
             for i, place in self.places.items()
@@ -188,9 +188,10 @@ class DayTripPlanner:
     def set_objective(self) -> None:
         """Bước 3: tối đa tổng điểm hữu ích, rồi tối thiểu tổng phút di chuyển.
 
-        u_i = 1 + số sở thích khớp. W = H + 1, với H là thời lượng chuyến đi.
+        u_i = 1 + số sở thích khớp. W = H, với H là thời lượng chuyến đi.
         Maximize W * sum(u_i * x_i) - sum(travel_ij * y_ij).
-        Mọi tuyến hợp lệ có travel <= H nên 1 điểm luôn quan trọng hơn tiết kiệm thời gian.
+        Mỗi lượt ghé mất ít nhất 1 phút, tuyến rỗng đi 0 phút. Do đó T <= H - 1.
+        Thêm 1 điểm luôn có lợi hơn mọi mức tiết kiệm thời gian di chuyển.
         """
         self.total_utility = sum(self.utility[i] * x for i, x in self.variables.visit.items())
         self.objective = self.utility_weight * self.total_utility - self.total_travel

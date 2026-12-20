@@ -38,12 +38,29 @@ def stat(m,g=None):
     return [sum(r['feasible']=='True' for r in rec),sum(r['optimal']=='True' for r in rec),
             median(float(r['solve_seconds']) for r in rec),times[ceil(.95*len(rec))-1]]
 all_stats=[stat(m) for m in methods]
-assert [x[:2] for x in all_stats]==[[240,177],[300,178]]
-assert all_stats[0][0]+60==all_stats[1][0]
-assert Counter(r['hint_vs_baseline'] for r in rows)==dict(higher=30,equal=201,lower=9,gained=60)
-matched=[r for r in rows if r['baseline_feasible']==r['hint_feasible']=='True']
-assert len(matched)==240 and sum(r['split']=='tuning' for r in matched)==192
-assert [[median(float(r[m+'_'+k]) for r in matched) for k in ['Z','U','T','gap_percent']] for m in methods]==[[2448,6,54,0],[2468,6,52.5,0]]
+# Validate each rerun against its own published tables. A different objective
+# or a time-limited run can legitimately change any of the counts.
+summary = {(r['method'], r['value']): r for r in csv.DictReader((SRC/'summary.csv').open())}
+by_case = {(r['case_id'], r['method']): r for r in trials}
+for m in methods:
+    for group in [None, *groups]:
+        record = summary[m, group or 'all']
+        valid, optimal, solve, latency = stat(m, group)
+        assert int(record['runs']) == len(data(m, group)) == (100 if group else 300)
+        assert valid == int(record['feasible_count']) and optimal == int(record['optimal_count'])
+        assert isclose(solve, float(record['solve_median_seconds']))
+        assert isclose(latency, float(record['p95_total_seconds']))
+    for row in rows:
+        trial = by_case[row['case_id'], m]
+        for key in ('feasible', 'U', 'T', 'Z', 'gap_percent', 'solve_seconds', 'total_seconds'):
+            assert row[m+'_'+key] == trial[key], (row['case_id'], m, key)
+outcomes = Counter(r['hint_vs_baseline'] for r in rows)
+matched = [r for r in rows if r['baseline_feasible']==r['hint_feasible']=='True']
+assert len(matched) == outcomes['higher'] + outcomes['equal'] + outcomes['lower']
+assert all_stats[1][0] - all_stats[0][0] == outcomes['gained'] - outcomes['lost']
+for r in matched:
+    delta = int(r['hint_Z']) - int(r['baseline_Z'])
+    assert r['hint_vs_baseline'] == ('higher' if delta > 0 else 'lower' if delta < 0 else 'equal')
 print('Verified overall and paired statistics:',all_stats)
 for g in groups: print(g, [stat(m,g) for m in methods])
 fig,ax=plt.subplots(figsize=(6.18,1.38))

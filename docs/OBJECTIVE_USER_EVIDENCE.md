@@ -8,7 +8,8 @@
 u_i = 1 + |interests ∩ tags_i|
 U   = Σ u_i x_i
 T   = tổng phút di chuyển, kể cả quay về
-Z   = (H + 1) U − T       → tối đa hóa
+H   = số phút từ lúc xuất phát đến hạn quay về
+Z   = H × U − T       → tối đa hóa
 ```
 
 | Thành phần | Giả định về người dùng | Mức bằng chứng hiện có |
@@ -17,11 +18,11 @@ Z   = (H + 1) U − T       → tối đa hóa
 | Điểm nền `1` cho mọi lần ghé | Ngay cả điểm không khớp cũng có ích | Chưa xác lập; nhiều điểm hơn không tự chứng minh trải nghiệm tốt hơn |
 | Mỗi tag khớp cộng `1` | Các sở thích quan trọng như nhau | Chưa xác lập trọng số bằng nhau |
 | Cộng điểm giữa các POI | Giá trị độc lập, không giảm khi lặp trải nghiệm | Chưa xác lập tính cộng tuyến tính |
-| `W = H+1` | Tăng một điểm U đáng ưu tiên hơn mọi tiết kiệm T khả thi | Chỉ được chứng minh về số học; chưa xác nhận đây là sở thích của khách |
+| `W = H` | Tăng một điểm U đáng ưu tiên hơn mọi tiết kiệm T khả thi | Chỉ được chứng minh về số học; chưa xác nhận đây là sở thích của khách |
 | Trừ T | Khi U bằng nhau, ít di chuyển hơn tốt hơn | Cần kiểm chứng trong bối cảnh cụ thể; đi bộ tham quan có thể cũng là trải nghiệm |
 | Thời lượng ghé cố định; chờ và vé chỉ vào ràng buộc | Những khác biệt này không có điểm riêng | Có nguy cơ bỏ sót nhịp độ và chi phí mà khách quan tâm |
 
-Bảng trên là **phân tích của repo**, không phải kết luận nguyên văn của các nghiên cứu. Trong mô hình này, T chỉ phá hòa khi U bằng nhau; mô tả “đã cân bằng linh hoạt sở thích và thời gian” sẽ không chính xác. `H+1` được suy ra từ giới hạn thời gian, không được ước lượng từ khảo sát.
+Mỗi lượt ghé cần ít nhất một phút nên mọi lịch có điểm ghé đều thỏa `T ≤ H − 1`. Lịch rỗng có `T = 0`. Do đó trọng số `H` bảo đảm ưu tiên tổng điểm nguyên `U`. Thời gian lái xe chỉ phân hạng khi hai lịch bằng điểm. Đây là lựa chọn thiết kế của dự án. Việc khách du lịch có cùng thứ tự ưu tiên hay không vẫn cần kiểm chứng.
 
 ## 2. Ba nguồn thực sự cho thấy gì?
 
@@ -47,4 +48,4 @@ Muốn bổ sung bằng chứng cho chính repo, cần phân biệt:
 
 ## 4. Cách trình bày với mentor
 
-> Em dùng điểm khớp sở thích và thời gian di chuyển làm các đại lượng đại diện. Nghiên cứu người dùng bên ngoài hỗ trợ việc xem xét sở thích và nhịp độ, nhưng chưa xác nhận công thức `1 + số tag khớp` hay ưu tiên tuyệt đối `W=H+1`. Các hệ số hiện là giả định thiết kế. Core hiện có validator kiểm tra tính hợp lệ của lịch; tính tối ưu cần được đối chiếu độc lập, còn thứ hạng lịch và trải nghiệm cần được kiểm chứng với người dùng mục tiêu.
+> Em dùng điểm khớp sở thích và thời gian di chuyển làm các đại lượng đại diện. Nghiên cứu người dùng bên ngoài hỗ trợ việc xem xét sở thích và nhịp độ, nhưng chưa xác nhận công thức `1 + số tag khớp` hay ưu tiên tuyệt đối `W=H`. Các hệ số hiện là giả định thiết kế. Core hiện có validator kiểm tra tính hợp lệ của lịch; tính tối ưu cần được đối chiếu độc lập, còn thứ hạng lịch và trải nghiệm cần được kiểm chứng với người dùng mục tiêu.

@@ -314,7 +314,7 @@ def _markdown(summaries, pairs, info, figures):
         "gợi ý nếu có, giải, đọc và kiểm tra kết quả. Vì thế P95 có thể lớn hơn 10 giây.",
         "",
         "Điểm thưởng U càng cao càng tốt. Nếu U bằng nhau thì ưu tiên lịch có T phút di chuyển ít hơn. "
-        "Với H là số phút của chuyến đi, điểm xếp lịch được tính bằng `Z = (H + 1) × U − T`. "
+        "Với H là số phút của chuyến đi, điểm xếp lịch được tính bằng `Z = H × U − T`. "
         "Gap tương đối được tính bằng `100 × (cận trên − Z) / max(1, |Z|)` và có thể vượt 100%.",
         *_examples(pairs),
         "",
@@ -350,8 +350,9 @@ def _markdown(summaries, pairs, info, figures):
         "Hai lượt CP-SAT dùng cùng mã nguồn, một luồng, seed 0 và tối đa 10 giây giải mỗi ca. "
         "Đợt đo giữ nguyên đầu vào B5 nên không gọi dự báo mưa hoặc đo thời gian tải bản đồ trên giao diện.",
         "",
-        f"Mỗi phương pháp chạy một lần trên mỗi yêu cầu. Hai đợt CP-SAT diễn ra vào "
-        f"{info['baseline']['started_at_utc'][:10]} và {info['hint']['started_at_utc'][:10]} "
+        "Mỗi phương pháp chạy một lần trên mỗi yêu cầu. "
+        f"CP-SAT gốc chạy ngày {info['baseline']['started_at_utc'][:10]}, "
+        f"bản có gợi ý chạy ngày {info['hint']['started_at_utc'][:10]}, "
         f"với Python {info['baseline']['python']} và OR-Tools {info['baseline']['ortools']}. "
         "Chênh lệch nhỏ về thời gian có thể do tải máy. Kết quả theo giới hạn thời gian cũng có thể thay đổi khi chạy lại.",
         "",

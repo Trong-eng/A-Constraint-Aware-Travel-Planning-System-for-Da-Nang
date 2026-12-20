@@ -1,4 +1,4 @@
-Constraint-Aware and Travel Planning Agent for Da Nang
+A Constraint-Aware Travel Planning System for Da Nang
 
 Compile main.tex with XeLaTeX and BibTeX. In Overleaf select XeLaTeX as the
 compiler and main.tex as the main document. The project contains all charts

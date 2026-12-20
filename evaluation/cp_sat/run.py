@@ -166,7 +166,8 @@ def run_one(case, config, seed, time_limit, *, optimum=None):
         utility = sum(1 + len(set(request.interests) & set(lookup[i].tags)) for i in route)
         nodes = [request.origin_id, *route, request.origin_id]
         travel = sum(case['travel_minutes'][a][b] for a, b in zip(nodes, nodes[1:]))
-        if (utility, travel, (request.end_minutes - request.start_minutes + 1)*utility-travel) != (
+        horizon = request.end_minutes - request.start_minutes
+        if (utility, travel, horizon * utility - travel) != (
                 measurement['U'], measurement['T'], measurement['Z']):
             metadata_errors.append('U/T/Z inconsistent with returned route')
     if measurement['gap_absolute'] is not None and measurement['gap_absolute'] < -1e-6:

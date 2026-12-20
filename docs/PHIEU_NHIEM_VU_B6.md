@@ -49,16 +49,16 @@
 
    Trước khi chạy baseline, em cố định **240 ca để tinh chỉnh** và **60 ca để đánh giá cuối**. Trong mỗi tổ hợp nhóm và kịch bản, 20 ca dùng để tinh chỉnh và 5 ca dùng để đánh giá cuối. Hai lần sinh dữ liệu độc lập cho cùng mã SHA-256, giúp kiểm tra rằng các phương pháp sau được chạy trên cùng bộ đầu vào. [Mã kiểm tra bộ ca và lịch minh chứng](../evaluation/b5_validation.py)
 
-4. **Chạy CP-SAT baseline trên toàn bộ 300 ca.** Em chạy thử 12 ca đại diện để kiểm tra quy trình, sau đó chạy mới cả 300 ca với một worker, seed 0 và giới hạn giải 10 giây mỗi ca. Bộ giải tìm được **240/300 lịch hợp lệ (80%)**. Trong đó, 177 ca được chứng minh tối ưu (`OPTIMAL`) và 63 ca có lịch hợp lệ nhưng chưa chứng minh được tối ưu (`FEASIBLE`). Ở 60 ca còn lại, bộ giải hết thời gian mà chưa tìm được lịch (`UNKNOWN`). Cả 240 lịch tìm được đều qua kiểm tra với **0 vi phạm ràng buộc**.
+4. **Chạy CP-SAT baseline trên toàn bộ 300 ca.** Ngày 20/12/2026, em chạy lại 300 ca `b5-v1` với `Z = H × U − T`, một worker, seed 0 và giới hạn tìm kiếm 10 giây mỗi ca. CP-SAT gốc trả **244/300 lịch hợp lệ (81,33%)**, gồm 177 ca được chứng minh tối ưu (`OPTIMAL`) và 67 ca chưa có chứng minh (`FEASIBLE`). Cả 244 lịch đều qua kiểm tra với **0 vi phạm ràng buộc**. Có 56 lượt trả `UNKNOWN` dù mỗi ca đều có lịch minh chứng.
 
-   | Nhóm | Tìm được lịch hợp lệ | Chứng minh tối ưu | Thời gian giải trung vị | P95 toàn trình |
-   |---|---:|---:|---:|---:|
-   | Small | 100/100 | 100/100 | 0,006 giây | 0,019 giây |
-   | Medium | 89/100 | 71/100 | 0,204 giây | 10,011 giây |
-   | Large | 51/100 | 6/100 | 10,002 giây | 10,108 giây |
-   | **Toàn bộ** | **240/300** | **177/300** | **0,204 giây** | **10,089 giây** |
+   | Quy mô | Có lịch hợp lệ | Chứng minh tối ưu | Thời gian giải trung vị | P95 toàn trình |
+   | --- | ---: | ---: | ---: | ---: |
+   | Small | 100/100 | 100/100 | 0,0057 giây | 0,0221 giây |
+   | Medium | 88/100 | 71/100 | 0,1829 giây | 10,0116 giây |
+   | Large | 56/100 | 6/100 | 10,0030 giây | 10,1082 giây |
+   | **Toàn bộ** | 244/300 | 177/300 | 0,1829 giây | 10,0888 giây |
 
-   Với cùng giới hạn 10 giây, CP-SAT chứng minh tối ưu cho toàn bộ nhóm Small. Nhóm Large chiếm 49 trong 60 ca chưa tìm được lịch. Trên riêng tập đánh giá cuối, baseline tìm được **48/60 lịch hợp lệ** và chứng minh tối ưu **36/60 ca**. [Kết quả từng lượt chạy](../evaluation/results/b5-v1-baseline/trials.csv)
+   Nhóm Large chiếm 44 trong 56 ca chưa tìm được lịch. Trong 60 ca đánh giá cuối, baseline tìm được **51/60 lịch** và chứng minh tối ưu **36/60 ca**.
 
 5. **Hoàn thiện công cụ tính 8 metrics và vẽ 4 biểu đồ.** Em viết chương trình đọc kết quả đã lưu và tính các chỉ số theo ba nhóm.
 
@@ -84,17 +84,17 @@
 
    [Phân loại và lý do cho 100 điểm](../demo/environments.json) · [Lấy dự báo](../demo/forecast.py) · [Lọc giờ và kiểm tra lịch](../travel_planner/weather.py) · [Ghép với CP-SAT](../demo/planning.py)
 
-7. **Đối chiếu CP-SAT gốc, CP-SAT có gợi ý Greedy và Greedy chạy riêng trên 300 ca.** Em dùng lại kết quả baseline ngày 11/12 và chạy thêm hai phương pháp ngày 16/12. Hai lượt CP-SAT dùng cùng mã nguồn, thứ tự ca, seed 0, một luồng và giới hạn giải 10 giây. Cả ba dùng bộ đề B5 đã khóa, cùng xuất phát từ Ga Đà Nẵng và không xét thời tiết.
+7. **Đối chiếu CP-SAT gốc, CP-SAT có gợi ý Greedy và Greedy chạy riêng trên 300 ca.** Em chạy lại cả ba phương pháp ngày 20/12/2026 với cùng hàm mục tiêu. Hai lượt CP-SAT dùng cùng mã nguồn, thứ tự ca, seed 0, một luồng và giới hạn giải 10 giây. Cả ba dùng bộ đề B5 đã khóa, cùng xuất phát từ Ga Đà Nẵng và không xét thời tiết.
 
    | Phương pháp | Có lịch hợp lệ | Lỗi ràng buộc | Chứng minh tối ưu | P95 toàn trình |
    | --- | ---: | ---: | ---: | ---: |
-   | CP-SAT gốc | 240/300 | 0 trên 240 lịch | 177/300 | 10,0891 giây |
-   | CP-SAT + Greedy Hint | 300/300 | 0 trên 300 lịch | 178/300 | 10,1577 giây |
-   | Greedy chạy riêng | 300/300 | 0 trên 300 lịch | Không có cơ chế chứng minh | 0,0593 giây |
+   | CP-SAT gốc | 244/300 | 0 trên 244 lịch | 177/300 | 10,0888 giây |
+   | CP-SAT + Greedy Hint | 300/300 | 0 trên 300 lịch | 176/300 | 10,1563 giây |
+   | Greedy chạy riêng | 300/300 | 0 trên 300 lịch | Không có cơ chế chứng minh | 0,0567 giây |
 
-   **Kết quả nổi bật là thêm 60 lịch hợp lệ**, gồm 11 ca Medium và 49 ca Large. Trên 240 ca cả hai cấu hình CP-SAT cùng có lịch, bản có gợi ý đạt điểm Z cao hơn ở 30 ca, bằng ở 201 ca và thấp hơn ở 9 ca. Khi chỉ xét 60 ca đánh giá cuối, số lịch hợp lệ tăng từ 48 lên 60, còn số ca chứng minh tối ưu giảm từ 36 xuống 35.
+   **Gợi ý Greedy giúp có thêm 56 lịch hợp lệ**, gồm 12 ca Medium và 44 ca Large. Trong 244 ca cả hai cùng có lịch, bản có gợi ý đạt điểm cao hơn ở 33 ca, bằng ở 199 ca và thấp hơn ở 12 ca. Trên 60 ca đánh giá cuối, số lịch hợp lệ của hai cấu hình lần lượt là 51 và 60, số ca chứng minh tối ưu là 36 và 35.
 
-   Greedy chạy riêng cho đúng tuyến gợi ý ở cả 300 ca. Sau khi nhận gợi ý, CP-SAT cải thiện điểm Z ở 149 ca và giữ nguyên điểm ở 151 ca. Greedy tạo lịch nhanh nhưng không tính được cận trên hay tự chứng minh tối ưu. [Báo cáo đủ 8 chỉ số và hai biểu đồ](../evaluation/results/b5-v1-comparison/report.md) · [Đối chiếu theo mã ca](../evaluation/results/b5-v1-comparison/paired.csv)
+   Greedy chạy riêng cho đúng tuyến gợi ý ở cả 300 ca. So với Greedy, CP-SAT có gợi ý đạt điểm Z cao hơn ở 145 ca, bằng ở 155 ca và thấp hơn ở 0 ca. Greedy không tính được cận trên hay tự chứng minh tối ưu. [Báo cáo đủ 8 chỉ số và hai biểu đồ](../evaluation/results/b5-v1-comparison/report.md) · [Đối chiếu theo mã ca](../evaluation/results/b5-v1-comparison/paired.csv)
 
 ## Kiểm thử với dự báo thật
 

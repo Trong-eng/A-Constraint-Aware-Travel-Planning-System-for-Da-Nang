@@ -2,6 +2,8 @@
 
 > **Phạm vi tài liệu.** Bài học mô tả mô hình ngày 15–16/11/2026. Bảng ở mục 1 dẫn tới các tệp tương ứng ngày nay. Tên tệp, số dòng và nhật ký trong phần giải thích bên dưới thuộc phiên bản cũ. Các thư mục `experiments/` và `verification/` của đợt đó không đi kèm kho mã này. Xem [hướng dẫn đánh giá hiện tại](../evaluation/README.md) để chạy lại các ví dụ hoặc thử bộ 300 ca.
 
+**Công thức trong mã hiện tại là `Z = H × U − T`.** Mục 3.7 giải thích vì sao trọng số `H` đủ dùng. Các bảng kết quả và nhật ký thực nghiệm tháng 11 giữ nguyên trọng số của lần chạy gốc. Xem [đáp án tính tay hiện tại](../evaluation/README.md#dữ-liệu-và-đáp-án-tính-tay) khi chạy lại.
+
 Tài liệu dành cho người biết Python cơ bản. Mục tiêu là tự giải thích được **code đang mô hình hóa điều gì, CP-SAT tìm và chứng minh điều gì, số đo nào đủ để đề xuất thay đổi**. Phần nền tảng và bản đồ mô hình được hoàn thành trước khi thử formulation hoặc đổi tham số. Nguồn và môi trường được đối chiếu ngày **15–16/11/2026**; các lần chạy có timestamp riêng trong manifest.
 
 Quy ước bằng chứng trong tài liệu:
@@ -53,7 +55,7 @@ Mô hình không phải một thuật toán “lần lượt chọn điểm có 
 
 Gọi depot/khách sạn là nút 0. POI được sắp theo ID rồi đánh số 1…n (`planner.py:33–45`). Đặt:
 
-- `S`, `D`: phút xuất phát và hạn quay về; `H=D-S`; `W=H+1`.
+- `S` và `D` là phút xuất phát và hạn quay về. Với `H=D−S`, mã hiện tại dùng trọng số `W=H`. Các ví dụ tháng 11 dùng `W=H+1`.
 - `x_i`: có ghé điểm i; `y_ij`: có đi trực tiếp từ i sang j trên tuyến đã chọn.
 - `a_i`, `t_i`, `r`: giờ đến i, giờ bắt đầu tham quan i và giờ quay về.
 - `e`: lịch rỗng. `o_i`, `c_i`, `d_i`, `p_i`: mở cửa, đóng cửa, thời lượng tham quan, tiền vé.
@@ -78,7 +80,7 @@ Số dòng dưới đây là của core tại thời điểm nghiên cứu; tên
 | Tính đủ chiều về và hạn quay về | `y_i0⇒r=t_i+d_i+m_i0`; `r∈[S,D]` | `planner.py:74`, `107–112` |
 | Không vượt tiền vé | `Σp_ix_i≤budget` | `planner.py:add_budget_constraint` dòng 114 |
 | Giới hạn riêng tổng đi đường | `T≤min(max_travel_minutes,H)` nếu được đặt | `planner.py:add_travel_constraint` dòng 119 |
-| Ưu tiên tiện ích, rồi giảm di chuyển | Tối đa `Z=(H+1)U-T` | `planner.py:set_objective` dòng 128 |
+| Ưu tiên tiện ích, rồi giảm di chuyển | Tối đa `Z=WU−T` | `planner.py:set_objective` dòng 128 |
 | Phân biệt có nghiệm và chưa có nghiệm | Chỉ đọc biến khi `OPTIMAL` hoặc `FEASIBLE` | `planner.py:168–202` |
 | Kiểm lịch độc lập | Tính lại arrival, thời lượng, tiền và chiều về | `validator.py:validate_plan` |
 | Kiểm tối ưu độc lập trên bài nhỏ | Vét mọi hoán vị của mọi tập con, tính riêng U/T/Z | `verification/oracle.py:exhaustive_optimum` |
@@ -156,39 +158,35 @@ Giờ quay về `r` tách khỏi giờ xuất phát `S`. Nếu buộc một bi�
 
 **Quan sát.** Log ban đầu có `#kLinMax`; presolve có thể đổi phép max sang dạng khác. Xem thời gian từng stop trong JSON để tính chờ `start-arrival`. [Nguồn: `add_max_equality` API](https://or-tools.github.io/docs/pdoc/ortools/sat/python/cp_model.html#CpModel.add_max_equality).
 
-### 3.7. Vì sao `W=H+1` đúng với thứ tự ưu tiên?
+### 3.7. Vì sao trọng số `W=H` đủ để ưu tiên tiện ích?
 
-Đây là **chứng minh từ mô hình hiện tại**, không phải quy tắc áp dụng cho mọi bài toán đa mục tiêu.
+Gọi `T`, `V` và `Q` lần lượt là số phút đi đường, tham quan và chờ. Mỗi lịch khả thi thỏa `r−S = T+V+Q ≤ H`. Mỗi lượt ghé kéo dài ít nhất một phút, nên `V ≥ 1` khi có điểm ghé. Nếu lịch rỗng thì `T=0`. Cả hai trường hợp đều cho `0 ≤ T ≤ H−1`.
 
-Trên một tuyến hợp lệ, tổng đi đường T, tổng thời lượng tham quan V và tổng chờ Q đều không âm. Các đẳng thức nối thời gian cho `r-S=T+V+Q≤H`. Do đó `0≤T≤H`. U là số nguyên.
-
-Xét hai tuyến khả thi P và Q. Nếu `U_P≥U_Q+1` thì:
+Với hai lịch A và B của cùng một yêu cầu, nếu A có tổng tiện ích cao hơn B thì `U_A−U_B ≥ 1` vì các điểm thưởng đều nguyên. Mã hiện tại dùng `W=H`, nên ta có
 
 ```text
-Z_P - Z_Q = (H+1)(U_P-U_Q) - (T_P-T_Q)
-           ≥ (H+1) - H
-           = 1 > 0.
+Z_A − Z_B = H(U_A − U_B) − (T_A − T_B)
+          ≥ H − (H − 1)
+          = 1.
 ```
 
-Vì vậy tăng ít nhất 1 U luôn thắng bất kỳ tiết kiệm T nào trong cùng bài. Khi U bằng nhau, Z lớn hơn đúng khi T nhỏ hơn. Hệ số H+1 đủ lớn mà vẫn gắn với miền thật; không cần chọn tùy tiện một số cực lớn gây hệ số xấu hoặc tràn số.
-
-Hệ quả: bất kỳ tuyến không rỗng khả thi có U≥1, nên `Z≥H+1-H=1`; lịch rỗng có Z=0. Vì thế **tối ưu chính xác bằng 0 chứng minh không có tuyến không rỗng khả thi**. Điều này mất sức thuyết phục nếu đổi tiện ích cho phép âm, đổi mục tiêu, hoặc nới gap rồi chỉ nhìn nhãn `OPTIMAL`.
-
-Chờ và tham quan không nằm trực tiếp trong T nhưng nằm trong ràng buộc thời gian. Không so Z thô giữa H01 và H06: H khác nhau, W khác nhau. Chỉ so cấu hình trên cùng bài và báo U/T cùng Z.
+Vậy tăng một điểm tiện ích luôn thắng mọi mức tiết kiệm thời gian đi đường. Khi `U` bằng nhau, tuyến có `T` nhỏ hơn sẽ thắng. Mỗi tuyến có điểm ghé đạt ít nhất `H−(H−1)=1`, còn lịch rỗng đạt 0. Do đó, nếu bộ giải chứng minh được điểm tối ưu bằng 0 thì không có tuyến khả thi nào ghé được một điểm.
 
 ### 3.8. Theo dõi H01 từ JSON đến nghiệm
 
-Đây là đối chiếu dữ liệu thật trong fixture với tính tay; có hai tuyến tối ưu cùng giá trị, không buộc mọi lần chạy trả đúng thứ tự A,B.
+Ví dụ dưới đây dùng [đáp án tính tay hiện tại](../evaluation/fixtures/hand_expected.json). Hai tuyến cùng đạt điểm tối ưu nên bộ giải có thể chọn A,B hoặc B,A.
 
-1. Request 08:00–11:00 cho `S=480`, `D=660`, `H=180`, `W=181`. Ngân sách 100.000 đồng; sở thích culture/history.
+1. Chuyến đi 08:00–11:00 có `S=480`, `D=660` và `H=W=180`. Ngân sách là 100.000 đồng. Hai sở thích là culture và history.
 2. ID sắp thành `hotel=0`, `A=1`, `B=2`, `C=3`. Tiện ích A=3, B=2, C=1. Mỗi điểm mất 30 phút. Vé A=60.000, B=C=40.000. Mỗi cung giữa hai nút khác nhau mất 10 phút.
 3. Một nghiệm tối ưu: `x_A=x_B=1`, `x_C=0`, `e=0`; `y_0A=y_AB=y_B0=1`; các cung khác bằng 0; self-loop C đúng.
 4. Thời gian: `a_A=t_A=490`, A xong 520; `a_B=t_B=530`, B xong 560; `r=570` (09:30). `a_C=t_C=480`; biến phụ của C cũng bằng 480 trong bài này.
-5. Vé bằng 100.000; `U=3+2=5`; `T=10+10+10=30`; `Z=181×5−30=875`.
+5. Tổng tiền vé là 100.000 đồng. Với `U=3+2=5` và `T=10+10+10=30`, ta có `Z=180×5−30=870`.
 6. Không thể ghé cả ba vì 140.000 vượt ngân sách. Trong mọi tập tối đa hai điểm, A+B có U lớn nhất. Hai thứ tự A,B và B,A đều có T=30 nên cùng tối ưu. Đáp án chuẩn lưu một tuyến minh chứng; so tối ưu bằng giá trị, không bắt buộc cùng tuyến.
 7. `extract_plan` đọc cung đúng, rồi đọc arrival/start để tạo `Stop`; validator tính lại các chặng và tiền vé; oracle tính độc lập U/T/Z và thử tất cả tuyến.
 
-H06 giữ tiện ích/giá/đường đi nhưng đổi hạn về thành 09:40 và A mở 09:00. Tuyến tối ưu B,A: B 08:10–08:40; đến A 08:50; chờ 10 phút; A 09:00–09:30; về 09:40. A,B về 10:20 nên không khả thi. Với `H=100`, `W=101`, cùng U=5 và T=30 nhưng Z=475.
+H06 đổi hạn về thành 09:40 và A mở lúc 09:00. Tuyến tối ưu ghé B từ 08:10 đến 08:40, đến A lúc 08:50, chờ 10 phút, ghé A từ 09:00 đến 09:30 rồi về lúc 09:40. Đổi thứ tự sẽ về lúc 10:20. Với `H=100`, cùng `U=5` và `T=30`, mã hiện tại tính `Z=100×5−30=470`.
+
+Nhật ký tháng 11 dùng trọng số 181 cho H01 và 101 cho H06 nên ghi 875 và 475. Chỉ so sánh trực tiếp điểm của các cấu hình trên cùng yêu cầu và cùng công thức.
 
 ## 4. Bên trong CP-SAT: các cơ chế phối hợp
 
@@ -298,7 +296,7 @@ gap tuyệt đối = B(t) − L(t)
 gap tương đối trong báo cáo này = (B(t) − L(t)) / max(1, |L(t)|)
 ```
 
-Ví dụ **minh họa** H01: nếu đang có A với U=3,T=20,Z=523 và cận B=1000, ta biết `523≤Z*≤1000`. Tìm A,B nâng L lên 875. Nếu B vẫn 1000, chưa có chứng minh tối ưu. Khi cận chặt đến 875, khoảng đóng lại. Không được gắn diễn tiến minh họa này làm log thật của H01.
+Ví dụ minh họa với H01 theo công thức hiện tại. Nếu đang có tuyến chỉ ghé A với `U=3`, `T=20`, `Z=520` và cận `B=1000`, ta biết `520≤Z*≤1000`. Khi tìm được tuyến A,B, cận dưới tăng lên 870. Nếu `B` vẫn là 1000 thì chưa thể kết luận tối ưu. Khi cận trên giảm đến 870, hai cận gặp nhau và chứng minh hoàn tất. Đây là tình huống giả định để giải thích hai cận.
 
 **Quan sát/API.** Callback nghiệm cho biết các nghiệm mới; `solver.best_bound_callback` bắt riêng các thay đổi cận. Callback nghiệm một mình bỏ lỡ khoảng mà B giảm trong khi L đứng yên. Thu cả hai luồng sự kiện với cùng mốc thời gian, thêm trạng thái cuối. Callback Python và ghi log có chi phí, nên dùng cùng chế độ quan sát cho các cấu hình đem so.
 
@@ -543,7 +541,7 @@ Không lấy số liệu thời gian từ tài liệu OR-Tools áp vào dự án
 
 **8. Tại sao biến phụ max phải đủ rộng khi điểm không được chọn?** Vì phép max không có enforcement theo x; điểm mở sau hạn chuyến đi vẫn làm biến phụ nhận giờ mở, dù arrival/start quy ước về S.
 
-**9. Chứng minh W=H+1 chỉ trong một câu?** T nằm trong [0,H], U nguyên; tăng 1 U làm Z tăng ít nhất H+1−H=1. Nếu U bằng nhau, tăng Z tương đương giảm T.
+**9. Vì sao chỉ cần trọng số H?** Mỗi lượt ghé chiếm ít nhất một phút và lịch rỗng có T=0, nên T nằm trong [0,H−1]. Nếu hai lịch chênh nhau một điểm U thì lịch có U cao hơn thắng ít nhất H−(H−1)=1 điểm Z. Khi U bằng nhau, lịch ít phút đi đường hơn thắng.
 
 **10. Tối ưu rỗng bằng 0 cho biết gì?** Khi tối ưu chính xác và công thức hiện tại, không có tour không rỗng khả thi, vì mọi tour như vậy có Z≥1. `FEASIBLE` rỗng chưa cho kết luận đó.
 

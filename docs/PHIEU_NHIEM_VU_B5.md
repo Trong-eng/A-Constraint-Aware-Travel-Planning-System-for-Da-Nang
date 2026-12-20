@@ -77,15 +77,15 @@ Vẽ biểu đồ thông qua các metrics tính được.
 
 ## Kết quả đánh giá baseline trên 300 ca
 
-Ngày 11/12/2026, em chạy lại toàn bộ `b5-v1` với CP-SAT baseline, một worker, seed 0 và giới hạn giải 10 giây/ca. Bộ giải tìm được lịch có ít nhất một điểm ghé ở **240/300 ca (80%)**. Trong đó, **177/300 ca (59%)** được chứng minh tối ưu, 63 ca có nghiệm `FEASIBLE`. Cả 240 lịch đều qua kiểm tra với **0 vi phạm ràng buộc**. 60 lượt còn lại trả `UNKNOWN` dù mỗi ca đều có lịch minh chứng.
+Ngày 20/12/2026, em chạy lại 300 ca `b5-v1` với `Z = H × U − T`, một worker, seed 0 và giới hạn tìm kiếm 10 giây mỗi ca. CP-SAT gốc trả **244/300 lịch hợp lệ (81,33%)**, gồm 177 ca được chứng minh tối ưu (`OPTIMAL`) và 67 ca chưa có chứng minh (`FEASIBLE`). Cả 244 lịch đều qua kiểm tra với **0 vi phạm ràng buộc**. Có 56 lượt trả `UNKNOWN` dù mỗi ca đều có lịch minh chứng.
 
 | Quy mô | Có lịch hợp lệ | Chứng minh tối ưu | Thời gian giải trung vị | P95 toàn trình |
 | --- | ---: | ---: | ---: | ---: |
-| Small | 100/100 | 100/100 | 0,0061 giây | 0,0190 giây |
-| Medium | 89/100 | 71/100 | 0,2042 giây | 10,0108 giây |
-| Large | 51/100 | 6/100 | 10,0024 giây | 10,1075 giây |
-| **Toàn bộ** | **240/300** | **177/300** | **0,2042 giây** | **10,0891 giây** |
+| Small | 100/100 | 100/100 | 0,0057 giây | 0,0221 giây |
+| Medium | 88/100 | 71/100 | 0,1829 giây | 10,0116 giây |
+| Large | 56/100 | 6/100 | 10,0030 giây | 10,1082 giây |
+| **Toàn bộ** | 244/300 | 177/300 | 0,1829 giây | 10,0888 giây |
 
-Trên 240 lịch hợp lệ, trung vị tổng điểm thưởng là **6**, trung vị thời gian đi đường là **54 phút** và trung vị gap tương đối là **0%**. Riêng 51 ca Large có nghiệm đạt trung vị gap **237,06%**, tính theo khoảng cách giữa cận trên và giá trị nghiệm tìm được. Các ca chưa có nghiệm vẫn được tính trong tỷ lệ tìm lịch và P95. Trên tập đánh giá cuối, baseline tìm được **48/60 lịch** và chứng minh tối ưu **36/60 ca**.
+Trên 244 lịch hợp lệ, trung vị tổng điểm thưởng là **6**, trung vị thời gian đi đường là **54,5 phút** và trung vị gap tương đối là **0%**. Riêng 56 ca Large có lịch đạt trung vị gap **275,13%**. Các ca chưa có lịch vẫn được tính trong tỷ lệ tìm lịch và P95. Trong 60 ca đánh giá cuối, baseline tìm được **51/60 lịch** và chứng minh tối ưu **36/60 ca**.
 
 [Báo cáo tám chỉ số và bốn biểu đồ](../evaluation/results/b5-v1-baseline/report.md) · [Dữ liệu từng ca để so sánh phương pháp](../evaluation/results/b5-v1-baseline/trials.csv) · [Mã tạo báo cáo](../evaluation/b5_report.py).

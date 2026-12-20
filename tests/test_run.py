@@ -59,7 +59,7 @@ class MeasurementTests(unittest.TestCase):
             row, = json.loads((replay / "rows.json").read_text())
             self.assertTrue(row["hint"]["valid"])
             self.assertEqual(row["oracle_assessment"]["conclusion"], "optimal_match")
-            self.assertEqual((row["U"], row["T"], row["Z"]), (5, 30, 875))
+            self.assertEqual((row["U"], row["T"], row["Z"]), (5, 30, 870))
 
     def test_unknown_default_zero_is_not_a_bound_or_solution(self):
         m = outcome_metrics('UNKNOWN', None, None, None, 0, [])
@@ -94,7 +94,7 @@ class MeasurementTests(unittest.TestCase):
         cases = json.loads(CASES.read_text())['cases']
         case = next(c for c in cases if c['id'] == 'H01')
         row, log = run_one(case, 'baseline', 0, 2)
-        self.assertEqual((row['U'], row['T'], row['Z']), (5, 30, 875))
+        self.assertEqual((row['U'], row['T'], row['Z']), (5, 30, 870))
         self.assertTrue(row['validator_valid'])
         self.assertTrue(row['exact_optimal'])
         self.assertTrue(row['first_nonempty_total_seconds'] >= row['first_nonempty_seconds'])

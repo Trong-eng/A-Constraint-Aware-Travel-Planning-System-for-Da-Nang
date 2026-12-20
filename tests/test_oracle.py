@@ -41,7 +41,7 @@ class OracleTests(unittest.TestCase):
         self.assertIn(("C", "B", "A"), routes)
         self.assertEqual(result["feasible_count"], 10)
         self.assertEqual(result["optimal_count"], 2)
-        self.assertEqual(result["objective"], 875)
+        self.assertEqual(result["objective"], 870)
 
     def test_waiting_and_order_determine_deadline_feasibility(self):
         result = evaluate_route(self.cases["H06"], ["B", "A"])
@@ -49,7 +49,7 @@ class OracleTests(unittest.TestCase):
         self.assertEqual(result["stops"][1]["arrival_minutes"], 530)
         self.assertEqual(result["stops"][1]["start_minutes"], 540)
         self.assertEqual(result["return_minutes"], 580)
-        self.assertEqual(result["objective"], 475)
+        self.assertEqual(result["objective"], 470)
         other = evaluate_route(self.cases["H06"], ["A", "B"])
         self.assertFalse(other["feasible"])
         self.assertIn("deadline", other["errors"])
@@ -58,8 +58,8 @@ class OracleTests(unittest.TestCase):
         forward = evaluate_route(self.cases["H11"], ["A", "B"])
         reverse = evaluate_route(self.cases["H11"], ["B", "A"])
         self.assertTrue(forward["feasible"])
-        self.assertEqual((forward["travel_minutes"], forward["objective"]), (100, 805))
-        self.assertEqual((reverse["travel_minutes"], reverse["objective"]), (30, 875))
+        self.assertEqual((forward["travel_minutes"], forward["objective"]), (100, 800))
+        self.assertEqual((reverse["travel_minutes"], reverse["objective"]), (30, 870))
 
     def test_split_visit_and_fixed_show_keep_full_utility_with_one_ticket(self):
         case = self.cases["H01"]
@@ -123,7 +123,7 @@ class OracleTests(unittest.TestCase):
         case["places"][0]["tags"].append("culture")
         result = exhaustive_optimum(case)
         self.assertEqual((result["utility"], result["travel_minutes"], result["objective"]),
-                         (5, 0, 905))
+                         (5, 0, 900))
 
     def test_rejects_invalid_data_instead_of_certifying_it(self):
         mutations = [

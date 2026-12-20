@@ -1,18 +1,58 @@
 \chapter{Conclusion and Future Work}
 \label{ch:conclusion}
-\section{Contributions and Limitations}
-The project links a reviewed destination catalog to a daily scheduling model and a reproducible evaluation. Of 104 enriched attractions, 100 had a two-way car connection with Đà Nẵng Railway Station on the reference date. A single CP-SAT formulation represents the choice and order of visits, waiting, scheduled events and shared tickets. The priority given to utility over driving time follows directly from the trip horizon.
 
-The principal experimental result is the change in itinerary availability. Under a ten-second search allowance, greedy initialization raised the number of valid nonempty results from 240 to 300. The largest instances accounted for 49 of the additional routes. The change in proven optima was much smaller, from 177 to 178. On nine of the 240 matched requests the hinted configuration returned a lower score. A hint can be useful for finding a route without guaranteeing a better score on each run.
+\section{Conclusion}
 
-The experiment covers one date, one origin and requests with a known feasible visit. It cannot quantify performance on impossible trips or establish how often actual travelers would accept an itinerary. The matrix assumes fixed driving times. Weather processing belongs to the demonstration, and the benchmark provides no estimate of its effect on solution quality.
+This project developed DanangGo, a constraint-aware travel planning
+system that generates personalized one-day itineraries in Da Nang.
+It uses CP-SAT to select and schedule attractions while
+considering user preferences, opening hours, travel time, budget
+and weather conditions.
+
+A greedy heuristic was integrated into CP-SAT to provide an initial
+solution and improve the solver's ability to find feasible itineraries.
+
+Under a ten-second search limit, the baseline found valid itineraries
+on 244 of 300 requests (81.33\%). With the hint, CP-SAT found
+one on all 300. All returned routes passed validation. The largest
+group accounted for 44 of the 56 additional itineraries.
+
+The baseline proved optimality on 177 cases (59.00\%) and the
+hinted solver on 176 (58.67\%). The main benefit was finding a valid
+itinerary more often within the time limit. On 12 of the 244 requests
+where both configurations returned a route, the hint led to a lower score.
+
+Travelers can use the web app to set a time limit and budget, inspect
+the proposed route and request a new itinerary when their plans change.
 
 \section{Future Work}
-\lead{Evaluate robustness under repeated runs}
-Repeat paired measurements across solver seeds, machine loads and search limits. Compare equal end-to-end budgets as well as equal search budgets. Add requests with independently established infeasibility, multiple departure locations and archived weather scenarios. These extensions would test whether coverage remains high as the input distribution changes.
 
-\lead{Support changes during a trip}
-A remaining-trip model would record the current location and time, completed visits, paid tickets and remaining funds. It would also distinguish the current position from the required final destination. Time-dependent driving estimates and revised forecasts could then guide the rest of the day. A multi-day extension would additionally allocate visits across days.
+\subsection[Personalized Travel Guidance via Chat]{Personalized Conversational Travel Agent}
 
-\lead{Validate the preference model}
-Ask travelers to compare feasible itineraries without seeing the numerical scores. Evaluate preference agreement on held-out responses and measure post-trip satisfaction separately. These observations could inform the base reward, tag weights and willingness to exchange reward for shorter travel.
+A future direction is to develop DanangGo into a conversational
+AI agent that acts as a personal tour guide.
+
+Travelers could describe their interests, budget, available time
+and travel preferences through natural language conversations.
+The agent could ask follow-up questions, recommend suitable
+attractions and explain why particular destinations are selected.
+
+A Large Language Model (LLM) could interpret user requests and
+convert them into structured inputs for the CP-SAT solver.
+Travelers could also modify their itineraries through conversation,
+allowing the agent to generate updated plans that satisfy their
+new requirements.
+
+\subsection{Multi-Day Itinerary Planning}
+
+The current system focuses on single-day trips.
+Future work could extend the scheduling model to support
+two-day and three-day itineraries.
+
+The extended model would distribute attractions across multiple
+days while considering daily time limits, accommodation locations,
+opening hours, weather conditions and the overall travel budget.
+
+It could also avoid repeated visits and balance the number of
+activities across days, providing travelers with a more convenient
+and personalized travel experience.

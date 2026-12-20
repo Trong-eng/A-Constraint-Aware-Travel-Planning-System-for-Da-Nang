@@ -161,13 +161,13 @@ def _prepare(case):
                 if source == destination and value != 0:
                     raise ValueError("Diagonal travel must be zero")
 
-        # 4. Đặt W = H + 1, H là số phút từ lúc xuất phát đến hạn quay về.
-        # Với lịch hợp lệ: 0 <= T <= H và U là số nguyên. Vì vậy tăng U thêm
-        # 1 luôn có lợi hơn mọi mức giảm T có thể có. Tối đa Z = W*U - T
-        # tương đương ưu tiên U lớn nhất, sau đó chọn T nhỏ nhất khi U bằng nhau.
+        # 4. H là số phút từ lúc xuất phát đến hạn quay về. Mỗi lượt ghé
+        # cần ít nhất một phút. Vì vậy T <= H - 1 cho mọi tuyến khả thi,
+        # kể cả tuyến rỗng có T = 0. Trong Z = H*U - T, thêm một điểm U
+        # luôn có lợi hơn mọi mức tiết kiệm T. Khi U bằng nhau, ưu tiên T nhỏ.
         return {
             "origin": origin, "departure": departure, "deadline": deadline,
-            "budget": budget, "cap": cap, "weight": deadline - departure + 1,
+            "budget": budget, "cap": cap, "weight": deadline - departure,
             "places": places, "matrix": matrix,
         }
     except (KeyError, TypeError, AttributeError) as exc:
@@ -279,7 +279,7 @@ def exhaustive_optimum(case: dict) -> dict:
     1 + 3 + 6 + 6 = 16 tuyến, gồm cả lịch rỗng. Không chỉ xét n! tuyến ghé
     đủ mọi điểm: nghiệm tốt nhất có thể chỉ ghé một phần hoặc không ghé điểm nào.
 
-    Ví dụ H01 có hai tuyến A -> B và B -> A cùng đạt U=5, T=30, Z=875.
+    Ví dụ H01 có hai tuyến A -> B và B -> A cùng đạt U=5, T=30, Z=870.
     Hàm giữ một tuyến minh chứng và đếm số tuyến đồng hạng; không yêu cầu
     CP-SAT phải trả đúng tuyến minh chứng đó khi đối chiếu giá trị mục tiêu.
     """

@@ -114,7 +114,7 @@ class VariantTests(unittest.TestCase):
         case = copy.deepcopy(HAND["H01"])
         case["places"][2].update(open="15:00", close="16:00")
         planner, solver, plan = self.assert_optimum(case, {"bounds": True, "prune": True})
-        self.assertEqual(plan.solver.objective_value, 875)
+        self.assertEqual(plan.solver.objective_value, 870)
         self.assertEqual(solver.value(planner.variables.arrival[3]), 480)
         self.assertEqual(solver.value(planner.variables.start[3]), 480)
         index = next(i for i, v in enumerate(planner.model.proto.variables)
@@ -185,7 +185,7 @@ class VariantTests(unittest.TestCase):
         self.assertEqual(fixed.value(planner.objective), 0)
         free, status = solve_model(planner)
         self.assertEqual(status, cp_model.OPTIMAL)
-        self.assertEqual(free.value(planner.objective), 19)
+        self.assertEqual(free.value(planner.objective), 17)
 
     def test_hint_respects_waiting_and_unselected_aux_and_can_be_reapplied(self):
         case = copy.deepcopy(HAND["H06"])
@@ -201,7 +201,7 @@ class VariantTests(unittest.TestCase):
         solver, status = solve_model(planner, fix_hint=True)
         self.assertEqual(status, cp_model.OPTIMAL)
         self.assertEqual((second["utility"], second["travel_minutes"], second["objective"]),
-                         (5, 30, 475))
+                         (5, 30, 470))
         self.assertEqual(solver.value(planner.objective), second["objective"])
 
 

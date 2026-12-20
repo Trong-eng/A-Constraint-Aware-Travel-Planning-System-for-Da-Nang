@@ -25,7 +25,7 @@ def _route_scores(case, route):
     nodes = [origin, *route, origin]
     travel = sum(case["travel_minutes"][a][b] for a, b in zip(nodes, nodes[1:]))
     horizon = parse_time(request["end"]) - parse_time(request["start"])
-    return utility, travel, (horizon + 1) * utility - travel
+    return utility, travel, horizon * utility - travel
 
 
 def make_trial(case, row):

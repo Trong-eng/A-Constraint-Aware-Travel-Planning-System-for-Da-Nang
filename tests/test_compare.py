@@ -27,7 +27,7 @@ def solve_case(case):
 def only_b(status="FEASIBLE"):
     return TripPlan("ok", (Stop("B", "Địa điểm B", 490, 490, 520, 40000),),
                     530, 40000, 20,
-                    solver=SolverInfo(status, 2, 342, 181, 0.0, 875.0))
+                    solver=SolverInfo(status, 2, 340, 180, 0.0, 870.0))
 
 
 class ComparisonTests(unittest.TestCase):
@@ -55,7 +55,7 @@ class ComparisonTests(unittest.TestCase):
         plan = replace(plan, stops=(replace(plan.stops[0], name=self.case["places"][1]["name"]),))
         result = assess_plan(self.case, self.optimum, plan)
         self.assertTrue(result["validator_valid"])
-        self.assertEqual(result["delta"], 533)
+        self.assertEqual(result["delta"], 530)
         self.assertEqual(result["conclusion"], "suboptimal_feasible")
         self.assertFalse(result["optimality_confirmed"])
         result = assess_plan(self.case, self.optimum,
@@ -71,9 +71,9 @@ class ComparisonTests(unittest.TestCase):
 
     def test_forged_objective_metadata_cannot_receive_clean_confirmation(self):
         plan = solve_case(self.case)
-        forged = replace(plan, solver=replace(plan.solver, objective_value=876))
+        forged = replace(plan, solver=replace(plan.solver, objective_value=871))
         result = assess_plan(self.case, self.optimum, forged)
-        self.assertEqual(result["recomputed"]["objective"], 875)
+        self.assertEqual(result["recomputed"]["objective"], 870)
         self.assertEqual(result["conclusion"], "metadata_error")
         self.assertTrue(result["metadata_errors"])
         self.assertFalse(result["optimality_confirmed"])
@@ -110,7 +110,7 @@ class ComparisonTests(unittest.TestCase):
 
     def test_unknown_is_not_an_empty_optimum(self):
         plan = TripPlan("unknown", (), 480, 0, 0, "Chưa có nghiệm",
-                        SolverInfo("UNKNOWN", None, None, 181, 0.0))
+                        SolverInfo("UNKNOWN", None, None, 180, 0.0))
         result = assess_plan(self.case, self.optimum, plan)
         self.assertEqual(result["conclusion"], "no_solution")
         self.assertIsNone(result["validator_valid"])
@@ -119,7 +119,7 @@ class ComparisonTests(unittest.TestCase):
 
     def test_feasible_empty_remains_unresolved(self):
         plan = TripPlan("unknown", (), 480, 0, 0, "Mới tìm thấy lịch rỗng",
-                        SolverInfo("FEASIBLE", 0, 0, 181, 0.0, 875.0))
+                        SolverInfo("FEASIBLE", 0, 0, 180, 0.0, 870.0))
         result = assess_plan(self.case, self.optimum, plan)
         self.assertEqual(result["conclusion"], "unresolved_empty")
         self.assertIsNone(result["validator_valid"])
@@ -127,7 +127,7 @@ class ComparisonTests(unittest.TestCase):
 
     def test_false_no_plan_claim_is_detected_by_oracle(self):
         plan = TripPlan("no_feasible_plan", (), 480, 0, 0, "Claimed empty optimum",
-                        SolverInfo("OPTIMAL", 0, 0, 181, 0.0, 0.0))
+                        SolverInfo("OPTIMAL", 0, 0, 180, 0.0, 0.0))
         result = assess_plan(self.case, self.optimum, plan)
         self.assertTrue(result["validator_valid"])
         self.assertEqual(result["conclusion"], "no_plan_claim_contradicted")
@@ -144,12 +144,12 @@ class ComparisonTests(unittest.TestCase):
         plan = TripPlan("ok", (
             Stop("B", names["B"], 490, 490, 520, 40000),
             Stop("A", names["A"], 530, 530, 560, 60000)),
-            570, 100000, 30, solver=SolverInfo("OPTIMAL", 5, 875, 181, 0.0, 875.0))
+            570, 100000, 30, solver=SolverInfo("OPTIMAL", 5, 870, 180, 0.0, 870.0))
         self.assertTrue(assess_plan(self.case, self.optimum, plan)["optimality_confirmed"])
 
     def test_hand_mismatch_blocks_all_solver_comparisons(self):
         expected = json.loads(EXPECTED_PATH.read_text())
-        expected["cases"][0]["objective"] = 876
+        expected["cases"][0]["objective"] = 871
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "wrong.json"
             path.write_text(json.dumps(expected))
@@ -190,11 +190,11 @@ class ComparisonTests(unittest.TestCase):
             report = (Path(tmp) / "report.md").read_text()
             self.assertIn("H01", report)
             self.assertIn("H12", report)
-            self.assertIn("875", report)
+            self.assertIn("870", report)
 
     def test_cli_hand_mismatch_exits_nonzero_and_saves_evidence(self):
         expected = json.loads(EXPECTED_PATH.read_text())
-        expected["cases"][0]["objective"] = 876
+        expected["cases"][0]["objective"] = 871
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "expected.json"
             path.write_text(json.dumps(expected))

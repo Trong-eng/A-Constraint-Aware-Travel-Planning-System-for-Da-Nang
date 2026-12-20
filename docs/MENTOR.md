@@ -86,23 +86,26 @@ Chỉ cộng tiền vé. Chi phí di chuyển, ăn uống và lưu trú chưa c�
 
 ## Hàm mục tiêu — `set_objective()`
 
-Đặt `U = Σ(i∈P) u_i × x_i`, `T = Σ((i,j)∈A) τ_ij × y_ij`, `W = H + 1`:
+Gọi `U = Σ(i∈P) u_i × x_i` là tổng tiện ích và `T = Σ((i,j)∈A) τ_ij × y_ij`
+là số phút di chuyển, kể cả chặng về. Trọng số của `U` là `H = E − S`.
 
 ```text
-maximize Z = W × U − T
+maximize Z = H × U − T
 ```
 
-Mọi lịch khả thi có `0 ≤ T ≤ H`: di chuyển, tham quan và chờ đều không âm và phải
-nằm trong khung chuyến đi. Nếu lịch A hơn lịch B ít nhất 1 tiện ích thì:
+Mỗi lượt ghé cần ít nhất một phút, nên lịch có điểm ghé còn nhiều nhất
+`H − 1` phút để đi đường. Lịch rỗng có `T = 0`. Vì vậy mọi lịch khả thi
+đều thỏa `0 ≤ T ≤ H − 1`. Với cùng yêu cầu, nếu `U_A > U_B` thì
+`U_A − U_B ≥ 1` vì tiện ích là số nguyên.
 
 ```text
-Z_A − Z_B = (H + 1)(U_A − U_B) − (T_A − T_B)
-          ≥ (H + 1) − H = 1 > 0
+Z_A − Z_B = H(U_A − U_B) − (T_A − T_B)
+          ≥ H − (H − 1) = 1 > 0
 ```
 
-Vì thế tiện ích được ưu tiên tuyệt đối; khi `U` bằng nhau, tối đa `Z` tương đương
-tối thiểu `T`. Đây là **một hàm mục tiêu vô hướng với hai mức ưu tiên**, không phải
-thuật toán tìm biên Pareto. Không có mục tiêu riêng cho tiền vé hoặc giờ về.
+Một điểm tiện ích tăng thêm luôn có giá trị lớn hơn mọi mức tiết kiệm
+thời gian di chuyển. Khi `U` bằng nhau, tối đa `Z` tương đương tối thiểu
+`T`. Tiền vé và hạn quay về là các ràng buộc.
 
 `u_i` gồm cả thưởng ghé điểm lẫn thưởng sở thích. Ví dụ, 4 điểm không khớp thẻ
 được 4 tiện ích, cao hơn 1 điểm khớp 2 thẻ được 3. Cần thống nhất ý nghĩa của

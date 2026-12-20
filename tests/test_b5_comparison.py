@@ -51,7 +51,7 @@ class ComparisonTests(unittest.TestCase):
         for key in ("optimality_rate", "optimal_count", "gap_percent_median"):
             self.assertIsNone(totals[key])
         pair, = pair_trials([self.baseline], [self.hint], [self.greedy])
-        self.assertEqual((pair["certified_Z"], pair["hint_vs_baseline"], pair["delta_Z"]), (875, "equal", 0))
+        self.assertEqual((pair["certified_Z"], pair["hint_vs_baseline"], pair["delta_Z"]), (870, "equal", 0))
 
     def test_unknown_is_not_scored_as_zero_or_replaced_with_greedy(self):
         unknown = make_trial(self.case, {"status": "UNKNOWN", "seed": 0, "metrics": {"total_seconds": 10}})

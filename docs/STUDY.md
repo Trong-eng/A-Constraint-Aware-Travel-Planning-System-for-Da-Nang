@@ -69,16 +69,16 @@ Với mỗi điểm, **tiện ích = 1 + số thẻ sở thích khớp khác nha
 ghé thêm địa điểm; phần còn lại thưởng cho sở thích. Thẻ khớp chính xác, phân biệt
 hoa/thường; thẻ trùng không tăng điểm.
 
-Gọi `H = giờ kết thúc − giờ bắt đầu`, solver tối đa hóa:
+Gọi `H` là số phút từ lúc xuất phát đến hạn quay về. Bộ giải tối đa hóa giá trị sau.
 
 ```text
-(H + 1) × tổng tiện ích − tổng phút di chuyển
+Z = H × tổng tiện ích − tổng phút di chuyển
 ```
 
-Tổng di chuyển gồm cả đường về. Với lịch hợp lệ, tổng này không vượt `H`, nên tăng
-1 tiện ích luôn quan trọng hơn mọi mức tiết kiệm di chuyển. Khi tiện ích bằng nhau,
-lịch di chuyển ít hơn được ưu tiên. Đây là một mục tiêu vô hướng thể hiện hai mức
-ưu tiên, không phải tìm tập nghiệm Pareto.
+Tổng thời gian di chuyển gồm cả chặng về. Vì mỗi lượt ghé cần ít nhất một phút,
+thời gian lái xe không vượt quá `H − 1` phút. Lịch rỗng có thời gian lái xe bằng 0.
+Thêm một điểm tiện ích làm phần thưởng tăng `H`, đủ bù mọi chênh lệch thời gian
+lái xe. Khi hai lịch bằng điểm tiện ích, lịch di chuyển ít hơn được ưu tiên.
 
 **Công thức này quy định cách đánh giá lịch.** Ví dụ,
 4 điểm không khớp sở thích có tổng tiện ích 4, có thể thắng 1 điểm khớp 2 thẻ với
