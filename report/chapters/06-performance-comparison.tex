@@ -148,13 +148,17 @@ the baseline proved optimality on one additional Medium request.
 A feasible starting route can help the solver find an itinerary early.
 It still needs to rule out every better route to prove optimality.
 
-\textbf{Interpreting the timing results.}
-The median time to build, check and attach a hint was
-3.46~ms. P95 total latency rose by 67.5~ms.
-The two measures describe different parts of the calculation.
-The hint can also change the search itself, and machine load
-can vary between batches. One run per method and request cannot
-isolate the effect of initialization on latency.
+\textbf{More valid itineraries with a small increase in latency.}
+Under the same ten-second search limit, CP-SAT returned a valid itinerary
+for 56 more requests with the greedy hint (300 instead of 244).
+The feasibility rate rose from 81.33\% to 100\%, a gain of 18.67 percentage
+points, while P95 total latency increased by only 67.5~ms (0.67\%).
+Median search time fell by 31.4~ms (Figure~\ref{fig:timing}).
+
+Building, checking and attaching the hint took a median of 3.46~ms.
+The hint can also change how CP-SAT searches, and machine load can
+vary between runs. With one run per method per request, we cannot
+attribute the entire change in P95 latency to hint preparation.
 
 \begin{figure}[H]
 \centering
