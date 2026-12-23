@@ -15,7 +15,7 @@
 
    Ma trận hiện tại gồm **105 vị trí** vì tính cả **104 địa điểm tham quan** và **Ga Đà Nẵng** làm nơi xuất phát, quay về. Trong 104 địa điểm, OSRM tìm được đường ô tô cho cả chiều đi từ ga và chiều về ga ở **100 điểm**. [Bảng tọa độ và nguồn đối chiếu](../data/enriched/coordinates.csv) · [Ma trận OSRM gốc](../data/enriched/matrix.json)
 
-   Tệp `travel_minutes.json` lưu số phút đi ô tô giữa 105 vị trí. Để tra một chặng, dùng mã trong `places.json` để tìm điểm đi rồi điểm đến.  [travel_minutes.json – bảng thời gian di chuyển theo từng chiều](../data/enriched/exports/2026-12-05/travel_minutes.json)
+   Tệp [travel_minutes.json](../data/enriched/exports/2026-12-05/travel_minutes.json) lưu số phút đi ô tô giữa 105 vị trí. Để tra một chặng, tìm tên điểm đi ở lớp ngoài rồi tìm tên điểm đến ở lớp trong. Giá trị `null` nghĩa là OSRM không tìm được tuyến ô tô theo chiều đó.
 
 3. **Cho khách chọn thời gian tham quan cho chuyến đi.** Ban đầu, bộ lập lịch dùng ba đầu vào cho 8 địa điểm mẫu gồm yêu cầu của khách (`request`), danh sách địa điểm (`places`) và bảng thời gian di chuyển giữa các điểm (`travel_minutes`). Mỗi địa điểm mẫu đã có sẵn số phút tham quan (`visit_minutes`), chẳng hạn 60 phút ở bảo tàng và 75 phút ở khu di sản. Tệp lịch sử `data/places.json` chứa 8 địa điểm mẫu của phiên bản đầu.
 

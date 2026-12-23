@@ -38,10 +38,13 @@ cùng nguồn áp dụng. Ngày 05/12/2026 có 100 địa điểm đáp ứng đ
 giải. Bốn điểm thiếu tuyến ô tô đi và về từ Ga Đà Nẵng. Giờ trong ngày và ngân sách của khách quyết định những điểm có thể ghé trong một lịch cụ thể. [Kết quả kiểm tra 104 điểm](../docs/LAP_LICH_16_DIA_DIEM.md). Hồ sơ tra cứu toàn
 bộ 206 điểm của snapshot nằm trong [bản đối chiếu ngày 03/12/2026](review/2026-12-03-full/gaps.csv).
 
-Bản xuất tham khảo ngày 05/12/2026 gồm [104 hồ sơ địa điểm](enriched/exports/2026-12-05/places.json)
-và [bảng phút di chuyển](enriched/exports/2026-12-05/travel_minutes.json).
-Dùng `travel_planner --snapshot latest` với yêu cầu chuyến đi để xuất các
-điểm đủ điều kiện theo ngày và ba tệp đúng định dạng của bộ giải.
+### Tra cứu nhanh ngày 05/12/2026
+
+- [places.json](enriched/exports/2026-12-05/places.json) xếp 104 địa điểm theo tên. Mỗi mục ghi giá vé bằng đồng, khung giờ, thẻ sở thích, tọa độ và số phút đi từ ga (`minutes_from_station`) và về ga (`minutes_to_station`). Với `fixed_start`, mỗi khung giờ là một suất diễn trọn vẹn. Trường `reference_options` đánh dấu giờ hoặc giá vé tham khảo. Dùng `place_id` để xem nguồn và điều kiện áp dụng trong [catalog.json](enriched/catalog.json).
+- [travel_minutes.json](enriched/exports/2026-12-05/travel_minutes.json) dùng tên điểm đi ở lớp ngoài, tên điểm đến ở lớp trong. Tìm `"Công viên APEC": {` rồi tìm `"Chợ Hàn"` trong mục đó để thấy chiều đi mất 2 phút. Chiều về mất 3 phút. Giá trị `null` nghĩa là OSRM không tìm được tuyến ô tô cho chiều đó.
+
+Hai tệp này chỉ dùng để tra cứu. Demo đọc ma trận gốc và áp dụng giá, giờ theo ngày đi.
+Để lấy ba tệp đầu vào theo mã địa điểm cho bộ giải, thêm `--output-dir` với đường dẫn thư mục mới hoặc rỗng vào lệnh lập lịch ở trên.
 
 ## Kết quả ngày 30/11/2026
 

@@ -5,5 +5,6 @@
   "end": "17:00",
   "budget_vnd": 200000,
   "interests": ["history", "culture", "art"],
-  "visit_minutes": 45
+  "visit_minutes": 45,
+  "max_travel_minutes": 90
 }
