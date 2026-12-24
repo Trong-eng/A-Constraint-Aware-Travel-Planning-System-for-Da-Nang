@@ -17,6 +17,7 @@ from demo.api import app
 from tests.weather_reference import reference_day
 from demo.planning import REFERENCE_DATE, _dataset, catalog_for_demo, prepare_trip
 from travel_planner.models import SolverInfo, TripPlan, parse_time
+from travel_planner.solver import plan_trip
 
 
 class DemoTests(unittest.IsolatedAsyncioTestCase):
@@ -113,6 +114,22 @@ class DemoTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(stop["travel_minutes"], parse_time(stop["arrival"]) - parse_time(self.body["start"]))
         self.assertEqual(result["return_travel_minutes"], parse_time(result["return_time"]) - parse_time(stop["end"]))
         self.assertEqual(result["total_travel_minutes"], stop["travel_minutes"] + result["return_travel_minutes"])
+
+    async def test_solver_time_limit_is_per_request_and_defaults_to_ten_seconds(self):
+        for options, expected in (({"time_limit_seconds": 2}, 2), ({"time_limit_seconds": 60}, 60), ({}, 10)):
+            body = {**self.body, **options}
+            with self.subTest(options=options), patch("demo.planning.plan_trip", wraps=plan_trip) as solve:
+                response = await self.client.post("/api/plan", json=body)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.json()["request"], body)
+                self.assertEqual(solve.call_args.kwargs["time_limit_seconds"], expected)
+
+    async def test_solver_time_limit_requires_integer_seconds_above_one(self):
+        for value in (-1, 0, 1, 2.5, 2.0, True, "2", "", None):
+            with self.subTest(value=value):
+                response = await self.client.post("/api/plan", json={**self.body, "time_limit_seconds": value})
+                self.assertEqual(response.status_code, 422)
+                self.assertIn("giây", response.json()["detail"])
 
     async def test_real_station_trip_allows_all_100_attractions(self):
         station = self.landmarks["Ga Đà Nẵng"]

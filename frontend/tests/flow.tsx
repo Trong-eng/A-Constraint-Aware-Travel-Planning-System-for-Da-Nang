@@ -1,6 +1,7 @@
 // Component + ASGI contract test. Runs without a browser, external tiles or a listening port.
 import { strict as assert } from 'node:assert'
 import { execFileSync } from 'node:child_process'
+import { JSDOM } from 'jsdom'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { type Catalog, type Result, type Trip, defaults, presets, searchPlaces, interests, visitTime, waitTime, minutes } from '../src/model'
 import { TripForm } from '../src/TripForm'
@@ -57,7 +58,7 @@ for (const place of catalog.places) {
 console.log('OK · 100 thẻ giới thiệu, 100 liên kết riêng và nguồn bài viết')
 const {name,...sample}=presets.find(p=>p.name==='Hai giờ buổi sáng')!
 const first={...defaultTrip,...sample,visit_date:catalog.visit_date,origin_id:bridge.id}
-const second={...first,origin_id:market.id, budget_vnd:0, end:'09:30'}
+const second={...first,origin_id:market.id, budget_vnd:0, end:'09:30',time_limit_seconds:2}
 const station={...defaultTrip,...sample,visit_date:catalog.visit_date}
 const results=[first,second,station].map((trip,i)=>{
   const origin=['Cầu Rồng','Chợ Hàn','Ga Đà Nẵng'][i]
@@ -66,6 +67,13 @@ const results=[first,second,station].map((trip,i)=>{
   assert.ok(form.includes(origin))
   assert.ok(form.includes("Tránh mưa theo giờ"))
   assert.ok(form.includes(i?'Lập lại lịch trình':'Lập lịch trình'))
+  const limit=JSDOM.fragment(form).querySelector<HTMLInputElement>('input[name="time_limit_seconds"]')
+  assert.ok(limit,'Missing solver time limit in trip form')
+  assert.equal(limit.valueAsNumber,i===1?2:10)
+  for(const raw of ['', '-1', '0', '1', '2.5', '2', '60']){
+    limit.value=raw
+    assert.equal(limit.checkValidity(),raw==='2'||raw==='60',`Time limit "${raw}"`)
+  }
   const result:Result=api(trip)
   assert.deepEqual(result.request,trip)
   assert.equal(result.status,'ok')
@@ -90,12 +98,18 @@ const results=[first,second,station].map((trip,i)=>{
   }
   const details=renderToStaticMarkup(<Details request={trip} result={result}/>)
   assert.ok(details.includes(result.solver.status))
+  assert.ok(details.includes(i===1?'<dd>2 giây</dd>':'<dd>10 giây</dd>'))
   assert.ok(renderToStaticMarkup(<JsonView data={result}/>).includes(trip.origin_id))
   console.log('OK', origin,result.solver.status,result.stops.length,'điểm',result.return_time)
   return result
 })
 const comparison=renderToStaticMarkup(<Comparison cur={results[1]} prev={results[0]} catalog={catalog}/>)
 assert.ok(comparison.includes('Chợ Hàn') && comparison.includes('Cầu Rồng'))
+assert.ok(comparison.includes('10 giây') && comparison.includes('2 giây'))
+const unknown:Result={...results[1],status:'unknown',stops:[]}
+const timeout=renderToStaticMarkup(<Itinerary result={unknown} catalog={catalog} edit={noop} compare={noop} details={noop} select={noop}/>)
+assert.match(timeout,/2 giây/)
+assert.doesNotMatch(timeout,/10 giây/)
 const empty:Result=api({...second,end:'08:01'})
 assert.equal(empty.status,'no_feasible_plan')
 assert.match(renderToStaticMarkup(<Itinerary result={empty} catalog={catalog} edit={noop} compare={noop} details={noop} select={noop}/>),/Không có lịch phù hợp/)

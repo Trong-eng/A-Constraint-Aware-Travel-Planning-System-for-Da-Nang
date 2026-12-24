@@ -20,7 +20,7 @@ export type Catalog = {
 }
 export type Trip = {
   origin_id: string; visit_date: string; start: string; end: string; budget_vnd: number
-  visit_minutes: number; max_travel_minutes?: number; interests: string[]
+  visit_minutes: number; max_travel_minutes?: number; interests: string[]; time_limit_seconds: number
 }
 export type Stop = {
   environment?: EnvironmentType; rain_probability?: number
@@ -54,10 +54,13 @@ export const presets = [
   { name: 'Khám phá văn hóa', start: '08:00', end: '17:00', budget_vnd: 300000, visit_minutes: 45, max_travel_minutes: 90, interests: ['culture','history'] },
   { name: 'Chiều tối ven biển', start: '14:00', end: '20:00', budget_vnd: 150000, visit_minutes: 60, max_travel_minutes: 90, interests: ['nature','beach'] },
 ]
+export const DEFAULT_TIME_LIMIT_SECONDS = 10
+export const validTimeLimit = (seconds: number) => Number.isSafeInteger(seconds) && seconds > 1
 export const defaults = (catalog: Catalog): Trip => ({
   origin_id: (catalog.places.find(p => p.origin_only) ?? catalog.places[0]).id,
   visit_date: catalog.default_date, start: '08:00', end: '17:00', budget_vnd: 500000,
   visit_minutes: 45, max_travel_minutes: 90, interests: ['culture', 'nature'],
+  time_limit_seconds: DEFAULT_TIME_LIMIT_SECONDS,
 })
 export const money = (value: number) => value.toLocaleString('vi-VN') + ' đ'
 export const formatDate = (value: string) => value.split('-').reverse().join('/')
@@ -75,9 +78,12 @@ export const searchPlaces = (c: Catalog, q: string) => {
 }
 
 export async function loadJson<T>(path: string, body?: Trip): Promise<T> {
+  // Allow time for weather and network requests in addition to CP-SAT's search.
+  const timeoutMs = 45_000 + (body?.time_limit_seconds ?? 0) * 1000
   const res = await fetch(path, {
     ...(body ? {method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body)} : {}),
-    signal: AbortSignal.timeout(45000),
+    // Larger delays can overflow a signed 32-bit browser timer and fire immediately.
+    signal: timeoutMs <= 2_147_483_647 ? AbortSignal.timeout(timeoutMs) : undefined,
   })
   if (!res.ok) {
     const data = await res.json().catch(() => null)

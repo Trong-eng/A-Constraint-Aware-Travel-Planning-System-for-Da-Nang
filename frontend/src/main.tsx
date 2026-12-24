@@ -8,7 +8,7 @@ import '@fontsource/be-vietnam-pro/700.css'
 import '@fontsource/be-vietnam-pro/800.css'
 import 'leaflet/dist/leaflet.css'
 import './style.css'
-import { type Trip, type Catalog, type Result, type Place, defaults, loadJson, lookup, money, formatDate, presets } from './model'
+import { type Trip, type Catalog, type Result, type Place, DEFAULT_TIME_LIMIT_SECONDS, defaults, loadJson, lookup, money, formatDate, presets } from './model'
 import { TripForm } from './TripForm'
 import { Itinerary, Comparison, Details, JsonView } from './Itinerary'
 import { TripMap } from './TripMap'
@@ -51,14 +51,18 @@ function Help({catalog}:{catalog:Catalog}){
     <p>Ngân sách chỉ tính tiền vé. Thời gian ghé áp dụng cho từng nơi thông thường. Suất diễn luôn theo giờ bắt đầu và kết thúc của chương trình. Các điểm dùng chung một vé chỉ tính tiền một lần.</p>
     <p>Giới hạn đi đường tính tổng số phút trên ô tô, gồm cả lượt về. Xóa giá trị nếu không muốn đặt giới hạn. Mỗi nơi ghé được 1 điểm, cộng thêm 1 cho mỗi sở thích trùng khớp.</p>
     <h3>Lập lịch và so sánh</h3>
-    <p>Nhấn “Lập lịch trình” để chạy CP-SAT với giới hạn 10 giây. Chọn một điểm trong lịch để tìm trên bản đồ. Thay đổi yêu cầu và lập lại để so sánh hai kết quả.</p>
+    <p>“Thời gian giải tối đa” mặc định là {DEFAULT_TIME_LIMIT_SECONDS} giây. Bạn có thể nhập số nguyên từ 2 trở lên. Giới hạn này chỉ áp dụng cho bước tìm lịch của CP-SAT. Thời gian lấy dự báo và kiểm tra kết quả được tính riêng.</p>
+    <p>Nhấn “Lập lịch trình” để bắt đầu. Chọn một điểm trong lịch để tìm trên bản đồ. Thay đổi yêu cầu và lập lại để so sánh hai kết quả.</p>
     <p>Đường nối các ghim minh họa thứ tự ghé. Thời gian ô tô lấy từ ma trận OSRM đã lưu theo từng chiều. Giờ đi thực tế có thể khác do giao thông.</p>
   </div>
 }
 function loadHistory(catalog:Catalog):Result[]{
   try{
-    const saved=JSON.parse(localStorage.getItem(historyKey)||'[]')
-    return saved.filter((r:Result)=>r.status==='ok'&&r.validation.valid&&lookup(catalog,r.request.origin_id)&&r.stops.every(s=>lookup(catalog,s.place_id))).slice(0,10)
+    const saved:Result[]=JSON.parse(localStorage.getItem(historyKey)||'[]')
+    const plans=saved.filter(r=>r.status==='ok'&&r.validation.valid&&lookup(catalog,r.request.origin_id)&&r.stops.every(s=>lookup(catalog,s.place_id))).slice(0,10)
+    // Earlier versions used a fixed search limit and did not save it.
+    for (const plan of plans) plan.request.time_limit_seconds ??= DEFAULT_TIME_LIMIT_SECONDS
+    return plans
   }catch{return []}
 }
 
@@ -160,7 +164,7 @@ function Planner({catalog}:{catalog:Catalog}){
       {(overlay==='origin'||overlay==='catalog')&&<PlaceList mode={overlay} catalog={catalog} origin={origin} onChoose={overlay==='origin'?chooseOrigin:showMapPlace}/>}
       {overlay==='help'&&<Help catalog={catalog}/>}
       {overlay==='presets'&&<>
-        <p className="muted">Mẫu sẽ điền các thông số và sở thích, giữ nguyên ngày và điểm xuất phát của bạn.</p>
+        <p className="muted">Kịch bản mẫu giữ nguyên ngày, điểm xuất phát và thời gian giải tối đa của bạn.</p>
         {presets.map(({name,...settings},i)=>{const Icon=presetIcons[i];return <button className="place-row" key={name} onClick={()=>{change({...trip,...settings});setPreset(name);close()}}>
           <i><Icon size={20}/></i><span><b>{name}</b><small>{settings.start} – {settings.end} · {money(settings.budget_vnd)} · {settings.visit_minutes} phút/điểm</small></span><ChevronRight size={17}/>
         </button>})}</>}

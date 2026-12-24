@@ -16,7 +16,7 @@ from travel_planner.models import InputError
 from travel_planner.solver import SolverError
 
 from .forecast import ForecastError, date_limits, local_today
-from .planning import catalog_for_demo, solve_trip
+from .planning import DEFAULT_TIME_LIMIT_SECONDS, catalog_for_demo, solve_trip
 
 
 app = FastAPI(title="Lập lịch du lịch Đà Nẵng")
@@ -34,6 +34,7 @@ class PlanRequest(BaseModel):
     interests: list[str]
     visit_minutes: int = Field(gt=0, le=1440)
     max_travel_minutes: int | None = Field(default=None, ge=0)
+    time_limit_seconds: int = Field(default=DEFAULT_TIME_LIMIT_SECONDS, gt=1)
 
 
 @app.exception_handler(RequestValidationError)
@@ -47,6 +48,7 @@ async def invalid_fields(request: Request, exc: RequestValidationError):
         "interests": "Hãy gửi danh sách sở thích, có thể để danh sách trống.",
         "visit_minutes": "Thời lượng tham quan phải từ 1 đến 1.440 phút.",
         "max_travel_minutes": "Giới hạn đi đường phải là số phút nguyên không âm hoặc để trống.",
+        "time_limit_seconds": "Thời gian giải tối đa phải là số nguyên lớn hơn 1 giây.",
     }
     location = exc.errors()[0]["loc"]
     field = location[1] if len(location) > 1 else None
@@ -81,7 +83,7 @@ def catalog():
 @app.post("/api/plan")
 def plan(body: PlanRequest):
     try:
-        return solve_trip(body.model_dump(exclude_none=True))
+        return solve_trip(body.model_dump(exclude_none=True, exclude_unset=True))
     except InputError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
     except ForecastError as exc:

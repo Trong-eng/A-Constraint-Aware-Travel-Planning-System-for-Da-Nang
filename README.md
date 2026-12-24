@@ -26,7 +26,7 @@ Script tạo môi trường Python riêng, cài các gói cần thiết, biên d
 - **Thiếu công cụ** — Kiểm tra `python3 --version`, `node --version` và `npm --version`. Nếu máy dùng Python khác làm mặc định, chạy `python3.12 -m venv .venv` trước lần khởi động đầu tiên.
 - **Cổng 8765 đã bận** — Chạy `PORT=8766 ./demo.sh` rồi mở [http://127.0.0.1:8766](http://127.0.0.1:8766).
 - **Không tải được dự báo** — Kiểm tra kết nối, chọn ngày trong khoảng cho phép hoặc thử lại sau vài phút. Ứng dụng dừng lập lịch khi thiếu dữ liệu mưa cần thiết.
-- **Chưa tìm được lịch** — Thử kéo dài chuyến đi, giảm thời lượng ghé hoặc tăng giới hạn đi đường. Mở **CP-SAT** để xem trạng thái và yêu cầu đã gửi.
+- **Chưa tìm được lịch** — Mở **CP-SAT** để xem trạng thái. Nếu bộ giải hết giờ (`UNKNOWN`), thử tăng **Thời gian giải tối đa**. Nếu không có lịch phù hợp, thử kéo dài chuyến đi, giảm thời lượng ghé hoặc tăng giới hạn đi đường.
 
 </details>
 
@@ -49,7 +49,9 @@ Script tạo môi trường Python riêng, cài các gói cần thiết, biên d
 - **Tránh mưa.** Với 46 điểm ngoài trời và 32 điểm kết hợp, cả lượt ghé phải nằm trong các giờ có xác suất mưa **không quá 50%**. Ví dụ, nếu xác suất mưa từ 15:00 là 60%, khách có thể kết thúc lượt ghé lúc 15:00 nhưng không thể ở đến 15:01. Quy tắc này không áp dụng cho 22 điểm trong nhà, thời gian chờ hay di chuyển.
 - **Sở thích.** Mỗi điểm ghé được 1 điểm thưởng, cộng 1 điểm cho mỗi thẻ trùng sở thích. Bộ giải ưu tiên tổng điểm thưởng cao nhất. Khi bằng điểm, lịch có ít phút đi đường hơn được ưu tiên.
 
-Giao diện **React + Leaflet** gửi biểu mẫu tới **FastAPI**. Máy chủ lấy dự báo theo giờ từ Open-Meteo, lọc khung giờ tham quan rồi dùng **Greedy** để gợi ý một lịch ban đầu. **OR-Tools CP-SAT** có tối đa 10 giây để tìm lịch tốt hơn. Hệ thống kiểm tra lại lịch với yêu cầu và dữ liệu thời tiết trước khi trả kết quả.
+Giao diện **React + Leaflet** gửi biểu mẫu tới **FastAPI**. Máy chủ lấy dự báo theo giờ từ Open-Meteo, lọc khung giờ tham quan rồi dùng **Greedy** để gợi ý một lịch ban đầu. **OR-Tools CP-SAT** tìm lịch tốt hơn. Hệ thống kiểm tra lại lịch với yêu cầu và dữ liệu thời tiết trước khi trả kết quả.
+
+**Thời gian giải tối đa** mặc định là **10 giây**. Bạn có thể nhập số giây nguyên từ **2** trở lên cho từng lần lập lịch (trường `time_limit_seconds` của `POST /api/plan`). Giới hạn chỉ áp dụng cho bước tìm kiếm của CP-SAT. Thời gian lấy dự báo và kiểm tra lịch được tính riêng.
 
 | Thành phần | Điều cần biết khi dùng |
 | --- | --- |

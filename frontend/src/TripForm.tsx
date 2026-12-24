@@ -1,7 +1,9 @@
 import {useState, type FormEvent} from 'react'
 import { WeatherRule } from './Weather'
-import { CalendarDays, ChevronDown, Clock3, CircleHelp, MapPin, RotateCcw, Route, SlidersHorizontal, Wallet, CarFront, Timer, Check, LoaderCircle, ChevronUp } from 'lucide-react'
-import { type Trip, type Catalog, defaults, lookup, formatDate, interests } from './model'
+import { CalendarDays, ChevronDown, Clock3, CircleHelp, Hourglass, MapPin, RotateCcw, Route, SlidersHorizontal, Wallet, CarFront, Timer, Check, LoaderCircle, ChevronUp } from 'lucide-react'
+import { type Trip, type Catalog, DEFAULT_TIME_LIMIT_SECONDS, defaults, lookup, formatDate, interests, validTimeLimit } from './model'
+
+const limitError = 'Thời gian giải tối đa phải là số nguyên từ 2 giây trở lên.'
 
 type FormProps = {
   catalog: Catalog; trip: Trip; change: (next: Trip) => void; solve: (next: Trip) => void
@@ -18,6 +20,7 @@ export function TripForm({catalog,trip,change,solve,chooseOrigin,choosePreset,pr
     if (busy) return
     if (trip.start >= trip.end) {setInvalid('Giờ về phải sau giờ đi trong cùng một ngày.'); return}
     if (!Number.isSafeInteger(trip.budget_vnd)) {setInvalid('Vui lòng nhập ngân sách vé.'); return}
+    if (!validTimeLimit(trip.time_limit_seconds)) {setInvalid(limitError); return}
     setInvalid('')
     solve(trip)
   }
@@ -83,6 +86,17 @@ export function TripForm({catalog,trip,change,solve,chooseOrigin,choosePreset,pr
             </label>
           </div>
         </div>
+        <label className="field">
+          <span className="field-name">Thời gian giải tối đa <span className="optional ml-auto">Mặc định {DEFAULT_TIME_LIMIT_SECONDS} giây</span></span>
+          <span className="control"><Hourglass size={17}/>
+            <input type="number" name="time_limit_seconds" aria-label="Thời gian giải tối đa (giây)"
+              inputMode="numeric" min={2} step={1} required aria-invalid={invalid===limitError}
+              value={Number.isNaN(trip.time_limit_seconds)?'':trip.time_limit_seconds}
+              onInvalid={e=>{e.preventDefault();e.currentTarget.focus();setInvalid(limitError)}}
+              onChange={e=>update({time_limit_seconds:e.target.valueAsNumber})}/>
+            <span className="suffix">giây</span>
+          </span>
+        </label>
         <div className="field">
           <div className="field-name">Sở thích <span className="optional">Tùy chọn</span>
             {trip.interests.length>0&&<button className="clear-tags" type="button" onClick={()=>update({interests:[]})}>Bỏ chọn</button>}

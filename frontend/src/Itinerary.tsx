@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { StopGuide } from './PlaceGuide'
 import { Environment, HourlyRain, WeatherReport } from './Weather'
 import { MapPin, Clock3, CarFront, Flag, Compass, Calendar, Route, CircleCheck, Code2, Coins, GitCompareArrows, Pencil, ListChecks, Hourglass, CalendarClock, ChartNoAxesColumnIncreasing, Check, Copy } from 'lucide-react'
-import { type Catalog, type Trip, type Result, type Place, money, duration, minutes, visitTime, waitTime, lookup, formatDate, interests } from './model'
+import { type Catalog, type Trip, type Result, type Place, money, duration, minutes, visitTime, waitTime, lookup, formatDate, interests, validTimeLimit } from './model'
 
 export function JsonView({data}:{data:unknown}) {
   const [copied,setCopied] = useState('')
@@ -24,7 +24,7 @@ export function Details({result,request}:{result?:Result;request:Trip}){
       <div className="about-solver"><ChartNoAxesColumnIncreasing size={23}/><div><strong>OR-Tools CP-SAT</strong><p>Bộ giải ưu tiên tổng điểm thưởng cao nhất. Nếu hai lịch bằng điểm, lịch ít phút đi đường hơn được ưu tiên.</p></div></div>
       <dl className="key-values">
         <div><dt>Thời gian di chuyển</dt><dd>Ma trận OSRM · Ô tô</dd></div>
-        <div><dt>Giới hạn giải</dt><dd>10 giây</dd></div>
+        <div><dt>Thời gian giải tối đa</dt><dd>{validTimeLimit(request.time_limit_seconds)?request.time_limit_seconds+' giây':'Chưa hợp lệ'}</dd></div>
         <div><dt>Khởi tạo</dt><dd>Gợi ý Greedy</dd></div>
         {result&&solver&&<>
           {result.weather&&<>
@@ -43,7 +43,7 @@ export function Details({result,request}:{result?:Result;request:Trip}){
           <div><dt>Kiểm tra ràng buộc</dt><dd>{result.validation.valid?'Hợp lệ · 0 lỗi':'Chưa có lịch để kiểm'}</dd></div>
         </>}
       </dl>
-      {result&&solver&&<p className="muted">{result.status!=='ok'?result.reason:solver.optimal?'Đã chứng minh không có lịch nào tốt hơn theo hàm mục tiêu.':'Đã có lịch hợp lệ. Trong 10 giây, bộ giải chưa chứng minh được đây là lịch tốt nhất.'} {result.status==='ok'&&<>Điểm xếp lịch Z = {solver.utility_weight} × U − T. Gap chỉ cho biết khoảng cách tới cận trên, mức cải thiện thực tế có thể thấp hơn.</>}</p>}
+      {result&&solver&&<p className="muted">{result.status!=='ok'?result.reason:solver.optimal?'Đã chứng minh không có lịch nào tốt hơn theo hàm mục tiêu.':`Đã có lịch hợp lệ. Trong giới hạn ${request.time_limit_seconds} giây, bộ giải chưa chứng minh được đây là lịch tốt nhất.`} {result.status==='ok'&&<>Điểm xếp lịch Z = {solver.utility_weight} × U − T. Gap chỉ cho biết khoảng cách tới cận trên, mức cải thiện thực tế có thể thấp hơn.</>}</p>}
       {!result&&<p className="muted">Sau khi lập lịch, mở lại mục này để xem điểm số, trạng thái tối ưu và kết quả kiểm tra.</p>}
     </> : <JsonView key={tab} data={tab==='input'?request:result}/>}
   </>
@@ -54,6 +54,7 @@ function compareData(r:Result, catalog: Catalog) {
     lookup(catalog,r.request.origin_id).name,formatDate(r.request.visit_date),
     r.request.start+' – '+r.request.end,money(r.request.budget_vnd),
     duration(r.request.visit_minutes),r.request.max_travel_minutes==null?'Không giới hạn':duration(r.request.max_travel_minutes),
+    r.request.time_limit_seconds+' giây',
     r.request.interests.map(t=>interests[t][0]).join(', ')||'Không chọn sở thích',
     r.weather?r.weather.excluded_ids.length+' điểm':'Chưa xét',
     String(r.stops.length),money(r.total_cost_vnd),duration(r.total_travel_minutes),
@@ -64,7 +65,7 @@ export function Comparison({prev,cur,catalog}:{prev:Result;cur:Result;catalog:Ca
   const before=compareData(prev,catalog),after=compareData(cur,catalog)
   return <table className="comparison">
     <thead><tr><th>Thông tin</th><th>Lần trước</th><th>Lần này</th></tr></thead>
-    <tbody>{['Đi và về','Ngày','Khung giờ','Ngân sách vé','Mỗi điểm','Đi đường tối đa','Sở thích','Loại do mưa','Số điểm ghé','Tổng tiền vé','Đi đường','Về lúc','Điểm thưởng','Thứ tự ghé'].map((label,i)=>
+    <tbody>{['Đi và về','Ngày','Khung giờ','Ngân sách vé','Mỗi điểm','Đi đường tối đa','Thời gian giải tối đa','Sở thích','Loại do mưa','Số điểm ghé','Tổng tiền vé','Đi đường','Về lúc','Điểm thưởng','Thứ tự ghé'].map((label,i)=>
       <tr key={i}><th>{label}</th><td>{before[i]}</td><td className={before[i]!==after[i]?'different':''}>{after[i]}</td></tr>)}</tbody>
   </table>
 }
@@ -83,8 +84,8 @@ export function Itinerary({result:r,catalog,previous,edit,details,compare,select
         <WeatherReport result={r} catalog={catalog} select={select}/>
         {!valid ? <div className="no-route">
           {r.status==='unknown'?<Hourglass size={34}/>:<CalendarClock size={34}/>}
-          <h2>{r.status==='unknown'?'Chưa tìm được lịch trong 10 giây':'Không có lịch phù hợp'}</h2>
-          <p>{r.status==='unknown'?'Bộ giải cần thêm thời gian để kết luận.':'Với yêu cầu hiện tại, bạn không thể ghé trọn vẹn một điểm rồi quay về đúng hạn.'} Thử kéo dài chuyến đi, giảm thời gian ghé mỗi nơi hoặc nới ngân sách vé.</p>
+          <h2>{r.status==='unknown'?`Chưa tìm được lịch trong ${r.request.time_limit_seconds} giây`:'Không có lịch phù hợp'}</h2>
+          <p>{r.status==='unknown'?'Chọn “Chỉnh sửa chuyến đi”, tăng thời gian giải tối đa rồi thử lại.':'Bạn không thể ghé trọn vẹn một điểm rồi quay về đúng hạn. Thử kéo dài chuyến đi, giảm thời gian ghé mỗi nơi hoặc nới ngân sách vé.'}</p>
           <button className="secondary" onClick={details}>Xem kết quả bộ giải</button>
         </div>:<>
           <button className="solved" onClick={details}><CircleCheck size={17}/>{r.solver.optimal?'Đã chứng minh tối ưu':'Lịch hợp lệ · Chưa chứng minh tối ưu'}</button>

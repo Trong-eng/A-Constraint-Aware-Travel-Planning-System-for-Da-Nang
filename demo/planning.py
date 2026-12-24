@@ -19,7 +19,7 @@ from .forecast import TIMEZONE, get_weather, local_today
 
 
 REFERENCE_DATE = "2026-12-05"
-TIME_LIMIT_SECONDS = 10
+DEFAULT_TIME_LIMIT_SECONDS = 10
 
 
 @lru_cache(maxsize=1)
@@ -132,8 +132,11 @@ def solve_trip(payload):
     request, original, travel = prepare_trip(payload)
     forecast = get_weather(payload["visit_date"], catalog_for_demo())
     places, affected, excluded = _weather_candidates(original, request, forecast.hourly_by_id)
-    plan = plan_trip(request, places, travel, time_limit_seconds=TIME_LIMIT_SECONDS,
-                     add_hint=apply_greedy_hint)
+    plan = plan_trip(
+        request, places, travel,
+        time_limit_seconds=payload.get("time_limit_seconds", DEFAULT_TIME_LIMIT_SECONDS),
+        add_hint=apply_greedy_hint,
+    )
     if plan.status != "unknown":
         # Independently verify against the original opening hours and the actual hourly data.
         errors = validate_plan(request, original, travel, plan)
